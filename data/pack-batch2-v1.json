@@ -1,0 +1,5384 @@
+{
+ "schemaVersion": 1,
+ "packId": "batch2-v1",
+ "packVersion": 1,
+ "title": "第2弾：作成待ちから20語",
+ "createdAt": "2026-11-19",
+ "note": "開発担当AI（Claude）が作成・確認した教材文。人による監修・辞書照合は未実施。",
+ "words": [
+  {
+   "text": "accommodate"
+  },
+  {
+   "text": "acknowledge"
+  },
+  {
+   "text": "address"
+  },
+  {
+   "text": "appropriate"
+  },
+  {
+   "text": "brief"
+  },
+  {
+   "text": "commit"
+  },
+  {
+   "text": "corner"
+  },
+  {
+   "text": "dispatch"
+  },
+  {
+   "text": "execute"
+  },
+  {
+   "text": "exercise"
+  },
+  {
+   "text": "minutes"
+  },
+  {
+   "text": "observe"
+  },
+  {
+   "text": "plain"
+  },
+  {
+   "text": "provision"
+  },
+  {
+   "text": "regard"
+  },
+  {
+   "text": "relieve"
+  },
+  {
+   "text": "secure"
+  },
+  {
+   "text": "spell"
+  },
+  {
+   "text": "subject"
+  },
+  {
+   "text": "sustain"
+  }
+ ],
+ "senses": [
+  {
+   "id": "provision.clause",
+   "word": "provision",
+   "pos": "名",
+   "gloss": "（契約・法律の）条項・規定",
+   "nuance": "",
+   "confusables": [
+    "clause"
+   ],
+   "helper": false
+  },
+  {
+   "id": "provision.supply",
+   "word": "provision",
+   "pos": "名",
+   "gloss": "供給・提供",
+   "nuance": "the provision of ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "provision.food",
+   "word": "provision",
+   "pos": "名",
+   "gloss": "（複数形で）食料・必需品",
+   "nuance": "provisions",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "minutes.record",
+   "word": "minutes",
+   "pos": "名",
+   "gloss": "議事録",
+   "nuance": "take the minutes",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "minutes.time",
+   "word": "minutes",
+   "pos": "名",
+   "gloss": "（時間の）分",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "subject.condition",
+   "word": "subject",
+   "pos": "形",
+   "gloss": "subject to ～：～を条件とする・～を受ける可能性がある",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "subject.school",
+   "word": "subject",
+   "pos": "名",
+   "gloss": "（学校の）科目",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "accommodate.house",
+   "word": "accommodate",
+   "pos": "動",
+   "gloss": "（人数を）収容する・宿泊させる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "accommodate.meet",
+   "word": "accommodate",
+   "pos": "動",
+   "gloss": "（要望・事情に）応じる・配慮する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "execute.carry_out",
+   "word": "execute",
+   "pos": "動",
+   "gloss": "（計画を）実行する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "execute.sign",
+   "word": "execute",
+   "pos": "動",
+   "gloss": "（契約・文書を）正式に締結する・署名して成立させる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "secure.obtain",
+   "word": "secure",
+   "pos": "動",
+   "gloss": "（苦労して）確保する・獲得する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "secure.safe",
+   "word": "secure",
+   "pos": "形",
+   "gloss": "安全な・守られた",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "secure.fasten",
+   "word": "secure",
+   "pos": "動",
+   "gloss": "しっかり固定する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "observe.obey",
+   "word": "observe",
+   "pos": "動",
+   "gloss": "（規則を）守る・遵守する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "observe.watch",
+   "word": "observe",
+   "pos": "動",
+   "gloss": "観察する・（観察して）気づく",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "observe.celebrate",
+   "word": "observe",
+   "pos": "動",
+   "gloss": "（祝日・儀式を）祝う・守る",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sustain.maintain",
+   "word": "sustain",
+   "pos": "動",
+   "gloss": "（長期間）維持する・持続させる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sustain.suffer",
+   "word": "sustain",
+   "pos": "動",
+   "gloss": "（損害・けがを）被る・受ける",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sustain.support",
+   "word": "sustain",
+   "pos": "動",
+   "gloss": "（重さを）支える",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "address.deal",
+   "word": "address",
+   "pos": "動",
+   "gloss": "（問題に）取り組む・対処する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "address.speak",
+   "word": "address",
+   "pos": "動",
+   "gloss": "（聴衆に）演説する・話しかける",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "address.location",
+   "word": "address",
+   "pos": "名",
+   "gloss": "住所・（メール）アドレス",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "address.direct",
+   "word": "address",
+   "pos": "動",
+   "gloss": "（手紙などを）～宛てにする",
+   "nuance": "address A to B",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "acknowledge.admit",
+   "word": "acknowledge",
+   "pos": "動",
+   "gloss": "（事実・誤りを）認める",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "acknowledge.receipt",
+   "word": "acknowledge",
+   "pos": "動",
+   "gloss": "（受け取ったことを）知らせる",
+   "nuance": "acknowledge receipt of ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "acknowledge.thank",
+   "word": "acknowledge",
+   "pos": "動",
+   "gloss": "（貢献に）謝意を表す・功績を認める",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "commit.crime",
+   "word": "commit",
+   "pos": "動",
+   "gloss": "（罪を）犯す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "commit.dedicate",
+   "word": "commit",
+   "pos": "動",
+   "gloss": "be committed to ～：～に全力で取り組む・約束する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "commit.allocate",
+   "word": "commit",
+   "pos": "動",
+   "gloss": "（資金・人員を）充てる・投入する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "regard.consider",
+   "word": "regard",
+   "pos": "動",
+   "gloss": "～を（…と）みなす・評価する",
+   "nuance": "highly regarded / regard A as B",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "regard.point",
+   "word": "regard",
+   "pos": "名",
+   "gloss": "点・観点",
+   "nuance": "in this regard",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "regard.regards",
+   "word": "regard",
+   "pos": "名",
+   "gloss": "（複数形で）よろしくという挨拶",
+   "nuance": "give my regards to ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "regard.about",
+   "word": "regard",
+   "pos": "名",
+   "gloss": "with regard to ～：～に関して",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "spell.letters",
+   "word": "spell",
+   "pos": "動",
+   "gloss": "（語を）つづる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "spell.period",
+   "word": "spell",
+   "pos": "名",
+   "gloss": "（天候などの）ひと続きの期間",
+   "nuance": "a spell of ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "spell.magic",
+   "word": "spell",
+   "pos": "名",
+   "gloss": "呪文・魔法",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "plain.obvious",
+   "word": "plain",
+   "pos": "形",
+   "gloss": "明らかな・わかりやすい",
+   "nuance": "",
+   "confusables": [
+    "plane"
+   ],
+   "helper": false
+  },
+  {
+   "id": "plain.simple",
+   "word": "plain",
+   "pos": "形",
+   "gloss": "飾りのない・無地の・質素な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "plain.land",
+   "word": "plain",
+   "pos": "名",
+   "gloss": "平原・平野",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "corner.angle",
+   "word": "corner",
+   "pos": "名",
+   "gloss": "角・曲がり角",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "corner.monopolize",
+   "word": "corner",
+   "pos": "動",
+   "gloss": "（市場を）独占する",
+   "nuance": "corner the market",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "corner.trap",
+   "word": "corner",
+   "pos": "動",
+   "gloss": "（人を）追い詰める・つかまえて話す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "relieve.ease",
+   "word": "relieve",
+   "pos": "動",
+   "gloss": "（痛み・不安を）和らげる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "relieve.replace",
+   "word": "relieve",
+   "pos": "動",
+   "gloss": "（交代して）～の任務を引き継ぐ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "appropriate.suitable",
+   "word": "appropriate",
+   "pos": "形",
+   "gloss": "適切な・ふさわしい",
+   "nuance": "発音 /əˈproʊpriət/",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "appropriate.allocate",
+   "word": "appropriate",
+   "pos": "動",
+   "gloss": "（資金を）充当する",
+   "nuance": "発音 /əˈproʊprieɪt/",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "brief.short",
+   "word": "brief",
+   "pos": "形",
+   "gloss": "短い・簡潔な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "brief.inform",
+   "word": "brief",
+   "pos": "動",
+   "gloss": "（要点を）説明する",
+   "nuance": "brief A on B",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exercise.physical",
+   "word": "exercise",
+   "pos": "名",
+   "gloss": "運動",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exercise.use",
+   "word": "exercise",
+   "pos": "動",
+   "gloss": "（権利・注意などを）行使する・働かせる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exercise.practice",
+   "word": "exercise",
+   "pos": "名",
+   "gloss": "練習問題",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "dispatch.send",
+   "word": "dispatch",
+   "pos": "動",
+   "gloss": "（荷物を）発送する・（人を）派遣する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "handle.deal",
+   "word": "handle",
+   "pos": "",
+   "gloss": "対処する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "contact.c",
+   "word": "contact",
+   "pos": "",
+   "gloss": "連絡先",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "speak.s",
+   "word": "speak",
+   "pos": "",
+   "gloss": "話す",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "follow.f",
+   "word": "follow",
+   "pos": "",
+   "gloss": "従う・たどる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "watch.w",
+   "word": "watch",
+   "pos": "",
+   "gloss": "見る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "celebrate.c",
+   "word": "celebrate",
+   "pos": "",
+   "gloss": "祝う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "obtain.o",
+   "word": "obtain",
+   "pos": "",
+   "gloss": "得る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "safe.s",
+   "word": "safe",
+   "pos": "",
+   "gloss": "安全な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "fix.f",
+   "word": "fix",
+   "pos": "",
+   "gloss": "固定する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "maintain.m",
+   "word": "maintain",
+   "pos": "",
+   "gloss": "維持する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "suffer.s",
+   "word": "suffer",
+   "pos": "",
+   "gloss": "被る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "support.s",
+   "word": "support",
+   "pos": "",
+   "gloss": "支える",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "clear.c",
+   "word": "clear",
+   "pos": "",
+   "gloss": "明らかな",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "simple.s",
+   "word": "simple",
+   "pos": "",
+   "gloss": "簡単な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "field.f",
+   "word": "field",
+   "pos": "",
+   "gloss": "野原",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "dominate.d",
+   "word": "dominate",
+   "pos": "",
+   "gloss": "支配する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "catch.c",
+   "word": "catch",
+   "pos": "",
+   "gloss": "つかまえる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "side.s",
+   "word": "side",
+   "pos": "",
+   "gloss": "側",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "practice.p",
+   "word": "practice",
+   "pos": "",
+   "gloss": "練習",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "use.u",
+   "word": "use",
+   "pos": "",
+   "gloss": "使う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "workout.w",
+   "word": "workout",
+   "pos": "",
+   "gloss": "トレーニング",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "short.s",
+   "word": "short",
+   "pos": "",
+   "gloss": "短い",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "inform.i",
+   "word": "inform",
+   "pos": "",
+   "gloss": "知らせる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "update.u",
+   "word": "update",
+   "pos": "",
+   "gloss": "最新情報を伝える",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "meet.needs",
+   "word": "meet",
+   "pos": "",
+   "gloss": "（要求を）満たす",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "reach.r",
+   "word": "reach",
+   "pos": "",
+   "gloss": "（合意に）達する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "comply.c",
+   "word": "comply",
+   "pos": "",
+   "gloss": "従う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "monitor.m",
+   "word": "monitor",
+   "pos": "",
+   "gloss": "監視する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "clause.c",
+   "word": "clause",
+   "pos": "",
+   "gloss": "条項",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "supply.s",
+   "word": "supply",
+   "pos": "",
+   "gloss": "供給",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "sign.s",
+   "word": "sign",
+   "pos": "",
+   "gloss": "署名する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "implement.i",
+   "word": "implement",
+   "pos": "",
+   "gloss": "実施する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "release.r",
+   "word": "release",
+   "pos": "",
+   "gloss": "発売する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "reduce.r",
+   "word": "reduce",
+   "pos": "",
+   "gloss": "減らす",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "consider.c",
+   "word": "consider",
+   "pos": "",
+   "gloss": "考慮する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "respect.r",
+   "word": "respect",
+   "pos": "",
+   "gloss": "尊重する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "deliver.d",
+   "word": "deliver",
+   "pos": "",
+   "gloss": "配達する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "assign.a",
+   "word": "assign",
+   "pos": "",
+   "gloss": "割り当てる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "admit.a",
+   "word": "admit",
+   "pos": "",
+   "gloss": "認める",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "appreciate.a",
+   "word": "appreciate",
+   "pos": "",
+   "gloss": "感謝する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "thank.t",
+   "word": "thank",
+   "pos": "",
+   "gloss": "感謝",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "notice.n",
+   "word": "notice",
+   "pos": "",
+   "gloss": "気づく",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "devote.d",
+   "word": "devote",
+   "pos": "",
+   "gloss": "捧げる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "promise.p",
+   "word": "promise",
+   "pos": "",
+   "gloss": "約束する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "letters.l",
+   "word": "letter",
+   "pos": "",
+   "gloss": "文字",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "best.b",
+   "word": "wish",
+   "pos": "",
+   "gloss": "挨拶",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  }
+ ],
+ "contexts": [
+  {
+   "id": "c2-address-1.c0",
+   "senseId": "address.deal",
+   "en": "We need to address customer complaints more quickly.",
+   "ja": "顧客の苦情にもっと素早く対処する必要がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-address-1.c1",
+   "senseId": "address.speak",
+   "en": "The CEO will address the shareholders at the annual meeting.",
+   "ja": "CEOは年次総会で株主に向けて演説する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-address-1.c2",
+   "senseId": "address.location",
+   "en": "Please write your name and address on the envelope.",
+   "ja": "封筒に名前と住所を書いてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-observe-1.c0",
+   "senseId": "observe.obey",
+   "en": "Visitors must observe the safety rules at all times.",
+   "ja": "来場者は常に安全規則を守らなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-observe-1.c1",
+   "senseId": "observe.watch",
+   "en": "Scientists observe the birds' behavior for six months.",
+   "ja": "科学者たちは6か月間その鳥の行動を観察した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-observe-1.c2",
+   "senseId": "observe.celebrate",
+   "en": "Many offices observe the holiday by closing early.",
+   "ja": "多くの会社は早めに閉めてその祝日を祝う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-secure-1.c0",
+   "senseId": "secure.obtain",
+   "en": "The startup managed to secure funding from two investors.",
+   "ja": "その新興企業は2社の投資家から資金を確保できた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-secure-1.c1",
+   "senseId": "secure.safe",
+   "en": "Keep your passport in a secure place.",
+   "ja": "パスポートは安全な場所に保管してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-secure-1.c2",
+   "senseId": "secure.fasten",
+   "en": "Please secure the boxes with tape before shipping.",
+   "ja": "発送前に箱をテープでしっかり固定してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-sustain-1.c0",
+   "senseId": "sustain.maintain",
+   "en": "The company cannot sustain this level of growth forever.",
+   "ja": "その会社はこの成長水準をいつまでも維持できない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-sustain-1.c1",
+   "senseId": "sustain.suffer",
+   "en": "The house could sustain serious damage in a strong storm.",
+   "ja": "強い嵐ではその家は深刻な被害を受けかねない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-sustain-1.c2",
+   "senseId": "sustain.support",
+   "en": "These columns sustain the weight of the roof.",
+   "ja": "これらの柱が屋根の重さを支えている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-plain-1.c0",
+   "senseId": "plain.obvious",
+   "en": "It was plain to everyone that he was nervous.",
+   "ja": "彼が緊張しているのは誰の目にも明らかだった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-plain-1.c1",
+   "senseId": "plain.simple",
+   "en": "She wore a plain white shirt with no pattern.",
+   "ja": "彼女は柄のない無地の白いシャツを着ていた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-plain-1.c2",
+   "senseId": "plain.land",
+   "en": "The town lies on a wide plain near the river.",
+   "ja": "その町は川の近くの広い平野にある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-corner-1.c0",
+   "senseId": "corner.angle",
+   "en": "The bank is on the corner of Main Street and 5th Avenue.",
+   "ja": "その銀行はメイン通りと5番街の角にある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-corner-1.c1",
+   "senseId": "corner.monopolize",
+   "en": "The company hopes to corner the market for electric scooters.",
+   "ja": "その会社は電動スクーター市場の独占を狙っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-corner-1.c2",
+   "senseId": "corner.trap",
+   "en": "Reporters tried to corner the minister after the meeting.",
+   "ja": "記者たちは会議後に大臣をつかまえようとした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-exercise-1.c0",
+   "senseId": "exercise.physical",
+   "en": "Regular exercise keeps your heart healthy.",
+   "ja": "定期的な運動は心臓を健康に保つ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-exercise-1.c1",
+   "senseId": "exercise.use",
+   "en": "Employees may exercise their right to request flexible hours.",
+   "ja": "従業員は柔軟な勤務時間を求める権利を行使できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-exercise-1.c2",
+   "senseId": "exercise.practice",
+   "en": "Please complete the grammar exercise on page 12.",
+   "ja": "12ページの文法の練習問題をやってください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-brief-1.c0",
+   "senseId": "brief.short",
+   "en": "Please keep your presentation brief; we only have ten minutes.",
+   "ja": "発表は簡潔にしてください。10分しかありません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-brief-1.c1",
+   "senseId": "brief.inform",
+   "en": "The manager will brief the team on the new project tomorrow.",
+   "ja": "マネージャーは明日チームに新プロジェクトについて説明する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c2-brief-1.c2",
+   "senseId": "brief.short",
+   "en": "After a brief pause, she continued speaking.",
+   "ja": "少し間をおいて、彼女は話を続けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-accommodate-1.c0",
+   "senseId": "accommodate.house",
+   "en": "The hall can accommodate up to 500 people.",
+   "ja": "そのホールは最大500人を収容できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-accommodate-1.c1",
+   "senseId": "meet.needs",
+   "en": "We will do our best to meet your needs.",
+   "ja": "ご要望にお応えできるよう最善を尽くします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-accommodate-1.c2",
+   "senseId": "reach.r",
+   "en": "We hope to reach an agreement by Friday.",
+   "ja": "金曜までに合意に達したい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-observe-1.c0",
+   "senseId": "comply.c",
+   "en": "All staff must comply with the new data rules.",
+   "ja": "全スタッフは新しいデータ規則に従わなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-observe-1.c1",
+   "senseId": "observe.obey",
+   "en": "Drivers must observe the speed limit.",
+   "ja": "運転者は制限速度を守らなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-observe-1.c2",
+   "senseId": "monitor.m",
+   "en": "The team will monitor how customers use the app.",
+   "ja": "チームは顧客がアプリをどう使うかを見守る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-provision-1.c0",
+   "senseId": "provision.clause",
+   "en": "The contract includes a provision for early termination.",
+   "ja": "契約には早期解約に関する条項がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-provision-1.c1",
+   "senseId": "clause.c",
+   "en": "Section 4 is a confidentiality clause.",
+   "ja": "第4項は秘密保持条項だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-provision-1.c2",
+   "senseId": "supply.s",
+   "en": "Heavy rain cut off the water supply to the village.",
+   "ja": "大雨で村への給水が断たれた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-execute-1.c0",
+   "senseId": "execute.sign",
+   "en": "The two CEOs will formally execute the contract tomorrow.",
+   "ja": "両社のCEOは明日、契約を正式に締結する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-execute-1.c1",
+   "senseId": "sign.s",
+   "en": "Please sign your name at the bottom of the form.",
+   "ja": "用紙の下に署名してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-execute-1.c2",
+   "senseId": "implement.i",
+   "en": "The team will implement the new plan in April.",
+   "ja": "チームは4月に新計画を実施する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-relieve-1.c0",
+   "senseId": "relieve.ease",
+   "en": "This medicine will relieve the pain.",
+   "ja": "この薬は痛みを和らげる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-relieve-1.c1",
+   "senseId": "release.r",
+   "en": "The company plans to release its new phone in May.",
+   "ja": "その会社は5月に新しい電話を発売する予定だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-relieve-1.c2",
+   "senseId": "reduce.r",
+   "en": "We must reduce costs by 10%.",
+   "ja": "コストを10%削減しなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-regard-1.c0",
+   "senseId": "regard.consider",
+   "en": "Many people regard her as the best designer in the company.",
+   "ja": "多くの人が彼女を社内で最高のデザイナーだとみなしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-regard-1.c1",
+   "senseId": "consider.c",
+   "en": "Please consider the environment before printing this email.",
+   "ja": "このメールを印刷する前に環境のことを考えてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-regard-1.c2",
+   "senseId": "respect.r",
+   "en": "We respect your privacy and never share your data.",
+   "ja": "当社はお客様のプライバシーを尊重し、データを共有しません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-dispatch-1.c0",
+   "senseId": "dispatch.send",
+   "en": "The warehouse will dispatch your order within 24 hours of payment.",
+   "ja": "倉庫は支払いから24時間以内に注文品を発送します。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-dispatch-1.c1",
+   "senseId": "deliver.d",
+   "en": "The driver will deliver the package directly to your door.",
+   "ja": "ドライバーが荷物を玄関まで直接お届けします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-dispatch-1.c2",
+   "senseId": "assign.a",
+   "en": "The manager will assign each employee a specific task.",
+   "ja": "マネージャーは各社員に具体的な仕事を割り当てる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-acknowledge-1.c0",
+   "senseId": "acknowledge.receipt",
+   "en": "Please acknowledge receipt of this email by replying.",
+   "ja": "返信してこのメールの受領をお知らせください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-acknowledge-1.c1",
+   "senseId": "admit.a",
+   "en": "He refused to admit that he had made a mistake.",
+   "ja": "彼は自分が間違えたことを認めようとしなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s2-acknowledge-1.c2",
+   "senseId": "appreciate.a",
+   "en": "We really appreciate your help with the event.",
+   "ja": "イベントへのご協力に心から感謝します。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-minutes-1.a",
+   "senseId": "minutes.record",
+   "en": "Quite a lot. Ms. Tanaka took the minutes, so you can read them.",
+   "ja": "けっこうあったよ。田中さんが議事録を取ったから読めるよ。",
+   "scene": "会議の翌朝、同僚同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-minutes-1.c",
+   "senseId": "minutes.time",
+   "en": "The meeting only lasted fifteen minutes.",
+   "ja": "会議は15分しかなかったよ。",
+   "scene": "会議の翌朝、同僚同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-subject-1.a",
+   "senseId": "subject.condition",
+   "en": "Yes, but changes are subject to a fee.",
+   "ja": "はい、ただし変更には手数料がかかります。",
+   "scene": "旅行会社のカウンターで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-subject-1.c",
+   "senseId": "subject.school",
+   "en": "My favorite subject in school was history.",
+   "ja": "学生時代の好きな科目は歴史でした。",
+   "scene": "旅行会社のカウンターで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-accommodate-1.a",
+   "senseId": "accommodate.meet",
+   "en": "Not at all. We can easily accommodate guests with special needs.",
+   "ja": "まったく問題ありません。特別な配慮が必要なお客様にも対応できます。",
+   "scene": "ホテルへの予約電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-accommodate-1.c",
+   "senseId": "accommodate.house",
+   "en": "Our banquet hall can accommodate 300 people.",
+   "ja": "宴会場は300人収容できます。",
+   "scene": "ホテルへの予約電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-commit-1.a",
+   "senseId": "commit.dedicate",
+   "en": "I understand. I'm fully committed to meeting deadlines.",
+   "ja": "承知しています。締め切りを守ることに全力で取り組みます。",
+   "scene": "採用面接で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-commit-1.c",
+   "senseId": "commit.crime",
+   "en": "The police say he committed the crime alone.",
+   "ja": "警察は彼が単独で犯行に及んだと言っている。",
+   "scene": "採用面接で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-relieve-1.a",
+   "senseId": "relieve.replace",
+   "en": "I know. Is anyone coming to relieve me soon?",
+   "ja": "そうなんだ。誰か交代に来てくれるかな。",
+   "scene": "ホテルのフロント。早番のスタッフ同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-relieve-1.c",
+   "senseId": "relieve.ease",
+   "en": "This cream will relieve the itching.",
+   "ja": "このクリームでかゆみが和らぎます。",
+   "scene": "ホテルのフロント。早番のスタッフ同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-appropriate-1.a",
+   "senseId": "appropriate.suitable",
+   "en": "Business casual is appropriate.",
+   "ja": "ビジネスカジュアルで適切だよ。",
+   "scene": "新入社員が上司に服装を相談する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-appropriate-1.c",
+   "senseId": "appropriate.allocate",
+   "en": "The city appropriated funds for a new park.",
+   "ja": "市は新しい公園に資金を充当した。",
+   "scene": "新入社員が上司に服装を相談する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-spell-1.a",
+   "senseId": "spell.letters",
+   "en": "Sorry, could you spell your first name?",
+   "ja": "すみません、名前のつづりを教えていただけますか。",
+   "scene": "電話で予約を受ける。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-spell-1.c",
+   "senseId": "spell.period",
+   "en": "We've had a long spell of dry weather.",
+   "ja": "乾燥した天気が長く続いていますね。",
+   "scene": "電話で予約を受ける。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-secure-1.a",
+   "senseId": "secure.obtain",
+   "en": "Then let's book today to secure rooms for the whole team.",
+   "ja": "じゃあ今日予約してチーム全員の部屋を確保しよう。",
+   "scene": "出張の準備をする同僚同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "d2-secure-1.c",
+   "senseId": "secure.safe",
+   "en": "Please keep your laptop in a secure place.",
+   "ja": "ノートPCは安全な場所に保管してください。",
+   "scene": "出張の準備をする同僚同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.a",
+   "senseId": "provision.clause",
+   "en": "The contract has a provision for early cancellation.",
+   "ja": "契約には早期解約の条項がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.b",
+   "senseId": "provision.supply",
+   "en": "The city is responsible for the provision of clean water.",
+   "ja": "市はきれいな水の供給に責任を負う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.c",
+   "senseId": "provision.food",
+   "en": "The hikers carried provisions for three days.",
+   "ja": "登山者たちは3日分の食料を持っていた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.d",
+   "senseId": "provision.clause",
+   "en": "A new provision was added to the lease.",
+   "ja": "賃貸契約に新しい条項が加えられた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.e",
+   "senseId": "provision.food",
+   "en": "We bought provisions for the camping trip.",
+   "ja": "キャンプ旅行用の食料を買った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.f",
+   "senseId": "provision.supply",
+   "en": "The provision of free meals helped many families.",
+   "ja": "無料の食事の提供は多くの家族を助けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.g",
+   "senseId": "provision.clause",
+   "en": "The lease includes a provision on pets.",
+   "ja": "賃貸契約にはペットに関する条項がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.h",
+   "senseId": "provision.food",
+   "en": "Provisions ran low during the storm.",
+   "ja": "嵐の間に食料が乏しくなった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.i",
+   "senseId": "provision.supply",
+   "en": "The provision of training is free for new staff.",
+   "ja": "新しいスタッフへの研修の提供は無料だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-provision-1.j",
+   "senseId": "provision.clause",
+   "en": "Under this provision, either side may cancel.",
+   "ja": "この条項に基づき、どちらの側も解約できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.k",
+   "senseId": "address.location",
+   "en": "I changed my email address last week.",
+   "ja": "先週メールアドレスを変えた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.l",
+   "senseId": "address.deal",
+   "en": "We must address these safety concerns.",
+   "ja": "これらの安全上の懸念に対処しなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.m",
+   "senseId": "address.direct",
+   "en": "Please address the letter to the sales manager.",
+   "ja": "手紙は営業部長宛てにしてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.n",
+   "senseId": "address.speak",
+   "en": "She addressed the audience in three languages.",
+   "ja": "彼女は3か国語で聴衆に語りかけた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.o",
+   "senseId": "address.deal",
+   "en": "The new manager quickly addressed the staff shortage.",
+   "ja": "新任のマネージャーは人手不足にすぐ対処した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.p",
+   "senseId": "address.speak",
+   "en": "The president will address the nation tonight.",
+   "ja": "大統領は今夜国民に向けて演説する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-address-1.q",
+   "senseId": "address.location",
+   "en": "Please send the invoice to our new address.",
+   "ja": "請求書は新しい住所に送ってください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.a",
+   "senseId": "observe.watch",
+   "en": "We observed a change in customer behavior.",
+   "ja": "顧客の行動に変化があることに気づいた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.b",
+   "senseId": "observe.celebrate",
+   "en": "Many families observe the holiday quietly.",
+   "ja": "多くの家族はその祝日を静かに過ごす。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.c",
+   "senseId": "observe.watch",
+   "en": "Did you observe anything unusual last night?",
+   "ja": "昨夜、何か変わったことに気づきましたか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.d",
+   "senseId": "observe.obey",
+   "en": "All drivers must observe the speed limit.",
+   "ja": "すべての運転者は制限速度を守らなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.e",
+   "senseId": "observe.watch",
+   "en": "Researchers observed the animals at night.",
+   "ja": "研究者たちは夜に動物を観察した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.f",
+   "senseId": "observe.celebrate",
+   "en": "Japan observes Respect for the Aged Day in September.",
+   "ja": "日本では9月に敬老の日を祝う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.g",
+   "senseId": "observe.obey",
+   "en": "Visitors must observe the dress code.",
+   "ja": "来訪者は服装規定を守らなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.h",
+   "senseId": "observe.obey",
+   "en": "Please observe the no-smoking rule.",
+   "ja": "禁煙の規則を守ってください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.i",
+   "senseId": "observe.watch",
+   "en": "Astronomers observe the stars from this hill.",
+   "ja": "天文学者はこの丘から星を観測する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-observe-1.j",
+   "senseId": "observe.celebrate",
+   "en": "The company observes all national holidays.",
+   "ja": "その会社は国民の祝日をすべて休みにしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.k",
+   "senseId": "acknowledge.admit",
+   "en": "He acknowledged that he had made an error.",
+   "ja": "彼は自分が誤りを犯したことを認めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.l",
+   "senseId": "acknowledge.receipt",
+   "en": "Please acknowledge receipt of this email.",
+   "ja": "このメールの受領をお知らせください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.m",
+   "senseId": "acknowledge.thank",
+   "en": "We acknowledge the support of our sponsors.",
+   "ja": "スポンサーのご支援に感謝します。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.n",
+   "senseId": "acknowledge.receipt",
+   "en": "She acknowledged my message with a short reply.",
+   "ja": "彼女は短い返信で私のメッセージを受け取ったと知らせてきた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.o",
+   "senseId": "acknowledge.thank",
+   "en": "The author acknowledged her editor in the book.",
+   "ja": "著者は本の中で編集者への謝意を記した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.p",
+   "senseId": "acknowledge.admit",
+   "en": "The company acknowledged the problem publicly.",
+   "ja": "会社は問題を公に認めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-acknowledge-1.q",
+   "senseId": "acknowledge.receipt",
+   "en": "I am writing to acknowledge your application.",
+   "ja": "ご応募を受け付けたことをお知らせします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.a",
+   "senseId": "exercise.physical",
+   "en": "Doctors recommend 30 minutes of exercise a day.",
+   "ja": "医師は1日30分の運動を勧めている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.b",
+   "senseId": "exercise.use",
+   "en": "Shareholders can exercise their right to vote.",
+   "ja": "株主は議決権を行使できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.c",
+   "senseId": "exercise.practice",
+   "en": "Do the listening exercises in Unit 3.",
+   "ja": "第3課のリスニング練習問題をやりなさい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.d",
+   "senseId": "exercise.use",
+   "en": "Managers should exercise caution with new suppliers.",
+   "ja": "管理職は新しい取引先に注意を払うべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.e",
+   "senseId": "exercise.practice",
+   "en": "Try the exercises at the end of the chapter.",
+   "ja": "章末の練習問題をやってみよう。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.f",
+   "senseId": "exercise.physical",
+   "en": "Swimming is good exercise for the whole body.",
+   "ja": "水泳は全身に良い運動だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.g",
+   "senseId": "exercise.physical",
+   "en": "Daily exercise improves sleep.",
+   "ja": "毎日の運動は睡眠を改善する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.h",
+   "senseId": "exercise.practice",
+   "en": "These exercises help you learn new words.",
+   "ja": "これらの練習問題で新しい単語を覚えられる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.i",
+   "senseId": "exercise.use",
+   "en": "Judges must exercise great care in such cases.",
+   "ja": "裁判官はそのような事件では細心の注意を払わなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-exercise-1.j",
+   "senseId": "exercise.physical",
+   "en": "Stretching is a gentle form of exercise.",
+   "ja": "ストレッチは穏やかな運動だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.k",
+   "senseId": "spell.magic",
+   "en": "In the story, the princess was under a spell.",
+   "ja": "物語の中で、王女は魔法にかけられていた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.l",
+   "senseId": "spell.letters",
+   "en": "How do you spell 'receipt'?",
+   "ja": "receipt はどうつづりますか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.m",
+   "senseId": "spell.period",
+   "en": "The team went through a difficult spell last year.",
+   "ja": "そのチームは昨年、苦しい時期を過ごした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.n",
+   "senseId": "spell.period",
+   "en": "We had a cold spell in early April.",
+   "ja": "4月の初めに寒い日が続いた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.o",
+   "senseId": "spell.letters",
+   "en": "Could you spell your last name for me?",
+   "ja": "名字のつづりを教えていただけますか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.p",
+   "senseId": "spell.period",
+   "en": "A brief spell of rain delayed the delivery.",
+   "ja": "短い間の雨で配達が遅れた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-spell-1.q",
+   "senseId": "spell.magic",
+   "en": "The witch cast a spell on the prince.",
+   "ja": "魔女は王子に魔法をかけた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.a",
+   "senseId": "regard.point",
+   "en": "We have no complaints in that regard.",
+   "ja": "その点については不満はない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.b",
+   "senseId": "regard.consider",
+   "en": "Many regard him as the best chef in town.",
+   "ja": "多くの人が彼を町一番の料理人だとみなしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.c",
+   "senseId": "regard.regards",
+   "en": "Regards, Emily Chen",
+   "ja": "よろしくお願いします。エミリー・チェン",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.d",
+   "senseId": "regard.consider",
+   "en": "She is highly regarded in the industry.",
+   "ja": "彼女は業界で高く評価されている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.e",
+   "senseId": "regard.point",
+   "en": "In this regard, the new plan is better.",
+   "ja": "この点では、新しい案のほうが良い。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.f",
+   "senseId": "regard.regards",
+   "en": "Please give my regards to your parents.",
+   "ja": "ご両親によろしくお伝えください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.g",
+   "senseId": "regard.about",
+   "en": "With regard to your request, we need more time.",
+   "ja": "ご依頼に関しては、もう少し時間が必要です。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.h",
+   "senseId": "regard.consider",
+   "en": "He regards the plan as too risky.",
+   "ja": "彼はその計画を危険すぎるとみなしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.i",
+   "senseId": "regard.point",
+   "en": "In many regards, this year was a success.",
+   "ja": "多くの点で、今年は成功だった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-regard-1.j",
+   "senseId": "regard.regards",
+   "en": "Kind regards, Ken Sato",
+   "ja": "敬具　佐藤健",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.A",
+   "senseId": "commit.allocate",
+   "en": "The firm committed two engineers to the new client.",
+   "ja": "その会社は新しい顧客に技術者2人を充てた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.B",
+   "senseId": "commit.dedicate",
+   "en": "She is deeply committed to her students.",
+   "ja": "彼女は生徒たちに深く献身している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.C",
+   "senseId": "commit.crime",
+   "en": "The suspect committed the robbery last night.",
+   "ja": "容疑者は昨夜その強盗をはたらいた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.D",
+   "senseId": "commit.dedicate",
+   "en": "We are committed to reducing plastic waste.",
+   "ja": "当社はプラスチックごみの削減に全力で取り組んでいます。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.E",
+   "senseId": "commit.crime",
+   "en": "Who committed this serious offense?",
+   "ja": "この重大な違反を犯したのは誰か。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.F",
+   "senseId": "commit.crime",
+   "en": "Few people commit crimes in this quiet town.",
+   "ja": "この静かな町で罪を犯す人はほとんどいない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r2-commit-1.H",
+   "senseId": "commit.allocate",
+   "en": "The government committed $3 million to the project.",
+   "ja": "政府はその事業に300万ドルを投じた。",
+   "scene": "",
+   "difficulty": 2
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "c2-address-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "address"
+   ],
+   "senseIds": [
+    "address.deal",
+    "address.location",
+    "address.speak"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-address-1.c0",
+    "c2-address-1.c1",
+    "c2-address-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "We need to ___ customer complaints more quickly.",
+     "senseId": "address.deal",
+     "contextId": "c2-address-1.c0",
+     "ja": "顧客の苦情にもっと素早く対処する必要がある。",
+     "meaning": "対処する"
+    },
+    {
+     "text": "The CEO will ___ the shareholders at the annual meeting.",
+     "senseId": "address.speak",
+     "contextId": "c2-address-1.c1",
+     "ja": "CEOは年次総会で株主に向けて演説する。",
+     "meaning": "演説する"
+    },
+    {
+     "text": "Please write your name and ___ on the envelope.",
+     "senseId": "address.location",
+     "contextId": "c2-address-1.c2",
+     "ja": "封筒に名前と住所を書いてください。",
+     "meaning": "住所"
+    }
+   ],
+   "options": [
+    "address",
+    "handle",
+    "contact",
+    "speak"
+   ],
+   "answers": [
+    "address"
+   ],
+   "distractorNotes": {
+    "handle": "1文目には入るが、封筒に書くものとしては不自然。",
+    "contact": "contact customer complaints（苦情に連絡する）は意味が通らない。",
+    "speak": "speak the shareholders とは言えない（speak to が必要）。名詞として封筒にも書けない。"
+   },
+   "hints": [
+    "3文目は封筒に書くものです。"
+   ],
+   "explanation": "address は動詞で「（問題に）取り組む」「（聴衆に）話す」、名詞で「住所」。TOEICでは address a concern / issue（懸念・問題に対処する）が頻出です。"
+  },
+  {
+   "id": "c2-observe-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "observe"
+   ],
+   "senseIds": [
+    "observe.celebrate",
+    "observe.obey",
+    "observe.watch"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-observe-1.c0",
+    "c2-observe-1.c1",
+    "c2-observe-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Visitors must ___ the safety rules at all times.",
+     "senseId": "observe.obey",
+     "contextId": "c2-observe-1.c0",
+     "ja": "来場者は常に安全規則を守らなければならない。",
+     "meaning": "守る"
+    },
+    {
+     "text": "Scientists ___ the birds' behavior for six months.",
+     "senseId": "observe.watch",
+     "contextId": "c2-observe-1.c1",
+     "ja": "科学者たちは6か月間その鳥の行動を観察した。",
+     "meaning": "観察する"
+    },
+    {
+     "text": "Many offices ___ the holiday by closing early.",
+     "senseId": "observe.celebrate",
+     "contextId": "c2-observe-1.c2",
+     "ja": "多くの会社は早めに閉めてその祝日を祝う。",
+     "meaning": "（祝日を）祝う・守る"
+    }
+   ],
+   "options": [
+    "observe",
+    "follow",
+    "watch",
+    "celebrate"
+   ],
+   "answers": [
+    "observe"
+   ],
+   "distractorNotes": {
+    "follow": "1・2文目には入るが、follow the holiday（祝日に従う）は不自然。",
+    "watch": "watch the safety rules（規則を見る）では「守る」にならない。",
+    "celebrate": "3文目には入るが、celebrate the safety rules は意味が通らない。"
+   },
+   "hints": [
+    "1文目は規則、2文目は研究、3文目は祝日です。"
+   ],
+   "explanation": "observe は「よく見る」が核で、規則を見守る→守る、出来事を見る→観察する、行事を守る→祝う、と使われます（歴史的な派生順の説明ではありません）。"
+  },
+  {
+   "id": "c2-secure-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "secure"
+   ],
+   "senseIds": [
+    "secure.fasten",
+    "secure.obtain",
+    "secure.safe"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-secure-1.c0",
+    "c2-secure-1.c1",
+    "c2-secure-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The startup managed to ___ funding from two investors.",
+     "senseId": "secure.obtain",
+     "contextId": "c2-secure-1.c0",
+     "ja": "その新興企業は2社の投資家から資金を確保できた。",
+     "meaning": "確保する"
+    },
+    {
+     "text": "Keep your passport in a ___ place.",
+     "senseId": "secure.safe",
+     "contextId": "c2-secure-1.c1",
+     "ja": "パスポートは安全な場所に保管してください。",
+     "meaning": "安全な"
+    },
+    {
+     "text": "Please ___ the boxes with tape before shipping.",
+     "senseId": "secure.fasten",
+     "contextId": "c2-secure-1.c2",
+     "ja": "発送前に箱をテープでしっかり固定してください。",
+     "meaning": "固定する"
+    }
+   ],
+   "options": [
+    "secure",
+    "obtain",
+    "safe",
+    "fix"
+   ],
+   "answers": [
+    "secure"
+   ],
+   "distractorNotes": {
+    "obtain": "1文目には入るが、in a obtain place は不可（動詞）。",
+    "safe": "2文目には入るが、safe funding / safe the boxes は不可。",
+    "fix": "3文目には入るが、a fix place は不可。"
+   },
+   "hints": [
+    "2文目は形容詞、1・3文目は動詞です。"
+   ],
+   "explanation": "secure は形容詞「安全な」、動詞「（努力して）確保する」「しっかり留める」。secure funding / a contract はビジネスで頻出です。"
+  },
+  {
+   "id": "c2-sustain-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "sustain"
+   ],
+   "senseIds": [
+    "sustain.maintain",
+    "sustain.suffer",
+    "sustain.support"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-sustain-1.c0",
+    "c2-sustain-1.c1",
+    "c2-sustain-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The company cannot ___ this level of growth forever.",
+     "senseId": "sustain.maintain",
+     "contextId": "c2-sustain-1.c0",
+     "ja": "その会社はこの成長水準をいつまでも維持できない。",
+     "meaning": "維持する"
+    },
+    {
+     "text": "The house could ___ serious damage in a strong storm.",
+     "senseId": "sustain.suffer",
+     "contextId": "c2-sustain-1.c1",
+     "ja": "強い嵐ではその家は深刻な被害を受けかねない。",
+     "meaning": "（損害を）受ける"
+    },
+    {
+     "text": "These columns ___ the weight of the roof.",
+     "senseId": "sustain.support",
+     "contextId": "c2-sustain-1.c2",
+     "ja": "これらの柱が屋根の重さを支えている。",
+     "meaning": "支える"
+    }
+   ],
+   "options": [
+    "sustain",
+    "maintain",
+    "suffer",
+    "support"
+   ],
+   "answers": [
+    "sustain"
+   ],
+   "distractorNotes": {
+    "maintain": "1文目には入るが、maintain serious damage（損害を維持する）は意味が逆。",
+    "suffer": "2文目には入るが、suffer this level of growth は不自然。",
+    "support": "1・3文目には入るが、support serious damage は意味が通らない。"
+   },
+   "hints": [
+    "2文目は被害を『受ける』側の意味です。"
+   ],
+   "explanation": "sustain は「下から支え続ける」が核で、「維持する」「（重さを）支える」のほか、damage / injury を目的語にすると「（被害を）受ける」になります。"
+  },
+  {
+   "id": "c2-plain-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "plain"
+   ],
+   "senseIds": [
+    "plain.land",
+    "plain.obvious",
+    "plain.simple"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-plain-1.c0",
+    "c2-plain-1.c1",
+    "c2-plain-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "It was ___ to everyone that he was nervous.",
+     "senseId": "plain.obvious",
+     "contextId": "c2-plain-1.c0",
+     "ja": "彼が緊張しているのは誰の目にも明らかだった。",
+     "meaning": "明らかな"
+    },
+    {
+     "text": "She wore a ___ white shirt with no pattern.",
+     "senseId": "plain.simple",
+     "contextId": "c2-plain-1.c1",
+     "ja": "彼女は柄のない無地の白いシャツを着ていた。",
+     "meaning": "無地の"
+    },
+    {
+     "text": "The town lies on a wide ___ near the river.",
+     "senseId": "plain.land",
+     "contextId": "c2-plain-1.c2",
+     "ja": "その町は川の近くの広い平野にある。",
+     "meaning": "平野"
+    }
+   ],
+   "options": [
+    "plain",
+    "clear",
+    "simple",
+    "field"
+   ],
+   "answers": [
+    "plain"
+   ],
+   "distractorNotes": {
+    "clear": "1文目には入るが、on a wide clear（名詞）は不可。",
+    "simple": "2文目には入るが、It was simple to everyone that ～ は「明らか」の意味にならない。",
+    "field": "3文目には入り得るが、1・2文目には入らない。"
+   },
+   "hints": [
+    "3文目は名詞の位置です。"
+   ],
+   "explanation": "plain は「平らで飾りのない」が核で、「明らかな」「無地の・質素な」「平野」。同じ発音の plane（飛行機・平面）と混同しないように。"
+  },
+  {
+   "id": "c2-corner-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "corner"
+   ],
+   "senseIds": [
+    "corner.angle",
+    "corner.monopolize",
+    "corner.trap"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-corner-1.c0",
+    "c2-corner-1.c1",
+    "c2-corner-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The bank is on the ___ of Main Street and 5th Avenue.",
+     "senseId": "corner.angle",
+     "contextId": "c2-corner-1.c0",
+     "ja": "その銀行はメイン通りと5番街の角にある。",
+     "meaning": "角"
+    },
+    {
+     "text": "The company hopes to ___ the market for electric scooters.",
+     "senseId": "corner.monopolize",
+     "contextId": "c2-corner-1.c1",
+     "ja": "その会社は電動スクーター市場の独占を狙っている。",
+     "meaning": "独占する"
+    },
+    {
+     "text": "Reporters tried to ___ the minister after the meeting.",
+     "senseId": "corner.trap",
+     "contextId": "c2-corner-1.c2",
+     "ja": "記者たちは会議後に大臣をつかまえようとした。",
+     "meaning": "つかまえる・追い詰める"
+    }
+   ],
+   "options": [
+    "corner",
+    "dominate",
+    "catch",
+    "side"
+   ],
+   "answers": [
+    "corner"
+   ],
+   "distractorNotes": {
+    "dominate": "2文目には入るが、on the dominate of ～ は不可。",
+    "catch": "3文目には入るが、on the catch of Main Street は不可。",
+    "side": "1文目には入るが、動詞として市場や大臣には使えない。"
+   },
+   "hints": [
+    "2・3文目は動詞です。"
+   ],
+   "explanation": "corner は名詞「角」、動詞で「（角に）追い詰める」→「（市場を）独占する」。corner the market はリスト2のメモ「買い占める」に当たる表現です。"
+  },
+  {
+   "id": "c2-exercise-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "exercise"
+   ],
+   "senseIds": [
+    "exercise.physical",
+    "exercise.practice",
+    "exercise.use"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-exercise-1.c0",
+    "c2-exercise-1.c1",
+    "c2-exercise-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Regular ___ keeps your heart healthy.",
+     "senseId": "exercise.physical",
+     "contextId": "c2-exercise-1.c0",
+     "ja": "定期的な運動は心臓を健康に保つ。",
+     "meaning": "運動"
+    },
+    {
+     "text": "Employees may ___ their right to request flexible hours.",
+     "senseId": "exercise.use",
+     "contextId": "c2-exercise-1.c1",
+     "ja": "従業員は柔軟な勤務時間を求める権利を行使できる。",
+     "meaning": "行使する"
+    },
+    {
+     "text": "Please complete the grammar ___ on page 12.",
+     "senseId": "exercise.practice",
+     "contextId": "c2-exercise-1.c2",
+     "ja": "12ページの文法の練習問題をやってください。",
+     "meaning": "練習問題"
+    }
+   ],
+   "options": [
+    "exercise",
+    "practice",
+    "use",
+    "workout"
+   ],
+   "answers": [
+    "exercise"
+   ],
+   "distractorNotes": {
+    "practice": "3文目には入り得るが、practice their right（権利を練習する）は不可。",
+    "use": "2文目には入るが、Regular use keeps your heart healthy は意味が通らない。",
+    "workout": "1文目には入るが、workout their right は不可。"
+   },
+   "hints": [
+    "2文目は権利を『使う』意味です。"
+   ],
+   "explanation": "exercise は「運動」「練習問題」のほか、動詞で権利・注意・裁量を「行使する」。exercise caution / discretion はTOEIC頻出です。"
+  },
+  {
+   "id": "c2-brief-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "brief"
+   ],
+   "senseIds": [
+    "brief.inform",
+    "brief.short"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c2-brief-1.c0",
+    "c2-brief-1.c1",
+    "c2-brief-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Please keep your presentation ___; we only have ten minutes.",
+     "senseId": "brief.short",
+     "contextId": "c2-brief-1.c0",
+     "ja": "発表は簡潔にしてください。10分しかありません。",
+     "meaning": "簡潔な"
+    },
+    {
+     "text": "The manager will ___ the team on the new project tomorrow.",
+     "senseId": "brief.inform",
+     "contextId": "c2-brief-1.c1",
+     "ja": "マネージャーは明日チームに新プロジェクトについて説明する。",
+     "meaning": "説明する"
+    },
+    {
+     "text": "After a ___ pause, she continued speaking.",
+     "senseId": "brief.short",
+     "contextId": "c2-brief-1.c2",
+     "ja": "少し間をおいて、彼女は話を続けた。",
+     "meaning": "短い"
+    }
+   ],
+   "options": [
+    "brief",
+    "short",
+    "inform",
+    "update"
+   ],
+   "answers": [
+    "brief"
+   ],
+   "distractorNotes": {
+    "short": "1・3文目には入るが、short the team は不可。",
+    "inform": "2文目には入るが、keep your presentation inform は不可。",
+    "update": "2文目には入るが、1・3文目の形容詞の位置には入らない。"
+   },
+   "hints": [
+    "2文目は動詞（brief A on B）です。"
+   ],
+   "explanation": "brief は形容詞「短い・簡潔な」、動詞で「要点を説明する」（brief the team on ～）。名詞 briefing（説明会）も頻出です。"
+  },
+  {
+   "id": "s2-accommodate-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "accommodate"
+   ],
+   "senseIds": [
+    "accommodate.house",
+    "meet.needs",
+    "reach.r"
+   ],
+   "directSenseIds": [
+    "accommodate.house"
+   ],
+   "contextIds": [
+    "s2-accommodate-1.c0",
+    "s2-accommodate-1.c1",
+    "s2-accommodate-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "accommodate",
+     "text": "accommodate"
+    },
+    {
+     "id": "meet",
+     "text": "meet"
+    },
+    {
+     "id": "reach",
+     "text": "reach"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The hall can ___ up to 500 people.",
+     "accept": [
+      "accommodate"
+     ],
+     "senseId": "accommodate.house",
+     "contextId": "s2-accommodate-1.c0",
+     "ja": "そのホールは最大500人を収容できる。",
+     "why": "人数を収容するのは accommodate。"
+    },
+    {
+     "text": "We will do our best to ___ your needs.",
+     "accept": [
+      "meet",
+      "accommodate"
+     ],
+     "senseId": "meet.needs",
+     "contextId": "s2-accommodate-1.c1",
+     "ja": "ご要望にお応えできるよう最善を尽くします。",
+     "why": "meet your needs（要望を満たす）。accommodate も可。"
+    },
+    {
+     "text": "We hope to ___ an agreement by Friday.",
+     "accept": [
+      "reach"
+     ],
+     "senseId": "reach.r",
+     "contextId": "s2-accommodate-1.c2",
+     "ja": "金曜までに合意に達したい。",
+     "why": "reach an agreement は定型。"
+    }
+   ],
+   "hints": [
+    "3文目の agreement と組む動詞は1つです。"
+   ],
+   "explanation": "accommodate は「（人数を）収容する」と「（要望に）応じる」。meet は needs / requirements を満たす、reach は agreement / decision に達する。"
+  },
+  {
+   "id": "s2-observe-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "observe"
+   ],
+   "senseIds": [
+    "comply.c",
+    "monitor.m",
+    "observe.obey"
+   ],
+   "directSenseIds": [
+    "observe.obey"
+   ],
+   "contextIds": [
+    "s2-observe-1.c0",
+    "s2-observe-1.c1",
+    "s2-observe-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "comply",
+     "text": "comply"
+    },
+    {
+     "id": "observe",
+     "text": "observe"
+    },
+    {
+     "id": "monitor",
+     "text": "monitor"
+    }
+   ],
+   "slots": [
+    {
+     "text": "All staff must ___ with the new data rules.",
+     "accept": [
+      "comply"
+     ],
+     "senseId": "comply.c",
+     "contextId": "s2-observe-1.c0",
+     "ja": "全スタッフは新しいデータ規則に従わなければならない。",
+     "why": "with を取るのは comply。"
+    },
+    {
+     "text": "Drivers must ___ the speed limit.",
+     "accept": [
+      "observe"
+     ],
+     "senseId": "observe.obey",
+     "contextId": "s2-observe-1.c1",
+     "ja": "運転者は制限速度を守らなければならない。",
+     "why": "規則・制限を守るのは observe（with 不要）。"
+    },
+    {
+     "text": "The team will ___ how customers use the app.",
+     "accept": [
+      "monitor",
+      "observe"
+     ],
+     "senseId": "monitor.m",
+     "contextId": "s2-observe-1.c2",
+     "ja": "チームは顧客がアプリをどう使うかを見守る。",
+     "why": "継続的に見るのは monitor（observe も可）。"
+    }
+   ],
+   "hints": [
+    "with の有無に注目。"
+   ],
+   "explanation": "observe は with なしで規則を「守る」、comply は comply with ～。monitor は継続的に監視・追跡すること。"
+  },
+  {
+   "id": "s2-provision-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "provision"
+   ],
+   "senseIds": [
+    "clause.c",
+    "provision.clause",
+    "supply.s"
+   ],
+   "directSenseIds": [
+    "provision.clause"
+   ],
+   "contextIds": [
+    "s2-provision-1.c0",
+    "s2-provision-1.c1",
+    "s2-provision-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "provision",
+     "text": "provision"
+    },
+    {
+     "id": "clause",
+     "text": "clause"
+    },
+    {
+     "id": "supply",
+     "text": "supply"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The contract includes a ___ for early termination.",
+     "accept": [
+      "provision",
+      "clause"
+     ],
+     "senseId": "provision.clause",
+     "contextId": "s2-provision-1.c0",
+     "ja": "契約には早期解約に関する条項がある。",
+     "why": "契約の条項は provision / clause。"
+    },
+    {
+     "text": "Section 4 is a confidentiality ___.",
+     "accept": [
+      "clause",
+      "provision"
+     ],
+     "senseId": "clause.c",
+     "contextId": "s2-provision-1.c1",
+     "ja": "第4項は秘密保持条項だ。",
+     "why": "confidentiality clause が定型（provision も可）。"
+    },
+    {
+     "text": "Heavy rain cut off the water ___ to the village.",
+     "accept": [
+      "supply"
+     ],
+     "senseId": "supply.s",
+     "contextId": "s2-provision-1.c2",
+     "ja": "大雨で村への給水が断たれた。",
+     "why": "water supply（給水）は定型。"
+    }
+   ],
+   "hints": [
+    "3文目に入る語は1つだけです。"
+   ],
+   "explanation": "契約の文脈では provision ≒ clause（条項）。provision には「供給」の意味もありますが、「給水」は water supply と言います。1・2文目は provision と clause のどちらでも正解です。"
+  },
+  {
+   "id": "s2-execute-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "execute"
+   ],
+   "senseIds": [
+    "execute.sign",
+    "implement.i",
+    "sign.s"
+   ],
+   "directSenseIds": [
+    "execute.sign"
+   ],
+   "contextIds": [
+    "s2-execute-1.c0",
+    "s2-execute-1.c1",
+    "s2-execute-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "execute",
+     "text": "execute"
+    },
+    {
+     "id": "sign",
+     "text": "sign"
+    },
+    {
+     "id": "implement",
+     "text": "implement"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The two CEOs will formally ___ the contract tomorrow.",
+     "accept": [
+      "execute",
+      "sign"
+     ],
+     "senseId": "execute.sign",
+     "contextId": "s2-execute-1.c0",
+     "ja": "両社のCEOは明日、契約を正式に締結する。",
+     "why": "契約を正式に締結するのは execute（sign も可）。"
+    },
+    {
+     "text": "Please ___ your name at the bottom of the form.",
+     "accept": [
+      "sign"
+     ],
+     "senseId": "sign.s",
+     "contextId": "s2-execute-1.c1",
+     "ja": "用紙の下に署名してください。",
+     "why": "名前を書くのは sign。"
+    },
+    {
+     "text": "The team will ___ the new plan in April.",
+     "accept": [
+      "implement",
+      "execute"
+     ],
+     "senseId": "implement.i",
+     "contextId": "s2-execute-1.c2",
+     "ja": "チームは4月に新計画を実施する。",
+     "why": "計画を実施するのは implement（execute も可）。"
+    }
+   ],
+   "hints": [
+    "2文目から決めると解けます。"
+   ],
+   "explanation": "execute は「（計画を）実行する」のほか、契約書では「正式に締結する」。sign your name は「署名する」で execute は使いません。"
+  },
+  {
+   "id": "s2-relieve-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "relieve"
+   ],
+   "senseIds": [
+    "reduce.r",
+    "release.r",
+    "relieve.ease"
+   ],
+   "directSenseIds": [
+    "relieve.ease"
+   ],
+   "contextIds": [
+    "s2-relieve-1.c0",
+    "s2-relieve-1.c1",
+    "s2-relieve-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "relieve",
+     "text": "relieve"
+    },
+    {
+     "id": "release",
+     "text": "release"
+    },
+    {
+     "id": "reduce",
+     "text": "reduce"
+    }
+   ],
+   "slots": [
+    {
+     "text": "This medicine will ___ the pain.",
+     "accept": [
+      "relieve",
+      "reduce"
+     ],
+     "senseId": "relieve.ease",
+     "contextId": "s2-relieve-1.c0",
+     "ja": "この薬は痛みを和らげる。",
+     "why": "痛みを和らげるのは relieve。"
+    },
+    {
+     "text": "The company plans to ___ its new phone in May.",
+     "accept": [
+      "release"
+     ],
+     "senseId": "release.r",
+     "contextId": "s2-relieve-1.c1",
+     "ja": "その会社は5月に新しい電話を発売する予定だ。",
+     "why": "発売するのは release。"
+    },
+    {
+     "text": "We must ___ costs by 10%.",
+     "accept": [
+      "reduce"
+     ],
+     "senseId": "reduce.r",
+     "contextId": "s2-relieve-1.c2",
+     "ja": "コストを10%削減しなければならない。",
+     "why": "数値で減らすのは reduce。relieve costs とは言わない。"
+    }
+   ],
+   "hints": [
+    "3文目の by 10% に注目。"
+   ],
+   "explanation": "relieve は痛み・不安・負担を「和らげる」。release（発売する・解放する）とはつづりが似ているので注意。"
+  },
+  {
+   "id": "s2-regard-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "regard"
+   ],
+   "senseIds": [
+    "consider.c",
+    "regard.consider",
+    "respect.r"
+   ],
+   "directSenseIds": [
+    "regard.consider"
+   ],
+   "contextIds": [
+    "s2-regard-1.c0",
+    "s2-regard-1.c1",
+    "s2-regard-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "regard",
+     "text": "regard"
+    },
+    {
+     "id": "consider",
+     "text": "consider"
+    },
+    {
+     "id": "respect",
+     "text": "respect"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Many people ___ her as the best designer in the company.",
+     "accept": [
+      "regard",
+      "consider"
+     ],
+     "senseId": "regard.consider",
+     "contextId": "s2-regard-1.c0",
+     "ja": "多くの人が彼女を社内で最高のデザイナーだとみなしている。",
+     "why": "regard A as B（AをBとみなす）。"
+    },
+    {
+     "text": "Please ___ the environment before printing this email.",
+     "accept": [
+      "consider"
+     ],
+     "senseId": "consider.c",
+     "contextId": "s2-regard-1.c1",
+     "ja": "このメールを印刷する前に環境のことを考えてください。",
+     "why": "考慮するのは consider。"
+    },
+    {
+     "text": "We ___ your privacy and never share your data.",
+     "accept": [
+      "respect"
+     ],
+     "senseId": "respect.r",
+     "contextId": "s2-regard-1.c2",
+     "ja": "当社はお客様のプライバシーを尊重し、データを共有しません。",
+     "why": "尊重するのは respect。"
+    }
+   ],
+   "hints": [
+    "as に注目。"
+   ],
+   "explanation": "regard A as B は「AをBとみなす」。highly regarded（高く評価されている）も頻出。consider は「よく考える」、respect は「尊重する」。"
+  },
+  {
+   "id": "s2-dispatch-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "dispatch"
+   ],
+   "senseIds": [
+    "assign.a",
+    "deliver.d",
+    "dispatch.send"
+   ],
+   "directSenseIds": [
+    "dispatch.send"
+   ],
+   "contextIds": [
+    "s2-dispatch-1.c0",
+    "s2-dispatch-1.c1",
+    "s2-dispatch-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "dispatch",
+     "text": "dispatch"
+    },
+    {
+     "id": "deliver",
+     "text": "deliver"
+    },
+    {
+     "id": "assign",
+     "text": "assign"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The warehouse will ___ your order within 24 hours of payment.",
+     "accept": [
+      "dispatch",
+      "deliver"
+     ],
+     "senseId": "dispatch.send",
+     "contextId": "s2-dispatch-1.c0",
+     "ja": "倉庫は支払いから24時間以内に注文品を発送します。",
+     "why": "倉庫から送り出すのは dispatch。"
+    },
+    {
+     "text": "The driver will ___ the package directly to your door.",
+     "accept": [
+      "deliver"
+     ],
+     "senseId": "deliver.d",
+     "contextId": "s2-dispatch-1.c1",
+     "ja": "ドライバーが荷物を玄関まで直接お届けします。",
+     "why": "玄関まで届けるのは deliver。"
+    },
+    {
+     "text": "The manager will ___ each employee a specific task.",
+     "accept": [
+      "assign"
+     ],
+     "senseId": "assign.a",
+     "contextId": "s2-dispatch-1.c2",
+     "ja": "マネージャーは各社員に具体的な仕事を割り当てる。",
+     "why": "A に B を割り当てるのは assign A B。"
+    }
+   ],
+   "hints": [
+    "2文目は『玄関まで』届ける側です。"
+   ],
+   "explanation": "dispatch は「（荷物を）発送する・（人を）派遣する」で出発側の動作、deliver は相手に「届ける」到着側の動作です。"
+  },
+  {
+   "id": "s2-acknowledge-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "acknowledge"
+   ],
+   "senseIds": [
+    "acknowledge.receipt",
+    "admit.a",
+    "appreciate.a"
+   ],
+   "directSenseIds": [
+    "acknowledge.receipt"
+   ],
+   "contextIds": [
+    "s2-acknowledge-1.c0",
+    "s2-acknowledge-1.c1",
+    "s2-acknowledge-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "acknowledge",
+     "text": "acknowledge"
+    },
+    {
+     "id": "admit",
+     "text": "admit"
+    },
+    {
+     "id": "appreciate",
+     "text": "appreciate"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Please ___ receipt of this email by replying.",
+     "accept": [
+      "acknowledge"
+     ],
+     "senseId": "acknowledge.receipt",
+     "contextId": "s2-acknowledge-1.c0",
+     "ja": "返信してこのメールの受領をお知らせください。",
+     "why": "acknowledge receipt of ～ は定型。"
+    },
+    {
+     "text": "He refused to ___ that he had made a mistake.",
+     "accept": [
+      "admit",
+      "acknowledge"
+     ],
+     "senseId": "admit.a",
+     "contextId": "s2-acknowledge-1.c1",
+     "ja": "彼は自分が間違えたことを認めようとしなかった。",
+     "why": "誤りを認めるのは admit（acknowledge も可）。"
+    },
+    {
+     "text": "We really ___ your help with the event.",
+     "accept": [
+      "appreciate"
+     ],
+     "senseId": "appreciate.a",
+     "contextId": "s2-acknowledge-1.c2",
+     "ja": "イベントへのご協力に心から感謝します。",
+     "why": "感謝するのは appreciate。"
+    }
+   ],
+   "hints": [
+    "1文目の receipt と組む語は1つです。"
+   ],
+   "explanation": "acknowledge は「（事実を）認める」「（受け取ったことを）知らせる」。acknowledge receipt はビジネスメールの定型表現です。"
+  },
+  {
+   "id": "d2-minutes-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "minutes"
+   ],
+   "senseIds": [
+    "minutes.record",
+    "minutes.time"
+   ],
+   "directSenseIds": [
+    "minutes.record"
+   ],
+   "contextIds": [
+    "d2-minutes-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "会議の翌朝、同僚同士の会話。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I missed yesterday's meeting. What did I miss?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Sure. I'll forward them to you now."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Quite a lot. Ms. Tanaka took the minutes, so you can read them.",
+     "senseId": "minutes.record",
+     "ja": "けっこうあったよ。田中さんが議事録を取ったから読めるよ。",
+     "contextId": "d2-minutes-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Great. Could you send me a copy?",
+     "ja": "よかった。コピーを送ってもらえる？"
+    },
+    {
+     "id": "c",
+     "text": "The meeting only lasted fifteen minutes.",
+     "senseId": "minutes.time",
+     "ja": "会議は15分しかなかったよ。",
+     "contextId": "d2-minutes-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "A が「コピーを送って」と頼み、B が「それら（them）を転送する」と答えるので、前に送れる文書＝議事録の話が必要。",
+   "hints": [
+    "最後の them が指すものは？"
+   ],
+   "explanation": "minutes は会議の文脈では「議事録」（take the minutes＝議事録を取る）。時間の「分」の minutes では、送る物がありません。"
+  },
+  {
+   "id": "d2-subject-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "subject"
+   ],
+   "senseIds": [
+    "subject.condition",
+    "subject.school"
+   ],
+   "directSenseIds": [
+    "subject.condition"
+   ],
+   "contextIds": [
+    "d2-subject-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "旅行会社のカウンターで。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "Can I change the date of my tour later?"
+    },
+    {
+     "speaker": "係員",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "係員",
+     "text": "It's 2,000 yen per change."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes, but changes are subject to a fee.",
+     "senseId": "subject.condition",
+     "ja": "はい、ただし変更には手数料がかかります。",
+     "contextId": "d2-subject-1.a"
+    },
+    {
+     "id": "b",
+     "text": "I see. How much is it?",
+     "ja": "なるほど。おいくらですか。"
+    },
+    {
+     "id": "c",
+     "text": "My favorite subject in school was history.",
+     "senseId": "subject.school",
+     "ja": "学生時代の好きな科目は歴史でした。",
+     "contextId": "d2-subject-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "客が「いくら？」と聞き、係員が金額を答えるので、前に料金がかかるという話が必要。",
+   "hints": [
+    "最後は金額の答えです。"
+   ],
+   "explanation": "be subject to a fee は「手数料の対象になる」。subject to change（変更の可能性あり）、subject to approval（承認が条件）も同じ形です。"
+  },
+  {
+   "id": "d2-accommodate-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "accommodate"
+   ],
+   "senseIds": [
+    "accommodate.house",
+    "accommodate.meet"
+   ],
+   "directSenseIds": [
+    "accommodate.meet"
+   ],
+   "contextIds": [
+    "d2-accommodate-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "ホテルへの予約電話。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "One of us uses a wheelchair. Will that be a problem?"
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "スタッフ",
+     "text": "Certainly. I'll note that in your reservation."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Not at all. We can easily accommodate guests with special needs.",
+     "senseId": "accommodate.meet",
+     "ja": "まったく問題ありません。特別な配慮が必要なお客様にも対応できます。",
+     "contextId": "d2-accommodate-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Wonderful. Could we have a room near the elevator?",
+     "ja": "よかった。エレベーターの近くの部屋にできますか。"
+    },
+    {
+     "id": "c",
+     "text": "Our banquet hall can accommodate 300 people.",
+     "senseId": "accommodate.house",
+     "ja": "宴会場は300人収容できます。",
+     "contextId": "d2-accommodate-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "「問題になりますか」への答えで、客が「よかった」と続けるので、対応できると伝えるセリフ。",
+   "hints": [
+    "客は『問題ないか』を聞いています。"
+   ],
+   "explanation": "accommodate は人数なら「収容する」、needs / requests なら「応じる・配慮する」。宴会場の収容人数は質問の答えになっていません。"
+  },
+  {
+   "id": "d2-commit-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "commit"
+   ],
+   "senseIds": [
+    "commit.crime",
+    "commit.dedicate"
+   ],
+   "directSenseIds": [
+    "commit.dedicate"
+   ],
+   "contextIds": [
+    "d2-commit-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "採用面接で。",
+   "lines": [
+    {
+     "speaker": "面接官",
+     "text": "This job sometimes requires working on weekends."
+    },
+    {
+     "speaker": "応募者",
+     "blank": 0
+    },
+    {
+     "speaker": "面接官",
+     "blank": 1
+    },
+    {
+     "speaker": "応募者",
+     "text": "Yes. I led a team project during our busiest season last year."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "I understand. I'm fully committed to meeting deadlines.",
+     "senseId": "commit.dedicate",
+     "ja": "承知しています。締め切りを守ることに全力で取り組みます。",
+     "contextId": "d2-commit-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Good. Do you have experience working under pressure?",
+     "ja": "結構です。プレッシャーの中で働いた経験はありますか。"
+    },
+    {
+     "id": "c",
+     "text": "The police say he committed the crime alone.",
+     "senseId": "commit.crime",
+     "ja": "警察は彼が単独で犯行に及んだと言っている。",
+     "contextId": "d2-commit-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "週末勤務の話への応募者の答えで、面接官が「結構です」と次の質問に進む流れ。",
+   "hints": [
+    "面接の場面です。"
+   ],
+   "explanation": "be committed to ～ は「～に全力で取り組む・約束する」（to の後は名詞・動名詞）。commit a crime は「罪を犯す」。"
+  },
+  {
+   "id": "d2-relieve-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "relieve"
+   ],
+   "senseIds": [
+    "relieve.ease",
+    "relieve.replace"
+   ],
+   "directSenseIds": [
+    "relieve.replace"
+   ],
+   "contextIds": [
+    "d2-relieve-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "ホテルのフロント。早番のスタッフ同士。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "You've been at the front desk since 6 a.m."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks! I'll be back in an hour."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "I know. Is anyone coming to relieve me soon?",
+     "senseId": "relieve.replace",
+     "ja": "そうなんだ。誰か交代に来てくれるかな。",
+     "contextId": "d2-relieve-1.a"
+    },
+    {
+     "id": "b",
+     "text": "I can take over now. Go and have lunch.",
+     "ja": "今から代わるよ。お昼に行ってきて。"
+    },
+    {
+     "id": "c",
+     "text": "This cream will relieve the itching.",
+     "senseId": "relieve.ease",
+     "ja": "このクリームでかゆみが和らぎます。",
+     "contextId": "d2-relieve-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "A が「代わるよ」と申し出て、B が「1時間で戻る」と答えるので、前に交代を求めるセリフが必要。",
+   "hints": [
+    "B は休憩に行きたい様子です。"
+   ],
+   "explanation": "relieve は痛みを「和らげる」のほか、人を目的語にして「（交代して）任務から解放する」。relieve me＝私と交代する。"
+  },
+  {
+   "id": "d2-appropriate-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "appropriate"
+   ],
+   "senseIds": [
+    "appropriate.allocate",
+    "appropriate.suitable"
+   ],
+   "directSenseIds": [
+    "appropriate.suitable"
+   ],
+   "contextIds": [
+    "d2-appropriate-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "新入社員が上司に服装を相談する。",
+   "lines": [
+    {
+     "speaker": "新入社員",
+     "text": "What should I wear to the dinner with the client?"
+    },
+    {
+     "speaker": "上司",
+     "blank": 0
+    },
+    {
+     "speaker": "新入社員",
+     "blank": 1
+    },
+    {
+     "speaker": "上司",
+     "text": "No, a jacket is enough."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Business casual is appropriate.",
+     "senseId": "appropriate.suitable",
+     "ja": "ビジネスカジュアルで適切だよ。",
+     "contextId": "d2-appropriate-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Should I wear a tie?",
+     "ja": "ネクタイは必要ですか。"
+    },
+    {
+     "id": "c",
+     "text": "The city appropriated funds for a new park.",
+     "senseId": "appropriate.allocate",
+     "ja": "市は新しい公園に資金を充当した。",
+     "contextId": "d2-appropriate-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "服装の質問への答えで、最後に「いいえ、ジャケットで十分」と続くので、間にネクタイの質問が入る。",
+   "hints": [
+    "上司の最後の答えは No で始まります。"
+   ],
+   "explanation": "appropriate は形容詞で「適切な」。動詞の appropriate は「（資金を）充当する」で、発音も違います（形容詞は語尾が「リット」、動詞は「リエイト」）。"
+  },
+  {
+   "id": "d2-spell-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "spell"
+   ],
+   "senseIds": [
+    "spell.letters",
+    "spell.period"
+   ],
+   "directSenseIds": [
+    "spell.letters"
+   ],
+   "contextIds": [
+    "d2-spell-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "電話で予約を受ける。",
+   "lines": [
+    {
+     "speaker": "スタッフ",
+     "text": "Could I have your name, please?"
+    },
+    {
+     "speaker": "客",
+     "text": "It's Siobhan Kelly."
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "スタッフ",
+     "text": "Thank you, Ms. Kelly. Your table is booked for seven."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Sorry, could you spell your first name?",
+     "senseId": "spell.letters",
+     "ja": "すみません、名前のつづりを教えていただけますか。",
+     "contextId": "d2-spell-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Sure. It's S-I-O-B-H-A-N.",
+     "ja": "はい。S-I-O-B-H-A-N です。"
+    },
+    {
+     "id": "c",
+     "text": "We've had a long spell of dry weather.",
+     "senseId": "spell.period",
+     "ja": "乾燥した天気が長く続いていますね。",
+     "contextId": "d2-spell-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "客が1文字ずつ答えているので、その前はつづりを尋ねるセリフ。",
+   "hints": [
+    "客は文字を1つずつ言っています。"
+   ],
+   "explanation": "spell は動詞で「つづる」。a spell of ～ は「（天候などの）ひと続きの期間」で、名前の確認とは関係ありません。"
+  },
+  {
+   "id": "d2-secure-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "secure"
+   ],
+   "senseIds": [
+    "secure.obtain",
+    "secure.safe"
+   ],
+   "directSenseIds": [
+    "secure.obtain"
+   ],
+   "contextIds": [
+    "d2-secure-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "出張の準備をする同僚同士。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "The conference hotel is almost fully booked."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Perfect. Then we won't need a taxi every morning."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Then let's book today to secure rooms for the whole team.",
+     "senseId": "secure.obtain",
+     "ja": "じゃあ今日予約してチーム全員の部屋を確保しよう。",
+     "contextId": "d2-secure-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Good idea. I'll reserve three rooms within walking distance of the venue.",
+     "ja": "そうだね。会場から歩ける距離で3部屋予約するよ。"
+    },
+    {
+     "id": "c",
+     "text": "Please keep your laptop in a secure place.",
+     "senseId": "secure.safe",
+     "ja": "ノートPCは安全な場所に保管してください。",
+     "contextId": "d2-secure-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "ホテルがほぼ満室という話に対し、A が「いい考え。3部屋予約する」と応じるので、前に予約の提案が必要。",
+   "hints": [
+    "A は B の提案に賛成しています。"
+   ],
+   "explanation": "secure は動詞で「（努力して）確保する」（secure rooms / funding / a contract）。形容詞の secure は「安全な」。"
+  },
+  {
+   "id": "r2-provision-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "provision"
+   ],
+   "senseIds": [
+    "provision.clause",
+    "provision.food",
+    "provision.supply"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-provision-1.a",
+    "r2-provision-1.b",
+    "r2-provision-1.c",
+    "r2-provision-1.d",
+    "r2-provision-1.e",
+    "r2-provision-1.f",
+    "r2-provision-1.g",
+    "r2-provision-1.h",
+    "r2-provision-1.i",
+    "r2-provision-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "The contract has a provision for early cancellation.",
+     "word": "provision",
+     "senseId": "provision.clause",
+     "ja": "契約には早期解約の条項がある。",
+     "contextId": "r2-provision-1.a"
+    },
+    {
+     "id": "b",
+     "text": "The city is responsible for the provision of clean water.",
+     "word": "provision",
+     "senseId": "provision.supply",
+     "ja": "市はきれいな水の供給に責任を負う。",
+     "contextId": "r2-provision-1.b"
+    },
+    {
+     "id": "c",
+     "text": "The hikers carried provisions for three days.",
+     "word": "provision",
+     "senseId": "provision.food",
+     "ja": "登山者たちは3日分の食料を持っていた。",
+     "contextId": "r2-provision-1.c"
+    },
+    {
+     "id": "d",
+     "text": "A new provision was added to the lease.",
+     "word": "provision",
+     "senseId": "provision.clause",
+     "ja": "賃貸契約に新しい条項が加えられた。",
+     "contextId": "r2-provision-1.d"
+    },
+    {
+     "id": "e",
+     "text": "We bought provisions for the camping trip.",
+     "word": "provision",
+     "senseId": "provision.food",
+     "ja": "キャンプ旅行用の食料を買った。",
+     "contextId": "r2-provision-1.e"
+    },
+    {
+     "id": "f",
+     "text": "The provision of free meals helped many families.",
+     "word": "provision",
+     "senseId": "provision.supply",
+     "ja": "無料の食事の提供は多くの家族を助けた。",
+     "contextId": "r2-provision-1.f"
+    },
+    {
+     "id": "g",
+     "text": "The lease includes a provision on pets.",
+     "word": "provision",
+     "senseId": "provision.clause",
+     "ja": "賃貸契約にはペットに関する条項がある。",
+     "contextId": "r2-provision-1.g"
+    },
+    {
+     "id": "h",
+     "text": "Provisions ran low during the storm.",
+     "word": "provision",
+     "senseId": "provision.food",
+     "ja": "嵐の間に食料が乏しくなった。",
+     "contextId": "r2-provision-1.h"
+    },
+    {
+     "id": "i",
+     "text": "The provision of training is free for new staff.",
+     "word": "provision",
+     "senseId": "provision.supply",
+     "ja": "新しいスタッフへの研修の提供は無料だ。",
+     "contextId": "r2-provision-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Under this provision, either side may cancel.",
+     "word": "provision",
+     "senseId": "provision.clause",
+     "ja": "この条項に基づき、どちらの側も解約できる。",
+     "contextId": "r2-provision-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "provision.clause",
+     "word": "provision",
+     "ja": "provision が「条項」",
+     "en": "provision = a clause in a contract"
+    },
+    {
+     "senseId": "provision.supply",
+     "word": "provision",
+     "ja": "provision が「供給・提供」",
+     "en": "provision = the act of supplying"
+    },
+    {
+     "senseId": "provision.food",
+     "word": "provision",
+     "ja": "provisions が「食料」",
+     "en": "provisions = food and supplies"
+    }
+   ],
+   "hints": [
+    "終点は右側の2段目です。"
+   ],
+   "explanation": "provision は契約では「条項」、the provision of ～ で「～の供給・提供」、複数形 provisions で「食料・必需品」。契約の話か、of ～ が続く提供の話か、複数形で物資の話かで見分けます。"
+  },
+  {
+   "id": "r2-address-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "address"
+   ],
+   "senseIds": [
+    "address.deal",
+    "address.location",
+    "address.speak"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-address-1.k",
+    "r2-address-1.l",
+    "r2-address-1.m",
+    "r2-address-1.n",
+    "r2-address-1.o",
+    "r2-address-1.p",
+    "r2-address-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "I changed my email address last week.",
+     "word": "address",
+     "senseId": "address.location",
+     "ja": "先週メールアドレスを変えた。",
+     "contextId": "r2-address-1.k"
+    },
+    {
+     "id": "l",
+     "text": "We must address these safety concerns.",
+     "word": "address",
+     "senseId": "address.deal",
+     "ja": "これらの安全上の懸念に対処しなければならない。",
+     "contextId": "r2-address-1.l"
+    },
+    {
+     "id": "m",
+     "text": "Please address the letter to the sales manager.",
+     "word": "address",
+     "senseId": "address.direct",
+     "ja": "手紙は営業部長宛てにしてください。",
+     "contextId": "r2-address-1.m"
+    },
+    {
+     "id": "n",
+     "text": "She addressed the audience in three languages.",
+     "word": "address",
+     "senseId": "address.speak",
+     "ja": "彼女は3か国語で聴衆に語りかけた。",
+     "contextId": "r2-address-1.n"
+    },
+    {
+     "id": "o",
+     "text": "The new manager quickly addressed the staff shortage.",
+     "word": "address",
+     "senseId": "address.deal",
+     "ja": "新任のマネージャーは人手不足にすぐ対処した。",
+     "contextId": "r2-address-1.o"
+    },
+    {
+     "id": "p",
+     "text": "The president will address the nation tonight.",
+     "word": "address",
+     "senseId": "address.speak",
+     "ja": "大統領は今夜国民に向けて演説する。",
+     "contextId": "r2-address-1.p"
+    },
+    {
+     "id": "q",
+     "text": "Please send the invoice to our new address.",
+     "word": "address",
+     "senseId": "address.location",
+     "ja": "請求書は新しい住所に送ってください。",
+     "contextId": "r2-address-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "address.deal",
+     "word": "address",
+     "ja": "address が「対処する」",
+     "en": "address = deal with"
+    },
+    {
+     "senseId": "address.speak",
+     "word": "address",
+     "ja": "address が「演説する・話しかける」",
+     "en": "address = speak to"
+    },
+    {
+     "senseId": "address.location",
+     "word": "address",
+     "ja": "address が「住所・アドレス」",
+     "en": "address = where you live / receive mail"
+    }
+   ],
+   "hints": [
+    "始点と終点は真ん中の段の左右です。"
+   ],
+   "explanation": "address の目的語が問題・懸念なら「対処する」、聴衆・国民なら「演説する」、名詞なら「住所」。address A to B は「A を B 宛てにする」です。"
+  },
+  {
+   "id": "r2-observe-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "observe"
+   ],
+   "senseIds": [
+    "observe.celebrate",
+    "observe.obey",
+    "observe.watch"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-observe-1.a",
+    "r2-observe-1.b",
+    "r2-observe-1.c",
+    "r2-observe-1.d",
+    "r2-observe-1.e",
+    "r2-observe-1.f",
+    "r2-observe-1.g",
+    "r2-observe-1.h",
+    "r2-observe-1.i",
+    "r2-observe-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "We observed a change in customer behavior.",
+     "word": "observe",
+     "senseId": "observe.watch",
+     "ja": "顧客の行動に変化があることに気づいた。",
+     "contextId": "r2-observe-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Many families observe the holiday quietly.",
+     "word": "observe",
+     "senseId": "observe.celebrate",
+     "ja": "多くの家族はその祝日を静かに過ごす。",
+     "contextId": "r2-observe-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Did you observe anything unusual last night?",
+     "word": "observe",
+     "senseId": "observe.watch",
+     "ja": "昨夜、何か変わったことに気づきましたか。",
+     "contextId": "r2-observe-1.c"
+    },
+    {
+     "id": "d",
+     "text": "All drivers must observe the speed limit.",
+     "word": "observe",
+     "senseId": "observe.obey",
+     "ja": "すべての運転者は制限速度を守らなければならない。",
+     "contextId": "r2-observe-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Researchers observed the animals at night.",
+     "word": "observe",
+     "senseId": "observe.watch",
+     "ja": "研究者たちは夜に動物を観察した。",
+     "contextId": "r2-observe-1.e"
+    },
+    {
+     "id": "f",
+     "text": "Japan observes Respect for the Aged Day in September.",
+     "word": "observe",
+     "senseId": "observe.celebrate",
+     "ja": "日本では9月に敬老の日を祝う。",
+     "contextId": "r2-observe-1.f"
+    },
+    {
+     "id": "g",
+     "text": "Visitors must observe the dress code.",
+     "word": "observe",
+     "senseId": "observe.obey",
+     "ja": "来訪者は服装規定を守らなければならない。",
+     "contextId": "r2-observe-1.g"
+    },
+    {
+     "id": "h",
+     "text": "Please observe the no-smoking rule.",
+     "word": "observe",
+     "senseId": "observe.obey",
+     "ja": "禁煙の規則を守ってください。",
+     "contextId": "r2-observe-1.h"
+    },
+    {
+     "id": "i",
+     "text": "Astronomers observe the stars from this hill.",
+     "word": "observe",
+     "senseId": "observe.watch",
+     "ja": "天文学者はこの丘から星を観測する。",
+     "contextId": "r2-observe-1.i"
+    },
+    {
+     "id": "j",
+     "text": "The company observes all national holidays.",
+     "word": "observe",
+     "senseId": "observe.celebrate",
+     "ja": "その会社は国民の祝日をすべて休みにしている。",
+     "contextId": "r2-observe-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "observe.obey",
+     "word": "observe",
+     "ja": "observe が「守る」",
+     "en": "observe = obey a rule"
+    },
+    {
+     "senseId": "observe.watch",
+     "word": "observe",
+     "ja": "observe が「観察する・気づく」",
+     "en": "observe = watch carefully"
+    },
+    {
+     "senseId": "observe.celebrate",
+     "word": "observe",
+     "ja": "observe が「（祝日を）祝う」",
+     "en": "observe = celebrate a holiday"
+    }
+   ],
+   "hints": [
+    "1枚目は『守る』のカードです。"
+   ],
+   "explanation": "observe の目的語が規則なら「守る」、動物・変化なら「観察する・気づく」、祝日なら「祝う（休日として守る）」です。"
+  },
+  {
+   "id": "r2-acknowledge-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "acknowledge"
+   ],
+   "senseIds": [
+    "acknowledge.admit",
+    "acknowledge.receipt",
+    "acknowledge.thank"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-acknowledge-1.k",
+    "r2-acknowledge-1.l",
+    "r2-acknowledge-1.m",
+    "r2-acknowledge-1.n",
+    "r2-acknowledge-1.o",
+    "r2-acknowledge-1.p",
+    "r2-acknowledge-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "He acknowledged that he had made an error.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.admit",
+     "ja": "彼は自分が誤りを犯したことを認めた。",
+     "contextId": "r2-acknowledge-1.k"
+    },
+    {
+     "id": "l",
+     "text": "Please acknowledge receipt of this email.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.receipt",
+     "ja": "このメールの受領をお知らせください。",
+     "contextId": "r2-acknowledge-1.l"
+    },
+    {
+     "id": "m",
+     "text": "We acknowledge the support of our sponsors.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.thank",
+     "ja": "スポンサーのご支援に感謝します。",
+     "contextId": "r2-acknowledge-1.m"
+    },
+    {
+     "id": "n",
+     "text": "She acknowledged my message with a short reply.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.receipt",
+     "ja": "彼女は短い返信で私のメッセージを受け取ったと知らせてきた。",
+     "contextId": "r2-acknowledge-1.n"
+    },
+    {
+     "id": "o",
+     "text": "The author acknowledged her editor in the book.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.thank",
+     "ja": "著者は本の中で編集者への謝意を記した。",
+     "contextId": "r2-acknowledge-1.o"
+    },
+    {
+     "id": "p",
+     "text": "The company acknowledged the problem publicly.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.admit",
+     "ja": "会社は問題を公に認めた。",
+     "contextId": "r2-acknowledge-1.p"
+    },
+    {
+     "id": "q",
+     "text": "I am writing to acknowledge your application.",
+     "word": "acknowledge",
+     "senseId": "acknowledge.receipt",
+     "ja": "ご応募を受け付けたことをお知らせします。",
+     "contextId": "r2-acknowledge-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "acknowledge.admit",
+     "word": "acknowledge",
+     "ja": "acknowledge が「認める」",
+     "en": "acknowledge = admit"
+    },
+    {
+     "senseId": "acknowledge.receipt",
+     "word": "acknowledge",
+     "ja": "acknowledge が「受け取ったと知らせる」",
+     "en": "acknowledge = confirm you received"
+    },
+    {
+     "senseId": "acknowledge.thank",
+     "word": "acknowledge",
+     "ja": "acknowledge が「謝意を表す」",
+     "en": "acknowledge = thank publicly"
+    }
+   ],
+   "hints": [
+    "始点と終点は真ん中の段の左右です。"
+   ],
+   "explanation": "acknowledge は「（存在・事実を）認める」が核で、誤りを認める、受け取ったことを認めて知らせる、貢献を認めて謝意を表す、と使われます。"
+  },
+  {
+   "id": "r2-exercise-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "exercise"
+   ],
+   "senseIds": [
+    "exercise.physical",
+    "exercise.practice",
+    "exercise.use"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-exercise-1.a",
+    "r2-exercise-1.b",
+    "r2-exercise-1.c",
+    "r2-exercise-1.d",
+    "r2-exercise-1.e",
+    "r2-exercise-1.f",
+    "r2-exercise-1.g",
+    "r2-exercise-1.h",
+    "r2-exercise-1.i",
+    "r2-exercise-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "Doctors recommend 30 minutes of exercise a day.",
+     "word": "exercise",
+     "senseId": "exercise.physical",
+     "ja": "医師は1日30分の運動を勧めている。",
+     "contextId": "r2-exercise-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Shareholders can exercise their right to vote.",
+     "word": "exercise",
+     "senseId": "exercise.use",
+     "ja": "株主は議決権を行使できる。",
+     "contextId": "r2-exercise-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Do the listening exercises in Unit 3.",
+     "word": "exercise",
+     "senseId": "exercise.practice",
+     "ja": "第3課のリスニング練習問題をやりなさい。",
+     "contextId": "r2-exercise-1.c"
+    },
+    {
+     "id": "d",
+     "text": "Managers should exercise caution with new suppliers.",
+     "word": "exercise",
+     "senseId": "exercise.use",
+     "ja": "管理職は新しい取引先に注意を払うべきだ。",
+     "contextId": "r2-exercise-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Try the exercises at the end of the chapter.",
+     "word": "exercise",
+     "senseId": "exercise.practice",
+     "ja": "章末の練習問題をやってみよう。",
+     "contextId": "r2-exercise-1.e"
+    },
+    {
+     "id": "f",
+     "text": "Swimming is good exercise for the whole body.",
+     "word": "exercise",
+     "senseId": "exercise.physical",
+     "ja": "水泳は全身に良い運動だ。",
+     "contextId": "r2-exercise-1.f"
+    },
+    {
+     "id": "g",
+     "text": "Daily exercise improves sleep.",
+     "word": "exercise",
+     "senseId": "exercise.physical",
+     "ja": "毎日の運動は睡眠を改善する。",
+     "contextId": "r2-exercise-1.g"
+    },
+    {
+     "id": "h",
+     "text": "These exercises help you learn new words.",
+     "word": "exercise",
+     "senseId": "exercise.practice",
+     "ja": "これらの練習問題で新しい単語を覚えられる。",
+     "contextId": "r2-exercise-1.h"
+    },
+    {
+     "id": "i",
+     "text": "Judges must exercise great care in such cases.",
+     "word": "exercise",
+     "senseId": "exercise.use",
+     "ja": "裁判官はそのような事件では細心の注意を払わなければならない。",
+     "contextId": "r2-exercise-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Stretching is a gentle form of exercise.",
+     "word": "exercise",
+     "senseId": "exercise.physical",
+     "ja": "ストレッチは穏やかな運動だ。",
+     "contextId": "r2-exercise-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "exercise.physical",
+     "word": "exercise",
+     "ja": "exercise が「運動」",
+     "en": "exercise = physical activity"
+    },
+    {
+     "senseId": "exercise.use",
+     "word": "exercise",
+     "ja": "exercise が「（権利・注意を）行使する」",
+     "en": "exercise = use a right or quality"
+    },
+    {
+     "senseId": "exercise.practice",
+     "word": "exercise",
+     "ja": "exercise が「練習問題」",
+     "en": "exercise = a practice task"
+    }
+   ],
+   "hints": [
+    "2枚目は動詞の exercise です。"
+   ],
+   "explanation": "exercise は名詞で「運動」「練習問題」、動詞で権利・注意・裁量を「行使する・働かせる」。数えられる exercises は練習問題のことが多いです。"
+  },
+  {
+   "id": "r2-spell-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "spell"
+   ],
+   "senseIds": [
+    "spell.letters",
+    "spell.magic",
+    "spell.period"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-spell-1.k",
+    "r2-spell-1.l",
+    "r2-spell-1.m",
+    "r2-spell-1.n",
+    "r2-spell-1.o",
+    "r2-spell-1.p",
+    "r2-spell-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "In the story, the princess was under a spell.",
+     "word": "spell",
+     "senseId": "spell.magic",
+     "ja": "物語の中で、王女は魔法にかけられていた。",
+     "contextId": "r2-spell-1.k"
+    },
+    {
+     "id": "l",
+     "text": "How do you spell 'receipt'?",
+     "word": "spell",
+     "senseId": "spell.letters",
+     "ja": "receipt はどうつづりますか。",
+     "contextId": "r2-spell-1.l"
+    },
+    {
+     "id": "m",
+     "text": "The team went through a difficult spell last year.",
+     "word": "spell",
+     "senseId": "spell.period",
+     "ja": "そのチームは昨年、苦しい時期を過ごした。",
+     "contextId": "r2-spell-1.m"
+    },
+    {
+     "id": "n",
+     "text": "We had a cold spell in early April.",
+     "word": "spell",
+     "senseId": "spell.period",
+     "ja": "4月の初めに寒い日が続いた。",
+     "contextId": "r2-spell-1.n"
+    },
+    {
+     "id": "o",
+     "text": "Could you spell your last name for me?",
+     "word": "spell",
+     "senseId": "spell.letters",
+     "ja": "名字のつづりを教えていただけますか。",
+     "contextId": "r2-spell-1.o"
+    },
+    {
+     "id": "p",
+     "text": "A brief spell of rain delayed the delivery.",
+     "word": "spell",
+     "senseId": "spell.period",
+     "ja": "短い間の雨で配達が遅れた。",
+     "contextId": "r2-spell-1.p"
+    },
+    {
+     "id": "q",
+     "text": "The witch cast a spell on the prince.",
+     "word": "spell",
+     "senseId": "spell.magic",
+     "ja": "魔女は王子に魔法をかけた。",
+     "contextId": "r2-spell-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "spell.letters",
+     "word": "spell",
+     "ja": "spell が「つづる」",
+     "en": "spell = say or write the letters"
+    },
+    {
+     "senseId": "spell.period",
+     "word": "spell",
+     "ja": "spell が「ひと続きの期間」",
+     "en": "spell = a short period"
+    },
+    {
+     "senseId": "spell.magic",
+     "word": "spell",
+     "ja": "spell が「呪文・魔法」",
+     "en": "spell = magic words"
+    }
+   ],
+   "hints": [
+    "始点と終点は真ん中の段の左右です。"
+   ],
+   "explanation": "spell は動詞で「つづる」、名詞で「（天候などの）ひと続きの期間」「呪文・魔法」。リスト2の a brief spell of rain は期間の意味です。"
+  },
+  {
+   "id": "r2-regard-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "regard"
+   ],
+   "senseIds": [
+    "regard.consider",
+    "regard.point",
+    "regard.regards"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-regard-1.a",
+    "r2-regard-1.b",
+    "r2-regard-1.c",
+    "r2-regard-1.d",
+    "r2-regard-1.e",
+    "r2-regard-1.f",
+    "r2-regard-1.g",
+    "r2-regard-1.h",
+    "r2-regard-1.i",
+    "r2-regard-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "We have no complaints in that regard.",
+     "word": "regard",
+     "senseId": "regard.point",
+     "ja": "その点については不満はない。",
+     "contextId": "r2-regard-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Many regard him as the best chef in town.",
+     "word": "regard",
+     "senseId": "regard.consider",
+     "ja": "多くの人が彼を町一番の料理人だとみなしている。",
+     "contextId": "r2-regard-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Regards, Emily Chen",
+     "word": "regard",
+     "senseId": "regard.regards",
+     "ja": "よろしくお願いします。エミリー・チェン",
+     "contextId": "r2-regard-1.c"
+    },
+    {
+     "id": "d",
+     "text": "She is highly regarded in the industry.",
+     "word": "regard",
+     "senseId": "regard.consider",
+     "ja": "彼女は業界で高く評価されている。",
+     "contextId": "r2-regard-1.d"
+    },
+    {
+     "id": "e",
+     "text": "In this regard, the new plan is better.",
+     "word": "regard",
+     "senseId": "regard.point",
+     "ja": "この点では、新しい案のほうが良い。",
+     "contextId": "r2-regard-1.e"
+    },
+    {
+     "id": "f",
+     "text": "Please give my regards to your parents.",
+     "word": "regard",
+     "senseId": "regard.regards",
+     "ja": "ご両親によろしくお伝えください。",
+     "contextId": "r2-regard-1.f"
+    },
+    {
+     "id": "g",
+     "text": "With regard to your request, we need more time.",
+     "word": "regard",
+     "senseId": "regard.about",
+     "ja": "ご依頼に関しては、もう少し時間が必要です。",
+     "contextId": "r2-regard-1.g"
+    },
+    {
+     "id": "h",
+     "text": "He regards the plan as too risky.",
+     "word": "regard",
+     "senseId": "regard.consider",
+     "ja": "彼はその計画を危険すぎるとみなしている。",
+     "contextId": "r2-regard-1.h"
+    },
+    {
+     "id": "i",
+     "text": "In many regards, this year was a success.",
+     "word": "regard",
+     "senseId": "regard.point",
+     "ja": "多くの点で、今年は成功だった。",
+     "contextId": "r2-regard-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Kind regards, Ken Sato",
+     "word": "regard",
+     "senseId": "regard.regards",
+     "ja": "敬具　佐藤健",
+     "contextId": "r2-regard-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "regard.consider",
+     "word": "regard",
+     "ja": "regard が「みなす・評価する」",
+     "en": "regard = consider / think highly of"
+    },
+    {
+     "senseId": "regard.point",
+     "word": "regard",
+     "ja": "regard が「点・観点」",
+     "en": "in this regard = on this point"
+    },
+    {
+     "senseId": "regard.regards",
+     "word": "regard",
+     "ja": "regards が「よろしくという挨拶」",
+     "en": "regards = good wishes"
+    }
+   ],
+   "hints": [
+    "1枚目は動詞の regard です。"
+   ],
+   "explanation": "regard は動詞で「みなす・評価する」（highly regarded）、名詞で「点」（in this regard）、複数形 regards で「よろしく」（メール末尾の Kind regards）。with regard to ～ は「～に関して」です。"
+  },
+  {
+   "id": "r2-commit-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "commit"
+   ],
+   "senseIds": [
+    "commit.allocate",
+    "commit.crime",
+    "commit.dedicate"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r2-commit-1.A",
+    "r2-commit-1.B",
+    "r2-commit-1.C",
+    "r2-commit-1.D",
+    "r2-commit-1.E",
+    "r2-commit-1.F",
+    "r2-commit-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "The firm committed two engineers to the new client.",
+     "word": "commit",
+     "senseId": "commit.allocate",
+     "ja": "その会社は新しい顧客に技術者2人を充てた。",
+     "contextId": "r2-commit-1.A"
+    },
+    {
+     "id": "B",
+     "text": "She is deeply committed to her students.",
+     "word": "commit",
+     "senseId": "commit.dedicate",
+     "ja": "彼女は生徒たちに深く献身している。",
+     "contextId": "r2-commit-1.B"
+    },
+    {
+     "id": "C",
+     "text": "The suspect committed the robbery last night.",
+     "word": "commit",
+     "senseId": "commit.crime",
+     "ja": "容疑者は昨夜その強盗をはたらいた。",
+     "contextId": "r2-commit-1.C"
+    },
+    {
+     "id": "D",
+     "text": "We are committed to reducing plastic waste.",
+     "word": "commit",
+     "senseId": "commit.dedicate",
+     "ja": "当社はプラスチックごみの削減に全力で取り組んでいます。",
+     "contextId": "r2-commit-1.D"
+    },
+    {
+     "id": "E",
+     "text": "Who committed this serious offense?",
+     "word": "commit",
+     "senseId": "commit.crime",
+     "ja": "この重大な違反を犯したのは誰か。",
+     "contextId": "r2-commit-1.E"
+    },
+    {
+     "id": "F",
+     "text": "Few people commit crimes in this quiet town.",
+     "word": "commit",
+     "senseId": "commit.crime",
+     "ja": "この静かな町で罪を犯す人はほとんどいない。",
+     "contextId": "r2-commit-1.F"
+    },
+    {
+     "id": "H",
+     "text": "The government committed $3 million to the project.",
+     "word": "commit",
+     "senseId": "commit.allocate",
+     "ja": "政府はその事業に300万ドルを投じた。",
+     "contextId": "r2-commit-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "commit.crime",
+     "word": "commit",
+     "ja": "commit が「（罪を）犯す」",
+     "en": "commit = do something illegal"
+    },
+    {
+     "senseId": "commit.dedicate",
+     "word": "commit",
+     "ja": "be committed to が「全力で取り組む」",
+     "en": "be committed to = be dedicated to"
+    },
+    {
+     "senseId": "commit.allocate",
+     "word": "commit",
+     "ja": "commit が「（資金・人員を）充てる」",
+     "en": "commit = allocate money or people"
+    }
+   ],
+   "hints": [
+    "2枚目は be committed to です。"
+   ],
+   "explanation": "commit は「（自分を・物を）ゆだねる」が核で、罪を犯す、～に全力を注ぐ、資金・人員を投入する、と広がります（歴史的な派生順の説明ではありません）。"
+  }
+ ]
+}

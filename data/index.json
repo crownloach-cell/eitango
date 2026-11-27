@@ -1,0 +1,31 @@
+{
+ "packs": [
+  "pack-list1-2-v1.json",
+  "pack-batch2-v1.json",
+  "pack-batch3-v1.json",
+  "pack-batch4-v1.json",
+  "pack-drama-rain-prep-v1.json"
+ ],
+ "lists": [
+  {
+   "file": "user-list-1.txt",
+   "label": "リスト1（88行・メモ修正済み）"
+  },
+  {
+   "file": "user-list-2.txt",
+   "label": "リスト2（例文つき・メモ修正済み）"
+  },
+  {
+   "file": "user-list-3-toeic700.csv",
+   "label": "リスト3（TOEIC700 語彙100）"
+  },
+  {
+   "file": "memo-fixes-2026-11-19.csv",
+   "label": "メモ修正のみ（取込済みの方向け・55語）"
+  },
+  {
+   "file": "drama-rain-words.csv",
+   "label": "ドラマ「雨がやむまで」の単語（8語）"
+  }
+ ]
+}

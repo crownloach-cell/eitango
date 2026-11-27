@@ -1,0 +1,1377 @@
+{
+ "schemaVersion": 1,
+ "packId": "drama-rain-prep-v1",
+ "packVersion": 1,
+ "title": "ドラマ予習：雨がやむまで（8語）",
+ "createdAt": "2026-11-20",
+ "note": "会話ショートドラマ「雨がやむまで」の予習用。ドラマ本文とは別の例文。開発担当AI（Claude）が作成・確認。人による監修・辞書照合は未実施。",
+ "drama": "rain-until-it-stops",
+ "words": [
+  {
+   "text": "catch one's breath"
+  },
+  {
+   "text": "ease up"
+  },
+  {
+   "text": "grip"
+  },
+  {
+   "text": "honest"
+  },
+  {
+   "text": "screening"
+  },
+  {
+   "text": "sting"
+  },
+  {
+   "text": "subtle"
+  },
+  {
+   "text": "take it personally"
+  }
+ ],
+ "senses": [
+  {
+   "id": "subtle.unnoticed",
+   "word": "subtle",
+   "pos": "形",
+   "gloss": "さりげない・かすかな（注意して初めて気づく）",
+   "nuance": "",
+   "confusables": [
+    "obvious",
+    "slight"
+   ],
+   "helper": false
+  },
+  {
+   "id": "honest.frank",
+   "word": "honest",
+   "pos": "形",
+   "gloss": "（意見を）率直に言う・本心の",
+   "nuance": "be honest with ～ / to be honest",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "honest.truthful",
+   "word": "honest",
+   "pos": "形",
+   "gloss": "正直な・うそをつかない",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "take it personally.offended",
+   "word": "take it personally",
+   "pos": "句",
+   "gloss": "（自分への当てつけと受け取って）気にする・傷つく",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "screening.showing",
+   "word": "screening",
+   "pos": "名",
+   "gloss": "（映画の）上映",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "screening.check",
+   "word": "screening",
+   "pos": "名",
+   "gloss": "（安全・健康の）検査・審査",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sting.insect",
+   "word": "sting",
+   "pos": "動",
+   "gloss": "（虫などが）刺す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sting.burn",
+   "word": "sting",
+   "pos": "動",
+   "gloss": "（目・傷が）ひりひりする・しみる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "sting.hurt",
+   "word": "sting",
+   "pos": "動",
+   "gloss": "（言葉・出来事が）心にこたえる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "catch one's breath.rest",
+   "word": "catch one's breath",
+   "pos": "句",
+   "gloss": "一息つく・呼吸を整える",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "ease up.weaken",
+   "word": "ease up",
+   "pos": "句",
+   "gloss": "（雨・痛みなどが）弱まる・和らぐ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "grip.hold",
+   "word": "grip",
+   "pos": "動/名",
+   "gloss": "しっかり握る・握り",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "grip.understand",
+   "word": "grip",
+   "pos": "名",
+   "gloss": "把握・理解（get a grip on / come to grips with）",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "grip.attention",
+   "word": "grip",
+   "pos": "動",
+   "gloss": "（話が）心をつかむ・引きつける",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "showing.s",
+   "word": "showing",
+   "pos": "",
+   "gloss": "上映",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "check.c",
+   "word": "check",
+   "pos": "",
+   "gloss": "検査",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "test.t",
+   "word": "test",
+   "pos": "",
+   "gloss": "試験",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "bite.b",
+   "word": "bite",
+   "pos": "",
+   "gloss": "かむ",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "burn.b",
+   "word": "burn",
+   "pos": "",
+   "gloss": "焼ける",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "itch.i",
+   "word": "itch",
+   "pos": "",
+   "gloss": "かゆい",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "obvious.o",
+   "word": "obvious",
+   "pos": "",
+   "gloss": "明らかな",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "slight.s",
+   "word": "slight",
+   "pos": "",
+   "gloss": "わずかな",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "speed up.s",
+   "word": "speed up",
+   "pos": "",
+   "gloss": "急ぐ",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "give up.g",
+   "word": "give up",
+   "pos": "",
+   "gloss": "あきらめる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "take.carry",
+   "word": "take",
+   "pos": "",
+   "gloss": "持っていく",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "catch.train",
+   "word": "catch",
+   "pos": "",
+   "gloss": "間に合う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  }
+ ],
+ "contexts": [
+  {
+   "id": "cd-screening-1.c0",
+   "senseId": "screening.showing",
+   "en": "The film's first screening will be held in Kyoto.",
+   "ja": "その映画の最初の上映は京都で行われる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "cd-screening-1.c1",
+   "senseId": "screening.check",
+   "en": "All visitors must pass a security screening at the entrance.",
+   "ja": "来場者は全員、入口で保安検査を受けなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "cd-screening-1.c2",
+   "senseId": "screening.check",
+   "en": "Regular health screening can find problems early.",
+   "ja": "定期的な健康診断で問題を早く見つけられる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "cd-sting-1.c0",
+   "senseId": "sting.insect",
+   "en": "Be careful. That insect can sting.",
+   "ja": "気をつけて。その虫は刺すよ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "cd-sting-1.c1",
+   "senseId": "sting.burn",
+   "en": "Cutting onions makes my eyes sting.",
+   "ja": "玉ねぎを切ると目がしみる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "cd-sting-1.c2",
+   "senseId": "sting.hurt",
+   "en": "Her harsh words still sting when I think about them.",
+   "ja": "彼女のきつい言葉は、思い出すと今も胸にこたえる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-subtle-1.c0",
+   "senseId": "subtle.unnoticed",
+   "en": "The difference between the two logos is subtle; most people won't notice it.",
+   "ja": "2つのロゴの違いはかすかで、ほとんどの人は気づかない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-subtle-1.c1",
+   "senseId": "obvious.o",
+   "en": "It was obvious that she was upset; she was crying.",
+   "ja": "彼女が動揺しているのは明らかだった。泣いていたから。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-subtle-1.c2",
+   "senseId": "slight.s",
+   "en": "I have a slight cold, but I can still work.",
+   "ja": "軽いかぜだけど、まだ働ける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-easeup-1.c0",
+   "senseId": "ease up.weaken",
+   "en": "The rain should ease up by the evening.",
+   "ja": "雨は夕方までには弱まるはずだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-easeup-1.c1",
+   "senseId": "speed up.s",
+   "en": "We need to speed up; we're already late.",
+   "ja": "急がないと。もう遅れている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "sd-easeup-1.c2",
+   "senseId": "give up.g",
+   "en": "Don't give up; you're almost at the finish line.",
+   "ja": "あきらめないで。ゴールはもうすぐだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "dd-personally-1.a",
+   "senseId": "take it personally.offended",
+   "en": "Don't take it personally. They reject most new suppliers at first.",
+   "ja": "気にしないで。あそこは新しい取引先を最初はたいてい断るんだ。",
+   "scene": "取引先から提案を断られた同僚を励ます。",
+   "difficulty": 2
+  },
+  {
+   "id": "dd-personally-1.c",
+   "senseId": "take.carry",
+   "en": "Please take it with you when you leave.",
+   "ja": "帰るときに持っていってください。",
+   "scene": "取引先から提案を断られた同僚を励ます。",
+   "difficulty": 2
+  },
+  {
+   "id": "dd-breath-1.a",
+   "senseId": "catch one's breath.rest",
+   "en": "No problem. Sit down and catch your breath first.",
+   "ja": "大丈夫。まず座って一息ついて。",
+   "scene": "会議に遅れて走ってきた同僚と。",
+   "difficulty": 2
+  },
+  {
+   "id": "dd-breath-1.c",
+   "senseId": "catch.train",
+   "en": "Did you catch the train on time?",
+   "ja": "電車には間に合った？",
+   "scene": "会議に遅れて走ってきた同僚と。",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.a",
+   "senseId": "grip.hold",
+   "en": "Grip the handle firmly when the bus moves.",
+   "ja": "バスが動くときは手すりをしっかり握って。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.b",
+   "senseId": "grip.understand",
+   "en": "It took me a week to get a grip on the new software.",
+   "ja": "新しいソフトを把握するのに1週間かかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.c",
+   "senseId": "grip.attention",
+   "en": "The story gripped me from the first page.",
+   "ja": "その物語は最初のページから私の心をつかんだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.d",
+   "senseId": "grip.understand",
+   "en": "She is still trying to come to grips with the new rules.",
+   "ja": "彼女はまだ新しい規則を理解しようとしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.e",
+   "senseId": "grip.hold",
+   "en": "He lost his grip on the rope.",
+   "ja": "彼はロープから手が滑った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.f",
+   "senseId": "grip.hold",
+   "en": "Keep a firm grip on your bag in crowded places.",
+   "ja": "混雑した場所ではバッグをしっかり持っていて。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.g",
+   "senseId": "grip.attention",
+   "en": "The thriller grips you until the very end.",
+   "ja": "そのスリラーは最後まで目が離せない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.h",
+   "senseId": "grip.hold",
+   "en": "Hold the racket with a loose grip.",
+   "ja": "ラケットは軽く握って持ちなさい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.i",
+   "senseId": "grip.understand",
+   "en": "Managers need a good grip on the budget.",
+   "ja": "管理職は予算をよく把握している必要がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-grip-1.j",
+   "senseId": "grip.attention",
+   "en": "Her speech gripped the whole audience.",
+   "ja": "彼女のスピーチは聴衆全員を引きつけた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.k",
+   "senseId": "honest.frank",
+   "en": "To be honest, I didn't enjoy the meeting.",
+   "ja": "正直に言うと、その会議は楽しくなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.l",
+   "senseId": "honest.truthful",
+   "en": "He is an honest man who always pays his debts.",
+   "ja": "彼は借金を必ず返す正直な人だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.m",
+   "senseId": "honest.frank",
+   "en": "Please give me your honest opinion of my essay.",
+   "ja": "私の作文について率直な意見を聞かせてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.n",
+   "senseId": "honest.truthful",
+   "en": "An honest shop owner returned the lost wallet.",
+   "ja": "正直な店主が落とし物の財布を返してくれた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.o",
+   "senseId": "honest.truthful",
+   "en": "The witness gave an honest account to the police.",
+   "ja": "目撃者は警察にうそのない説明をした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.p",
+   "senseId": "honest.frank",
+   "en": "Let me be honest: this plan won't work.",
+   "ja": "率直に言わせて。この計画はうまくいかない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "rd-honest-1.q",
+   "senseId": "honest.truthful",
+   "en": "Children should learn to be honest.",
+   "ja": "子どもは正直であることを学ぶべきだ。",
+   "scene": "",
+   "difficulty": 2
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "cd-screening-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "screening"
+   ],
+   "senseIds": [
+    "screening.check",
+    "screening.showing"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "cd-screening-1.c0",
+    "cd-screening-1.c1",
+    "cd-screening-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The film's first ___ will be held in Kyoto.",
+     "senseId": "screening.showing",
+     "contextId": "cd-screening-1.c0",
+     "ja": "その映画の最初の上映は京都で行われる。",
+     "meaning": "上映"
+    },
+    {
+     "text": "All visitors must pass a security ___ at the entrance.",
+     "senseId": "screening.check",
+     "contextId": "cd-screening-1.c1",
+     "ja": "来場者は全員、入口で保安検査を受けなければならない。",
+     "meaning": "検査"
+    },
+    {
+     "text": "Regular health ___ can find problems early.",
+     "senseId": "screening.check",
+     "contextId": "cd-screening-1.c2",
+     "ja": "定期的な健康診断で問題を早く見つけられる。",
+     "meaning": "検診"
+    }
+   ],
+   "options": [
+    "screening",
+    "showing",
+    "check",
+    "test"
+   ],
+   "answers": [
+    "screening"
+   ],
+   "distractorNotes": {
+    "showing": "1文目には入るが、security showing は意味が通らない。",
+    "check": "2・3文目には入るが、The film's first check は映画の上映にならない。",
+    "test": "1文目に入らず、security test も入口の検査としては不自然。"
+   },
+   "hints": [
+    "2・3文目は人を調べる場面です。"
+   ],
+   "explanation": "screening は映画なら「上映（会）」、安全・健康・応募者なら「（ふるい分けの）検査・審査」。screen applicants（応募者を選考する）もリスト3にあります。"
+  },
+  {
+   "id": "cd-sting-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "sting"
+   ],
+   "senseIds": [
+    "sting.burn",
+    "sting.hurt",
+    "sting.insect"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "cd-sting-1.c0",
+    "cd-sting-1.c1",
+    "cd-sting-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Be careful. That insect can ___.",
+     "senseId": "sting.insect",
+     "contextId": "cd-sting-1.c0",
+     "ja": "気をつけて。その虫は刺すよ。",
+     "meaning": "刺す"
+    },
+    {
+     "text": "Cutting onions makes my eyes ___.",
+     "senseId": "sting.burn",
+     "contextId": "cd-sting-1.c1",
+     "ja": "玉ねぎを切ると目がしみる。",
+     "meaning": "しみる"
+    },
+    {
+     "text": "Her harsh words still ___ when I think about them.",
+     "senseId": "sting.hurt",
+     "contextId": "cd-sting-1.c2",
+     "ja": "彼女のきつい言葉は、思い出すと今も胸にこたえる。",
+     "meaning": "心にこたえる"
+    }
+   ],
+   "options": [
+    "sting",
+    "bite",
+    "burn",
+    "itch"
+   ],
+   "answers": [
+    "sting"
+   ],
+   "distractorNotes": {
+    "bite": "1文目には入るが、my eyes bite は不可。",
+    "burn": "2文目には入るが、That insect can burn は意味が違う。",
+    "itch": "2文目には入り得るが、虫が itch することはない。"
+   },
+   "hints": [
+    "3文目は気持ちの痛みです。"
+   ],
+   "explanation": "sting は虫が「刺す」、目や傷が「ひりひり・しみる」、言葉や出来事が「（ちくりと）心にこたえる」。"
+  },
+  {
+   "id": "sd-subtle-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "subtle"
+   ],
+   "senseIds": [
+    "obvious.o",
+    "slight.s",
+    "subtle.unnoticed"
+   ],
+   "directSenseIds": [
+    "subtle.unnoticed"
+   ],
+   "contextIds": [
+    "sd-subtle-1.c0",
+    "sd-subtle-1.c1",
+    "sd-subtle-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "subtle",
+     "text": "subtle"
+    },
+    {
+     "id": "obvious",
+     "text": "obvious"
+    },
+    {
+     "id": "slight",
+     "text": "slight"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The difference between the two logos is ___; most people won't notice it.",
+     "accept": [
+      "subtle",
+      "slight"
+     ],
+     "senseId": "subtle.unnoticed",
+     "contextId": "sd-subtle-1.c0",
+     "ja": "2つのロゴの違いはかすかで、ほとんどの人は気づかない。",
+     "why": "注意して初めて気づく違いは subtle。"
+    },
+    {
+     "text": "It was ___ that she was upset; she was crying.",
+     "accept": [
+      "obvious"
+     ],
+     "senseId": "obvious.o",
+     "contextId": "sd-subtle-1.c1",
+     "ja": "彼女が動揺しているのは明らかだった。泣いていたから。",
+     "why": "誰にでもわかるのは obvious（subtle の反対）。"
+    },
+    {
+     "text": "I have a ___ cold, but I can still work.",
+     "accept": [
+      "slight"
+     ],
+     "senseId": "slight.s",
+     "contextId": "sd-subtle-1.c2",
+     "ja": "軽いかぜだけど、まだ働ける。",
+     "why": "症状が軽いのは slight。subtle cold とは言わない。"
+    }
+   ],
+   "hints": [
+    "3文目のかぜに合う語から決めます。"
+   ],
+   "explanation": "subtle は「さりげない・かすかで、注意して初めて気づく」。反対は obvious（明らかな）。slight は量・程度が「わずかな」。"
+  },
+  {
+   "id": "sd-easeup-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "ease up"
+   ],
+   "senseIds": [
+    "ease up.weaken",
+    "give up.g",
+    "speed up.s"
+   ],
+   "directSenseIds": [
+    "ease up.weaken"
+   ],
+   "contextIds": [
+    "sd-easeup-1.c0",
+    "sd-easeup-1.c1",
+    "sd-easeup-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "ease up",
+     "text": "ease up"
+    },
+    {
+     "id": "speed up",
+     "text": "speed up"
+    },
+    {
+     "id": "give up",
+     "text": "give up"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The rain should ___ by the evening.",
+     "accept": [
+      "ease up"
+     ],
+     "senseId": "ease up.weaken",
+     "contextId": "sd-easeup-1.c0",
+     "ja": "雨は夕方までには弱まるはずだ。",
+     "why": "雨が弱まるのは ease up。"
+    },
+    {
+     "text": "We need to ___; we're already late.",
+     "accept": [
+      "speed up"
+     ],
+     "senseId": "speed up.s",
+     "contextId": "sd-easeup-1.c1",
+     "ja": "急がないと。もう遅れている。",
+     "why": "急ぐのは speed up。"
+    },
+    {
+     "text": "Don't ___; you're almost at the finish line.",
+     "accept": [
+      "give up"
+     ],
+     "senseId": "give up.g",
+     "contextId": "sd-easeup-1.c2",
+     "ja": "あきらめないで。ゴールはもうすぐだ。",
+     "why": "あきらめるのは give up。"
+    }
+   ],
+   "hints": [
+    "1文目は天気の話です。"
+   ],
+   "explanation": "ease up は雨・痛み・圧力が「弱まる・和らぐ」。speed up（速める）、give up（あきらめる）と up の句動詞を見分けます。"
+  },
+  {
+   "id": "dd-personally-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "take it personally"
+   ],
+   "senseIds": [
+    "take it personally.offended",
+    "take.carry"
+   ],
+   "directSenseIds": [
+    "take it personally.offended"
+   ],
+   "contextIds": [
+    "dd-personally-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "取引先から提案を断られた同僚を励ます。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "The client rejected our proposal. They said it was too expensive."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. I'll help you with the numbers."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Don't take it personally. They reject most new suppliers at first.",
+     "senseId": "take it personally.offended",
+     "ja": "気にしないで。あそこは新しい取引先を最初はたいてい断るんだ。",
+     "contextId": "dd-personally-1.a"
+    },
+    {
+     "id": "b",
+     "text": "You're right. I'll lower the price and try again.",
+     "ja": "そうだね。値段を下げてもう一度挑戦するよ。"
+    },
+    {
+     "id": "c",
+     "text": "Please take it with you when you leave.",
+     "senseId": "take.carry",
+     "ja": "帰るときに持っていってください。",
+     "contextId": "dd-personally-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "断られて落ち込む A への励ましで、A が「そうだね。もう一度挑戦する」と立ち直る流れ。",
+   "hints": [
+    "A は落ち込んでいます。"
+   ],
+   "explanation": "take it personally は「（自分への否定と受け取って）気にする・傷つく」。Don't take it personally.＝「あなたのせいじゃないから気にしないで」。take it with you（持っていく）とは別の表現です。"
+  },
+  {
+   "id": "dd-breath-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "catch one's breath"
+   ],
+   "senseIds": [
+    "catch one's breath.rest",
+    "catch.train"
+   ],
+   "directSenseIds": [
+    "catch one's breath.rest"
+   ],
+   "contextIds": [
+    "dd-breath-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "会議に遅れて走ってきた同僚と。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Sorry I'm late! I ran all the way from the station."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Let's go over the agenda."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "No problem. Sit down and catch your breath first.",
+     "senseId": "catch one's breath.rest",
+     "ja": "大丈夫。まず座って一息ついて。",
+     "contextId": "dd-breath-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Thanks. OK, I'm ready. Where should we start?",
+     "ja": "ありがとう。よし、準備できた。どこから始める？"
+    },
+    {
+     "id": "c",
+     "text": "Did you catch the train on time?",
+     "senseId": "catch.train",
+     "ja": "電車には間に合った？",
+     "contextId": "dd-breath-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "走ってきた A を気づかい、A が「ありがとう。準備できた」と続ける。",
+   "hints": [
+    "A は息を切らしています。"
+   ],
+   "explanation": "catch one's breath は「（走った後などに）呼吸を整える・一息つく」。catch the train（電車に間に合う）とは別の catch です。"
+  },
+  {
+   "id": "rd-grip-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "grip"
+   ],
+   "senseIds": [
+    "grip.attention",
+    "grip.hold",
+    "grip.understand"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "rd-grip-1.a",
+    "rd-grip-1.b",
+    "rd-grip-1.c",
+    "rd-grip-1.d",
+    "rd-grip-1.e",
+    "rd-grip-1.f",
+    "rd-grip-1.g",
+    "rd-grip-1.h",
+    "rd-grip-1.i",
+    "rd-grip-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "Grip the handle firmly when the bus moves.",
+     "word": "grip",
+     "senseId": "grip.hold",
+     "ja": "バスが動くときは手すりをしっかり握って。",
+     "contextId": "rd-grip-1.a"
+    },
+    {
+     "id": "b",
+     "text": "It took me a week to get a grip on the new software.",
+     "word": "grip",
+     "senseId": "grip.understand",
+     "ja": "新しいソフトを把握するのに1週間かかった。",
+     "contextId": "rd-grip-1.b"
+    },
+    {
+     "id": "c",
+     "text": "The story gripped me from the first page.",
+     "word": "grip",
+     "senseId": "grip.attention",
+     "ja": "その物語は最初のページから私の心をつかんだ。",
+     "contextId": "rd-grip-1.c"
+    },
+    {
+     "id": "d",
+     "text": "She is still trying to come to grips with the new rules.",
+     "word": "grip",
+     "senseId": "grip.understand",
+     "ja": "彼女はまだ新しい規則を理解しようとしている。",
+     "contextId": "rd-grip-1.d"
+    },
+    {
+     "id": "e",
+     "text": "He lost his grip on the rope.",
+     "word": "grip",
+     "senseId": "grip.hold",
+     "ja": "彼はロープから手が滑った。",
+     "contextId": "rd-grip-1.e"
+    },
+    {
+     "id": "f",
+     "text": "Keep a firm grip on your bag in crowded places.",
+     "word": "grip",
+     "senseId": "grip.hold",
+     "ja": "混雑した場所ではバッグをしっかり持っていて。",
+     "contextId": "rd-grip-1.f"
+    },
+    {
+     "id": "g",
+     "text": "The thriller grips you until the very end.",
+     "word": "grip",
+     "senseId": "grip.attention",
+     "ja": "そのスリラーは最後まで目が離せない。",
+     "contextId": "rd-grip-1.g"
+    },
+    {
+     "id": "h",
+     "text": "Hold the racket with a loose grip.",
+     "word": "grip",
+     "senseId": "grip.hold",
+     "ja": "ラケットは軽く握って持ちなさい。",
+     "contextId": "rd-grip-1.h"
+    },
+    {
+     "id": "i",
+     "text": "Managers need a good grip on the budget.",
+     "word": "grip",
+     "senseId": "grip.understand",
+     "ja": "管理職は予算をよく把握している必要がある。",
+     "contextId": "rd-grip-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Her speech gripped the whole audience.",
+     "word": "grip",
+     "senseId": "grip.attention",
+     "ja": "彼女のスピーチは聴衆全員を引きつけた。",
+     "contextId": "rd-grip-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "grip.hold",
+     "word": "grip",
+     "ja": "grip が「しっかり握る・握り」",
+     "en": "grip = hold tightly"
+    },
+    {
+     "senseId": "grip.understand",
+     "word": "grip",
+     "ja": "grip が「把握・理解」",
+     "en": "get a grip on = understand and control"
+    },
+    {
+     "senseId": "grip.attention",
+     "word": "grip",
+     "ja": "grip が「心をつかむ」",
+     "en": "grip = hold someone's attention"
+    }
+   ],
+   "hints": [
+    "主語が人の手か、物語かを見ます。"
+   ],
+   "explanation": "grip は手で「しっかり握る」、get a grip on / come to grips with で「（状況を）把握する」、話や演説が主語なら「心をつかむ」。"
+  },
+  {
+   "id": "rd-honest-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "honest"
+   ],
+   "senseIds": [
+    "honest.frank",
+    "honest.truthful"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "rd-honest-1.k",
+    "rd-honest-1.l",
+    "rd-honest-1.m",
+    "rd-honest-1.n",
+    "rd-honest-1.o",
+    "rd-honest-1.p",
+    "rd-honest-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "To be honest, I didn't enjoy the meeting.",
+     "word": "honest",
+     "senseId": "honest.frank",
+     "ja": "正直に言うと、その会議は楽しくなかった。",
+     "contextId": "rd-honest-1.k"
+    },
+    {
+     "id": "l",
+     "text": "He is an honest man who always pays his debts.",
+     "word": "honest",
+     "senseId": "honest.truthful",
+     "ja": "彼は借金を必ず返す正直な人だ。",
+     "contextId": "rd-honest-1.l"
+    },
+    {
+     "id": "m",
+     "text": "Please give me your honest opinion of my essay.",
+     "word": "honest",
+     "senseId": "honest.frank",
+     "ja": "私の作文について率直な意見を聞かせてください。",
+     "contextId": "rd-honest-1.m"
+    },
+    {
+     "id": "n",
+     "text": "An honest shop owner returned the lost wallet.",
+     "word": "honest",
+     "senseId": "honest.truthful",
+     "ja": "正直な店主が落とし物の財布を返してくれた。",
+     "contextId": "rd-honest-1.n"
+    },
+    {
+     "id": "o",
+     "text": "The witness gave an honest account to the police.",
+     "word": "honest",
+     "senseId": "honest.truthful",
+     "ja": "目撃者は警察にうそのない説明をした。",
+     "contextId": "rd-honest-1.o"
+    },
+    {
+     "id": "p",
+     "text": "Let me be honest: this plan won't work.",
+     "word": "honest",
+     "senseId": "honest.frank",
+     "ja": "率直に言わせて。この計画はうまくいかない。",
+     "contextId": "rd-honest-1.p"
+    },
+    {
+     "id": "q",
+     "text": "Children should learn to be honest.",
+     "word": "honest",
+     "senseId": "honest.truthful",
+     "ja": "子どもは正直であることを学ぶべきだ。",
+     "contextId": "rd-honest-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "honest.frank",
+     "word": "honest",
+     "ja": "honest が「率直に（本心を）言う」",
+     "en": "honest = frank about your opinion"
+    },
+    {
+     "senseId": "honest.truthful",
+     "word": "honest",
+     "ja": "honest が「正直な・うそをつかない（人柄）」",
+     "en": "honest = truthful by character"
+    },
+    {
+     "senseId": "honest.frank",
+     "word": "honest",
+     "ja": "honest が「率直に（本心を）言う」（2回目）",
+     "en": "honest = frank about your opinion (again)"
+    }
+   ],
+   "hints": [
+    "意見を言う場面か、人柄の説明かを見ます。"
+   ],
+   "explanation": "honest は人柄としての「正直な・うそをつかない」と、意見を「率直に言う」（to be honest / honest opinion / be honest with ～）。後者は、相手に気をつかわず本心を伝えることです。"
+  }
+ ]
+}

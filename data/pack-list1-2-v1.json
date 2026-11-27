@@ -1,0 +1,5020 @@
+{
+ "schemaVersion": 1,
+ "packId": "list1-2-lead-v1",
+ "packVersion": 3,
+ "title": "リスト1・2 先行パック（20語）",
+ "createdAt": "2026-11-19",
+ "note": "開発担当AI（Claude）が作成・確認した教材文。人による監修・辞書照合は未実施。",
+ "words": [
+  {
+   "text": "admission"
+  },
+  {
+   "text": "assume"
+  },
+  {
+   "text": "complimentary"
+  },
+  {
+   "text": "comply"
+  },
+  {
+   "text": "comprise"
+  },
+  {
+   "text": "consequence"
+  },
+  {
+   "text": "consist"
+  },
+  {
+   "text": "content"
+  },
+  {
+   "text": "decline"
+  },
+  {
+   "text": "fare"
+  },
+  {
+   "text": "firm"
+  },
+  {
+   "text": "lean"
+  },
+  {
+   "text": "modest"
+  },
+  {
+   "text": "net"
+  },
+  {
+   "text": "outcome"
+  },
+  {
+   "text": "outlet"
+  },
+  {
+   "text": "outstanding"
+  },
+  {
+   "text": "stall"
+  },
+  {
+   "text": "witness"
+  },
+  {
+   "text": "yield"
+  }
+ ],
+ "senses": [
+  {
+   "id": "outstanding.excellent",
+   "word": "outstanding",
+   "pos": "形",
+   "gloss": "際立って優れた",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outstanding.unpaid",
+   "word": "outstanding",
+   "pos": "形",
+   "gloss": "未払いの",
+   "nuance": "請求書・残高など",
+   "confusables": [
+    "overdue"
+   ],
+   "helper": false
+  },
+  {
+   "id": "outstanding.unresolved",
+   "word": "outstanding",
+   "pos": "形",
+   "gloss": "未解決の・残っている",
+   "nuance": "問題・課題など",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "yield.produce",
+   "word": "yield",
+   "pos": "動",
+   "gloss": "（作物・利益・結果を）生む・産出する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "yield.give_way",
+   "word": "yield",
+   "pos": "動",
+   "gloss": "（車・人に）道を譲る",
+   "nuance": "交通標識 YIELD",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "yield.give_in",
+   "word": "yield",
+   "pos": "動",
+   "gloss": "（圧力・要求に）屈する・応じる",
+   "nuance": "yield to ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "assume.suppose",
+   "word": "assume",
+   "pos": "動",
+   "gloss": "（確かめずに）～だと思い込む・想定する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "assume.take_on",
+   "word": "assume",
+   "pos": "動",
+   "gloss": "（役職・責任を）引き受ける・就く",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "admission.entry",
+   "word": "admission",
+   "pos": "名",
+   "gloss": "入場・入学（の許可）",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "admission.confession",
+   "word": "admission",
+   "pos": "名",
+   "gloss": "（過ち・事実を）認めること",
+   "nuance": "an admission of ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "admission.hospital",
+   "word": "admission",
+   "pos": "名",
+   "gloss": "入院",
+   "nuance": "hospital admission",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "lean.rest",
+   "word": "lean",
+   "pos": "動",
+   "gloss": "体を傾ける・寄りかかる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "lean.toward",
+   "word": "lean",
+   "pos": "動",
+   "gloss": "（意見・気持ちが）～に傾く",
+   "nuance": "lean toward ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "lean.thin",
+   "word": "lean",
+   "pos": "形",
+   "gloss": "（脂肪が少なく）引き締まった・やせた",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "lean.efficient",
+   "word": "lean",
+   "pos": "形",
+   "gloss": "（組織・運営が）無駄のない・少人数の",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "stall.booth",
+   "word": "stall",
+   "pos": "名",
+   "gloss": "露店・屋台",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "stall.stop",
+   "word": "stall",
+   "pos": "動",
+   "gloss": "（交渉・エンジンなどが）止まる・行き詰まる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "stall.delay",
+   "word": "stall",
+   "pos": "動",
+   "gloss": "（返事を）引き延ばす・時間稼ぎをする",
+   "nuance": "stall for time",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outlet.socket",
+   "word": "outlet",
+   "pos": "名",
+   "gloss": "コンセント（差し込み口）",
+   "nuance": "米語。英語では socket",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outlet.store",
+   "word": "outlet",
+   "pos": "名",
+   "gloss": "販売店・直販店",
+   "nuance": "retail outlet",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outlet.release",
+   "word": "outlet",
+   "pos": "名",
+   "gloss": "（感情・エネルギーの）はけ口",
+   "nuance": "an outlet for ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "firm.company",
+   "word": "firm",
+   "pos": "名",
+   "gloss": "会社・事務所",
+   "nuance": "law firm など",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "firm.definite",
+   "word": "firm",
+   "pos": "形",
+   "gloss": "断固とした・確固たる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "firm.solid",
+   "word": "firm",
+   "pos": "形",
+   "gloss": "固い・しっかりした",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "decline.decrease",
+   "word": "decline",
+   "pos": "名/動",
+   "gloss": "減少（する）・低下（する）",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "decline.refuse",
+   "word": "decline",
+   "pos": "動",
+   "gloss": "（申し出・招待を丁寧に）断る",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "decline.worsen",
+   "word": "decline",
+   "pos": "動",
+   "gloss": "（健康・質が）衰える",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "net.mesh",
+   "word": "net",
+   "pos": "名",
+   "gloss": "網・ネット",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "net.after",
+   "word": "net",
+   "pos": "形",
+   "gloss": "正味の・差し引き後の",
+   "nuance": "net profit / net weight",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "net.earn",
+   "word": "net",
+   "pos": "動",
+   "gloss": "（純益として）得る",
+   "nuance": "The sale netted ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "consist.of",
+   "word": "consist",
+   "pos": "動",
+   "gloss": "consist of ～：～から成る",
+   "nuance": "ofが必要。進行形にしない",
+   "confusables": [
+    "comprise"
+   ],
+   "helper": false
+  },
+  {
+   "id": "comprise.consist",
+   "word": "comprise",
+   "pos": "動",
+   "gloss": "～から成る（of を付けない）",
+   "nuance": "",
+   "confusables": [
+    "consist"
+   ],
+   "helper": false
+  },
+  {
+   "id": "outcome.result",
+   "word": "outcome",
+   "pos": "名",
+   "gloss": "（最終的な）結果・成り行き",
+   "nuance": "良し悪しに中立",
+   "confusables": [
+    "consequence",
+    "result"
+   ],
+   "helper": false
+  },
+  {
+   "id": "consequence.result",
+   "word": "consequence",
+   "pos": "名",
+   "gloss": "（行為の）結果・影響",
+   "nuance": "好ましくない結果に使うことが多い",
+   "confusables": [
+    "outcome",
+    "result"
+   ],
+   "helper": false
+  },
+  {
+   "id": "comply.obey",
+   "word": "comply",
+   "pos": "動",
+   "gloss": "comply with ～：（規則・要求に）従う",
+   "nuance": "with が必要",
+   "confusables": [
+    "obey",
+    "follow"
+   ],
+   "helper": false
+  },
+  {
+   "id": "fare.price",
+   "word": "fare",
+   "pos": "名",
+   "gloss": "（乗り物の）運賃",
+   "nuance": "",
+   "confusables": [
+    "fee",
+    "fine"
+   ],
+   "helper": false
+  },
+  {
+   "id": "fare.do",
+   "word": "fare",
+   "pos": "動",
+   "gloss": "（物事を）やっていく・うまくいく",
+   "nuance": "How did you fare?",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "modest.small",
+   "word": "modest",
+   "pos": "形",
+   "gloss": "ささやかな・控えめな（量・規模）",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "modest.humble",
+   "word": "modest",
+   "pos": "形",
+   "gloss": "謙虚な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "complimentary.free",
+   "word": "complimentary",
+   "pos": "形",
+   "gloss": "無料の・サービスの",
+   "nuance": "",
+   "confusables": [
+    "complementary"
+   ],
+   "helper": false
+  },
+  {
+   "id": "complimentary.praise",
+   "word": "complimentary",
+   "pos": "形",
+   "gloss": "称賛の・ほめる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "content.satisfied",
+   "word": "content",
+   "pos": "形",
+   "gloss": "満足して（いる）",
+   "nuance": "be content with ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "content.inside",
+   "word": "content",
+   "pos": "名",
+   "gloss": "中身・内容（contents）",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "witness.see",
+   "word": "witness",
+   "pos": "動",
+   "gloss": "目撃する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "witness.person",
+   "word": "witness",
+   "pos": "名",
+   "gloss": "証人・目撃者",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "witness.era",
+   "word": "witness",
+   "pos": "動",
+   "gloss": "（時代・場所が出来事を）経験する・見る",
+   "nuance": "主語が時代や場所",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "include.part",
+   "word": "include",
+   "pos": "",
+   "gloss": "（一部として）含む",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "result.result",
+   "word": "result",
+   "pos": "",
+   "gloss": "結果",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "obey.obey",
+   "word": "obey",
+   "pos": "",
+   "gloss": "（人・命令に）従う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "follow.instructions",
+   "word": "follow",
+   "pos": "",
+   "gloss": "（指示に）従う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "overdue.late",
+   "word": "overdue",
+   "pos": "",
+   "gloss": "期限を過ぎた",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "excellent.great",
+   "word": "excellent",
+   "pos": "",
+   "gloss": "優れた",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "fee.fee",
+   "word": "fee",
+   "pos": "",
+   "gloss": "（サービス・入場の）料金",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "fine.penalty",
+   "word": "fine",
+   "pos": "",
+   "gloss": "罰金",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "humble.humble",
+   "word": "humble",
+   "pos": "",
+   "gloss": "謙虚な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "slight.small",
+   "word": "slight",
+   "pos": "",
+   "gloss": "わずかな",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "complementary.match",
+   "word": "complementary",
+   "pos": "",
+   "gloss": "補い合う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "compliment.praise",
+   "word": "compliment",
+   "pos": "",
+   "gloss": "ほめ言葉",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "satisfied.satisfied",
+   "word": "satisfied",
+   "pos": "",
+   "gloss": "満足した",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "produce.make",
+   "word": "produce",
+   "pos": "",
+   "gloss": "生産する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "giveway.giveway",
+   "word": "give way",
+   "pos": "",
+   "gloss": "道を譲る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "overdue.rent",
+   "word": "overdue",
+   "pos": "",
+   "gloss": "期限を過ぎた",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "stand.booth",
+   "word": "stand",
+   "pos": "",
+   "gloss": "売店",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "halt.stop",
+   "word": "halt",
+   "pos": "",
+   "gloss": "停止",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "open.open",
+   "word": "open",
+   "pos": "",
+   "gloss": "開店する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "exit.exit",
+   "word": "exit",
+   "pos": "",
+   "gloss": "出口",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "entrance.entrance",
+   "word": "entrance",
+   "pos": "",
+   "gloss": "入場",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "admit.confess",
+   "word": "admit",
+   "pos": "",
+   "gloss": "認める",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "hospitalize.h",
+   "word": "hospitalize",
+   "pos": "",
+   "gloss": "入院させる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "slim.slim",
+   "word": "slim",
+   "pos": "",
+   "gloss": "ほっそりした",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "decrease.d",
+   "word": "decrease",
+   "pos": "",
+   "gloss": "減る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "refuse.r",
+   "word": "refuse",
+   "pos": "",
+   "gloss": "拒む",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "profit.p",
+   "word": "profit",
+   "pos": "",
+   "gloss": "利益",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "see.see",
+   "word": "see",
+   "pos": "",
+   "gloss": "見る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "none.none",
+   "word": "-",
+   "pos": "",
+   "gloss": "対象語なし",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  }
+ ],
+ "contexts": [
+  {
+   "id": "c-outstanding-1.c0",
+   "senseId": "outstanding.excellent",
+   "en": "She received an award for her outstanding work on the project.",
+   "ja": "彼女はプロジェクトでの際立った働きで賞を受けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-outstanding-1.c1",
+   "senseId": "outstanding.unpaid",
+   "en": "Please pay the outstanding balance by the end of the month.",
+   "ja": "未払い残高を月末までにお支払いください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-outstanding-1.c2",
+   "senseId": "outstanding.unresolved",
+   "en": "We still have two outstanding issues to discuss before we sign.",
+   "ja": "署名の前に話し合うべき未解決の問題がまだ2つある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-yield-1.c0",
+   "senseId": "yield.produce",
+   "en": "This field can yield about two tons of rice a year.",
+   "ja": "この畑は年に約2トンの米を産出できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-yield-1.c1",
+   "senseId": "yield.give_way",
+   "en": "Drivers must yield to pedestrians at this crossing.",
+   "ja": "この横断歩道では運転者は歩行者に道を譲らなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-yield-1.c2",
+   "senseId": "yield.give_in",
+   "en": "The government refused to yield to pressure from the protesters.",
+   "ja": "政府は抗議者の圧力に屈することを拒んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-assume-1.c0",
+   "senseId": "assume.suppose",
+   "en": "Don't assume that everyone already knows the new rules.",
+   "ja": "全員がすでに新しい規則を知っていると思い込まないで。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-assume-1.c1",
+   "senseId": "assume.take_on",
+   "en": "Ms. Kato will assume the role of manager next month.",
+   "ja": "加藤さんは来月マネージャーの役職に就く。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-assume-1.c2",
+   "senseId": "assume.take_on",
+   "en": "Who will assume responsibility for the delay?",
+   "ja": "遅延の責任は誰が負うのか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-admission-1.c0",
+   "senseId": "admission.entry",
+   "en": "admission to the museum is free on Sundays.",
+   "ja": "日曜日は博物館への入場が無料だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-admission-1.c1",
+   "senseId": "admission.confession",
+   "en": "Her admission that she had made a mistake surprised everyone.",
+   "ja": "彼女が自分の誤りを認めたことに皆が驚いた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-admission-1.c2",
+   "senseId": "admission.entry",
+   "en": "He applied for admission to three universities.",
+   "ja": "彼は3つの大学に入学を出願した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-outlet-1.c0",
+   "senseId": "outlet.socket",
+   "en": "Is there a free outlet near the desk? My laptop needs charging.",
+   "ja": "机の近くに空いているコンセントはある？ノートPCを充電したい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-outlet-1.c1",
+   "senseId": "outlet.store",
+   "en": "The company opened a new retail outlet in Nagoya.",
+   "ja": "その会社は名古屋に新しい小売店を開いた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-outlet-1.c2",
+   "senseId": "outlet.release",
+   "en": "Running is a good outlet for stress.",
+   "ja": "ランニングはストレスの良いはけ口だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-lean-1.c0",
+   "senseId": "lean.rest",
+   "en": "Don't lean against the door; it might open.",
+   "ja": "ドアに寄りかからないで。開くかもしれない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-lean-1.c1",
+   "senseId": "lean.thin",
+   "en": "He stays lean by swimming every morning.",
+   "ja": "彼は毎朝泳いで引き締まった体を保っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-lean-1.c2",
+   "senseId": "lean.toward",
+   "en": "Most of the committee members lean toward the second plan.",
+   "ja": "委員の大半は2つ目の案に傾いている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-stall-1.c0",
+   "senseId": "stall.booth",
+   "en": "We bought fresh fruit at a stall in the market.",
+   "ja": "市場の露店で新鮮な果物を買った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-stall-1.c1",
+   "senseId": "stall.stop",
+   "en": "The talks may stall if neither side compromises.",
+   "ja": "どちらも譲歩しなければ交渉は行き詰まるかもしれない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-stall-1.c2",
+   "senseId": "stall.delay",
+   "en": "He tried to stall for time by asking more questions.",
+   "ja": "彼はさらに質問をして時間稼ぎをしようとした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-firm-1.c0",
+   "senseId": "firm.company",
+   "en": "She works for a law firm in Tokyo.",
+   "ja": "彼女は東京の法律事務所で働いている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-firm-1.c1",
+   "senseId": "firm.definite",
+   "en": "The CEO made a firm decision to invest in new technology.",
+   "ja": "CEOは新技術に投資する断固とした決定を下した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-firm-1.c2",
+   "senseId": "firm.solid",
+   "en": "This mattress is too firm for me; I prefer a softer one.",
+   "ja": "このマットレスは私には硬すぎる。もっと柔らかいのがいい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-witness-draft.c0",
+   "senseId": "witness.see",
+   "en": "Did anyone witness the accident?",
+   "ja": "誰か事故を目撃しましたか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-witness-draft.c1",
+   "senseId": "witness.person",
+   "en": "She was called to court as a witness.",
+   "ja": "彼女は証人として法廷に呼ばれた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c-witness-draft.c2",
+   "senseId": "witness.era",
+   "en": "This city will witness big changes in the next ten years.",
+   "ja": "この街は今後10年で大きな変化を経験するだろう。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-consist-1.c0",
+   "senseId": "consist.of",
+   "en": "The committee consists of five members.",
+   "ja": "委員会は5人で構成されている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-consist-1.c1",
+   "senseId": "comprise.consist",
+   "en": "The committee comprises five members.",
+   "ja": "委員会は5人から成る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-consist-1.c2",
+   "senseId": "include.part",
+   "en": "The price includes breakfast and dinner.",
+   "ja": "料金には朝食と夕食が含まれる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outcome-1.c0",
+   "senseId": "outcome.result",
+   "en": "Nobody can predict the outcome of tomorrow's vote.",
+   "ja": "明日の投票の結果は誰にも予想できない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outcome-1.c1",
+   "senseId": "consequence.result",
+   "en": "Breaking the contract could have serious consequences for the company.",
+   "ja": "契約違反は会社に深刻な影響をもたらしうる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outcome-1.c2",
+   "senseId": "result.result",
+   "en": "As a result of the storm, all flights were canceled.",
+   "ja": "嵐の結果、全便が欠航した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-comply-1.c0",
+   "senseId": "comply.obey",
+   "en": "All visitors must comply with the safety rules.",
+   "ja": "来訪者は全員、安全規則に従わなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-comply-1.c1",
+   "senseId": "obey.obey",
+   "en": "Children should obey their parents.",
+   "ja": "子どもは親の言うことを聞くべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-comply-1.c2",
+   "senseId": "follow.instructions",
+   "en": "Please follow the instructions on the screen.",
+   "ja": "画面の指示に従ってください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outstanding-1.c0",
+   "senseId": "outstanding.unpaid",
+   "en": "The bill is still outstanding; please pay it by Friday.",
+   "ja": "請求書はまだ未払いです。金曜までにお支払いください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outstanding-1.c1",
+   "senseId": "excellent.great",
+   "en": "His work is excellent; he's the best on the team.",
+   "ja": "彼の仕事は優秀で、チームで一番だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-outstanding-1.c2",
+   "senseId": "overdue.late",
+   "en": "The library book is overdue; please return it today.",
+   "ja": "図書館の本が返却期限を過ぎています。今日返してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-fare-1.c0",
+   "senseId": "fare.price",
+   "en": "The bus fare went up to 250 yen.",
+   "ja": "バスの運賃が250円に上がった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-fare-1.c1",
+   "senseId": "fine.penalty",
+   "en": "He had to pay a fine for parking illegally.",
+   "ja": "彼は違法駐車で罰金を払わなければならなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-fare-1.c2",
+   "senseId": "fee.fee",
+   "en": "The museum's entrance fee is 1,000 yen.",
+   "ja": "博物館の入場料は1,000円だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-modest-1.c0",
+   "senseId": "humble.humble",
+   "en": "Despite winning the award, he remained humble.",
+   "ja": "受賞しても彼は謙虚なままだった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-modest-1.c1",
+   "senseId": "modest.small",
+   "en": "There was only a modest increase in sales.",
+   "ja": "売上はささやかな伸びにとどまった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-modest-1.c2",
+   "senseId": "slight.small",
+   "en": "I have a slight headache, but it's not serious.",
+   "ja": "軽い頭痛がするが深刻ではない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-complimentary-1.c0",
+   "senseId": "complimentary.free",
+   "en": "Breakfast is complimentary for all hotel guests.",
+   "ja": "宿泊客は全員、朝食が無料です。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-complimentary-1.c1",
+   "senseId": "complementary.match",
+   "en": "The two colors are complementary; they look great together.",
+   "ja": "その2色は互いを引き立て合い、よく合う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-complimentary-1.c2",
+   "senseId": "compliment.praise",
+   "en": "She paid me a compliment on my presentation.",
+   "ja": "彼女は私の発表をほめてくれた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-content-1.c0",
+   "senseId": "content.satisfied",
+   "en": "She seemed content with the results of the annual review.",
+   "ja": "彼女は年次評価の結果に満足している様子だった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-content-1.c1",
+   "senseId": "content.inside",
+   "en": "The contents of the box were damaged during shipping.",
+   "ja": "箱の中身が輸送中に破損した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s-content-1.c2",
+   "senseId": "satisfied.satisfied",
+   "en": "Customers were satisfied with the new service.",
+   "ja": "顧客は新サービスに満足していた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "d-complimentary-1.a",
+   "senseId": "complimentary.free",
+   "en": "It's complimentary for all guests staying with us.",
+   "ja": "ご宿泊の方は全員無料です。",
+   "scene": "ホテルのフロントで、宿泊客が朝食について尋ねる。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-complimentary-1.c",
+   "senseId": "complimentary.praise",
+   "en": "Thank you for your complimentary remarks.",
+   "ja": "おほめの言葉をありがとうございます。",
+   "scene": "ホテルのフロントで、宿泊客が朝食について尋ねる。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-outstanding-1.b",
+   "senseId": "outstanding.unpaid",
+   "en": "The payment is still outstanding. It was due last Friday.",
+   "ja": "お支払いがまだです。期限は先週の金曜でした。",
+   "scene": "経理担当者が取引先に電話をかける。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-outstanding-1.c",
+   "senseId": "outstanding.excellent",
+   "en": "Your team did an outstanding job on it.",
+   "ja": "御社チームの仕事は素晴らしかったです。",
+   "scene": "経理担当者が取引先に電話をかける。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-assume-1.a",
+   "senseId": "assume.take_on",
+   "en": "Really? Who will assume his position?",
+   "ja": "本当？誰が後任になるの？",
+   "scene": "社内の休憩スペースで、同僚が人事の話をしている。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-assume-1.c",
+   "senseId": "assume.suppose",
+   "en": "I assume he'll have a farewell party.",
+   "ja": "送別会があるんだろうね。",
+   "scene": "社内の休憩スペースで、同僚が人事の話をしている。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-yield-1.a",
+   "senseId": "yield.produce",
+   "en": "This bond fund yields about 3% a year.",
+   "ja": "この債券ファンドは年に約3%の利回りです。",
+   "scene": "銀行の窓口で、顧客が投資先を相談する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-yield-1.c",
+   "senseId": "yield.give_way",
+   "en": "Please yield to cars coming from the right.",
+   "ja": "右から来る車に道を譲ってください。",
+   "scene": "銀行の窓口で、顧客が投資先を相談する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-comply-1.a",
+   "senseId": "comply.obey",
+   "en": "I'm afraid so. Everyone must comply with our safety rules.",
+   "ja": "申し訳ありませんが必要です。全員が安全規則に従う必要があります。",
+   "scene": "工場見学の受付で、見学者がヘルメットについて尋ねる。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-comply-1.c",
+   "senseId": "complimentary.free",
+   "en": "It's complimentary for all visitors.",
+   "ja": "見学者の方は無料です。",
+   "scene": "工場見学の受付で、見学者がヘルメットについて尋ねる。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-fare-1.a",
+   "senseId": "fare.do",
+   "en": "Oh, how did you fare?",
+   "ja": "へえ、どうだった？",
+   "scene": "友人同士の会話。A は今朝、転職の面接を受けた。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-fare-1.c",
+   "senseId": "fare.price",
+   "en": "The taxi fare to the office was 3,000 yen.",
+   "ja": "会社までのタクシー代が3,000円だった。",
+   "scene": "友人同士の会話。A は今朝、転職の面接を受けた。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-witness-1.a",
+   "senseId": "witness.see",
+   "en": "Yes, I witnessed it. The truck didn't stop at the red light.",
+   "ja": "はい、見ました。トラックが赤信号で止まりませんでした。",
+   "scene": "交差点で事故があり、警察官が周囲の人に話を聞いている。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-witness-1.c",
+   "senseId": "witness.era",
+   "en": "This town has witnessed many changes over the years.",
+   "ja": "この町は長年多くの変化を見てきました。",
+   "scene": "交差点で事故があり、警察官が周囲の人に話を聞いている。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-decline-1.a",
+   "senseId": "decline.refuse",
+   "en": "No, I decided to decline it.",
+   "ja": "いや、辞退することにしたよ。",
+   "scene": "同僚同士の会話。B は銀行から内定をもらっていた。",
+   "difficulty": 2
+  },
+  {
+   "id": "d-decline-1.c",
+   "senseId": "decline.decrease",
+   "en": "Their sales declined by 5% last year.",
+   "ja": "あそこは去年売上が5%落ちたんだ。",
+   "scene": "同僚同士の会話。B は銀行から内定をもらっていた。",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.A",
+   "senseId": "yield.give_in",
+   "en": "He would not yield to pressure from his boss.",
+   "ja": "彼は上司の圧力に屈しなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.B",
+   "senseId": "yield.produce",
+   "en": "The new process yielded better results.",
+   "ja": "新しい工程はより良い結果を生んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.C",
+   "senseId": "yield.produce",
+   "en": "These apple trees yield a lot of fruit.",
+   "ja": "このリンゴの木はたくさん実をつける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.D",
+   "senseId": "yield.give_way",
+   "en": "Yield to buses leaving the bus stop.",
+   "ja": "バス停を出るバスに道を譲ること。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.E",
+   "senseId": "yield.produce",
+   "en": "The investment yielded a 5% return.",
+   "ja": "その投資は5%の利益を生んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.F",
+   "senseId": "yield.give_in",
+   "en": "The union refused to yield on wages.",
+   "ja": "労働組合は賃金について譲歩を拒んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-yield-1.H",
+   "senseId": "yield.give_in",
+   "en": "The company finally yielded to customer demands.",
+   "ja": "会社はついに顧客の要求に応じた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.A",
+   "senseId": "outstanding.excellent",
+   "en": "The hotel offers outstanding service.",
+   "ja": "そのホテルのサービスは際立って優れている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.B",
+   "senseId": "outstanding.excellent",
+   "en": "She is an outstanding student.",
+   "ja": "彼女は際立って優秀な学生だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.C",
+   "senseId": "outstanding.unresolved",
+   "en": "Two outstanding issues will be discussed tomorrow.",
+   "ja": "未解決の2つの問題が明日話し合われる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.D",
+   "senseId": "outstanding.unpaid",
+   "en": "You have an outstanding balance of $200.",
+   "ja": "200ドルの未払い残高があります。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.E",
+   "senseId": "outstanding.unresolved",
+   "en": "There are still some outstanding questions about the budget.",
+   "ja": "予算についてまだ未解決の疑問がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.F",
+   "senseId": "outstanding.unpaid",
+   "en": "Please settle the outstanding amount by Friday.",
+   "ja": "未払い額を金曜までに清算してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outstanding-1.H",
+   "senseId": "outstanding.excellent",
+   "en": "He gave an outstanding performance last night.",
+   "ja": "彼は昨夜すばらしい演技を見せた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.A",
+   "senseId": "lean.thin",
+   "en": "The runner has a lean, strong body.",
+   "ja": "そのランナーは引き締まった強い体をしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.C",
+   "senseId": "lean.rest",
+   "en": "Don't lean on the table; it's not stable.",
+   "ja": "テーブルに寄りかからないで。ぐらぐらしているから。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.D",
+   "senseId": "lean.toward",
+   "en": "I'm leaning toward the cheaper option.",
+   "ja": "安い方の案に気持ちが傾いている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.E",
+   "senseId": "lean.efficient",
+   "en": "We run a lean operation with only five staff.",
+   "ja": "我々はたった5人で無駄のない運営をしている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.F",
+   "senseId": "lean.rest",
+   "en": "He leaned out of the window to wave.",
+   "ja": "彼は手を振るため窓から身を乗り出した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.H",
+   "senseId": "lean.thin",
+   "en": "Lean meat has less fat.",
+   "ja": "赤身の肉は脂肪が少ない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-lean-1.I",
+   "senseId": "lean.efficient",
+   "en": "Our team stayed lean during the slow season.",
+   "ja": "閑散期の間、チームは少人数の無駄のない体制を保った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.A",
+   "senseId": "stall.delay",
+   "en": "He stalled for time by asking another question.",
+   "ja": "彼はもう一つ質問して時間稼ぎをした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.B",
+   "senseId": "stall.booth",
+   "en": "Farmers set up stalls along the road.",
+   "ja": "農家が道沿いに露店を出した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.C",
+   "senseId": "stall.booth",
+   "en": "She sells handmade soap at a stall near the station.",
+   "ja": "彼女は駅の近くの露店で手作り石けんを売っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.D",
+   "senseId": "stall.stop",
+   "en": "The negotiations stalled over the price.",
+   "ja": "交渉は価格をめぐって行き詰まった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.E",
+   "senseId": "stall.booth",
+   "en": "We had lunch at a noodle stall.",
+   "ja": "麺の屋台で昼食をとった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.F",
+   "senseId": "stall.delay",
+   "en": "He stalled when I asked about the money.",
+   "ja": "お金のことを聞くと彼は答えをはぐらかした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-stall-1.H",
+   "senseId": "stall.delay",
+   "en": "Stop stalling and give me an answer!",
+   "ja": "引き延ばしはやめて答えてくれ！",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.A",
+   "senseId": "outlet.socket",
+   "en": "Plug the charger into the outlet by the window.",
+   "ja": "充電器を窓際のコンセントに差して。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.B",
+   "senseId": "outlet.release",
+   "en": "Music is an outlet for my feelings.",
+   "ja": "音楽は私の気持ちのはけ口だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.C",
+   "senseId": "outlet.release",
+   "en": "Sports are a healthy outlet for young people's energy.",
+   "ja": "スポーツは若者のエネルギーの健全なはけ口だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.D",
+   "senseId": "outlet.store",
+   "en": "The brand has outlets in ten countries.",
+   "ja": "そのブランドは10か国に販売店がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.E",
+   "senseId": "outlet.release",
+   "en": "Painting is a creative outlet for her.",
+   "ja": "絵を描くことは彼女の創造的なはけ口だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.F",
+   "senseId": "outlet.socket",
+   "en": "Is there an outlet near the sofa?",
+   "ja": "ソファの近くにコンセントはある？",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-outlet-1.H",
+   "senseId": "outlet.socket",
+   "en": "Every seat on the train has a power outlet.",
+   "ja": "その列車は全席に電源コンセントがある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.A",
+   "senseId": "admission.hospital",
+   "en": "Hospital admissions rise every winter.",
+   "ja": "毎年冬には入院が増える。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.C",
+   "senseId": "admission.entry",
+   "en": "Admission to the concert hall begins at 6 p.m.",
+   "ja": "コンサートホールへの入場は午後6時に始まる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.D",
+   "senseId": "admission.confession",
+   "en": "His silence was an admission of guilt.",
+   "ja": "彼の沈黙は罪を認めたも同然だった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.E",
+   "senseId": "admission.entry",
+   "en": "She gained admission to a top university.",
+   "ja": "彼女は一流大学への入学を許可された。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.F",
+   "senseId": "admission.entry",
+   "en": "Admission is free for children under six.",
+   "ja": "6歳未満の子どもは入場無料です。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.H",
+   "senseId": "admission.confession",
+   "en": "The report was an admission that the plan had failed.",
+   "ja": "その報告書は計画の失敗を認めるものだった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-admission-1.I",
+   "senseId": "admission.hospital",
+   "en": "Emergency admissions increased last month.",
+   "ja": "先月、救急での入院が増えた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.A",
+   "senseId": "decline.worsen",
+   "en": "His health declined rapidly last year.",
+   "ja": "去年、彼の健康は急速に衰えた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.B",
+   "senseId": "decline.refuse",
+   "en": "He declined to comment on the rumor.",
+   "ja": "彼はうわさについてのコメントを控えた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.C",
+   "senseId": "decline.decrease",
+   "en": "There has been a steady decline in sales.",
+   "ja": "売上が着実に減少している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.D",
+   "senseId": "decline.refuse",
+   "en": "I'm afraid I must decline your invitation.",
+   "ja": "残念ながらご招待を辞退しなければなりません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.E",
+   "senseId": "decline.decrease",
+   "en": "Membership declined by 10% this year.",
+   "ja": "今年、会員数は10%減った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.F",
+   "senseId": "decline.worsen",
+   "en": "The town declined after the factory closed.",
+   "ja": "工場が閉鎖されてから町は衰退した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-decline-1.H",
+   "senseId": "decline.worsen",
+   "en": "The quality of the service has declined since the merger.",
+   "ja": "合併以来、サービスの質が落ちている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.A",
+   "senseId": "net.earn",
+   "en": "The sale netted the company $5 million.",
+   "ja": "その売却で会社は500万ドルの純益を得た。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.C",
+   "senseId": "net.mesh",
+   "en": "The fishermen pulled in their nets.",
+   "ja": "漁師たちは網を引き上げた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.D",
+   "senseId": "net.after",
+   "en": "The company reported a net profit of $2 million.",
+   "ja": "会社は200万ドルの純利益を報告した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.E",
+   "senseId": "net.mesh",
+   "en": "The ball hit the net and went out.",
+   "ja": "ボールはネットに当たって外に出た。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.F",
+   "senseId": "net.mesh",
+   "en": "We use fine netting to filter the solution.",
+   "ja": "溶液をこすのに目の細かい網を使う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.H",
+   "senseId": "net.after",
+   "en": "Our net income fell slightly this year.",
+   "ja": "今年の純利益はわずかに減った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r-net-1.I",
+   "senseId": "net.after",
+   "en": "The net weight of the coffee is 200 g.",
+   "ja": "このコーヒーの正味重量は200グラムだ。",
+   "scene": "",
+   "difficulty": 2
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "c-outstanding-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outstanding"
+   ],
+   "senseIds": [
+    "outstanding.excellent",
+    "outstanding.unpaid",
+    "outstanding.unresolved"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-outstanding-1.c0",
+    "c-outstanding-1.c1",
+    "c-outstanding-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "She received an award for her ___ work on the project.",
+     "senseId": "outstanding.excellent",
+     "contextId": "c-outstanding-1.c0",
+     "ja": "彼女はプロジェクトでの際立った働きで賞を受けた。",
+     "meaning": "際立って優れた"
+    },
+    {
+     "text": "Please pay the ___ balance by the end of the month.",
+     "senseId": "outstanding.unpaid",
+     "contextId": "c-outstanding-1.c1",
+     "ja": "未払い残高を月末までにお支払いください。",
+     "meaning": "未払いの"
+    },
+    {
+     "text": "We still have two ___ issues to discuss before we sign.",
+     "senseId": "outstanding.unresolved",
+     "contextId": "c-outstanding-1.c2",
+     "ja": "署名の前に話し合うべき未解決の問題がまだ2つある。",
+     "meaning": "未解決の"
+    }
+   ],
+   "options": [
+    "outstanding",
+    "excellent",
+    "remaining",
+    "overdue"
+   ],
+   "answers": [
+    "outstanding"
+   ],
+   "distractorNotes": {
+    "excellent": "1文目には入るが、2文目 excellent balance（優れた残高）は意味が通らない。",
+    "remaining": "2・3文目には入るが、1文目 her remaining work では賞の理由にならない。",
+    "overdue": "2文目には入るが、1文目「期限切れの仕事で受賞」は不自然。"
+   },
+   "hints": [
+    "2文目は請求書の話です。",
+    "「目立つ・優れた」以外に、お金と課題について『まだ片づいていない』という意味があります。"
+   ],
+   "explanation": "outstanding は「突き出て目立つ」→「優れた」のほか、「未処理のまま残っている」→「未払いの・未解決の」の意味でも使います。TOEICでは outstanding balance / invoice が頻出です。"
+  },
+  {
+   "id": "c-yield-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "yield"
+   ],
+   "senseIds": [
+    "yield.give_in",
+    "yield.give_way",
+    "yield.produce"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-yield-1.c0",
+    "c-yield-1.c1",
+    "c-yield-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "This field can ___ about two tons of rice a year.",
+     "senseId": "yield.produce",
+     "contextId": "c-yield-1.c0",
+     "ja": "この畑は年に約2トンの米を産出できる。",
+     "meaning": "産出する"
+    },
+    {
+     "text": "Drivers must ___ to pedestrians at this crossing.",
+     "senseId": "yield.give_way",
+     "contextId": "c-yield-1.c1",
+     "ja": "この横断歩道では運転者は歩行者に道を譲らなければならない。",
+     "meaning": "道を譲る"
+    },
+    {
+     "text": "The government refused to ___ to pressure from the protesters.",
+     "senseId": "yield.give_in",
+     "contextId": "c-yield-1.c2",
+     "ja": "政府は抗議者の圧力に屈することを拒んだ。",
+     "meaning": "屈する"
+    }
+   ],
+   "options": [
+    "yield",
+    "produce",
+    "give",
+    "stop"
+   ],
+   "answers": [
+    "yield"
+   ],
+   "distractorNotes": {
+    "produce": "1文目には入るが、produce to pedestrians とは言わない。",
+    "give": "give to pedestrians では「道を譲る」にならない（give way が必要）。",
+    "stop": "stop to pedestrians は不自然で、1文目にも入らない。"
+   },
+   "hints": [
+    "2・3文目はどちらも yield to ～ の形です。",
+    "交通標識の YIELD は「譲れ」の意味です。"
+   ],
+   "explanation": "yield は「（産物・成果を）出す」と「（相手に）譲る・屈する」の両方を持ちます。to ～ が続くと「譲る／屈する」側の意味になりやすいです。"
+  },
+  {
+   "id": "c-assume-1",
+   "type": "common",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "assume"
+   ],
+   "senseIds": [
+    "assume.suppose",
+    "assume.take_on"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-assume-1.c0",
+    "c-assume-1.c1",
+    "c-assume-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Don't ___ that everyone already knows the new rules.",
+     "senseId": "assume.suppose",
+     "contextId": "c-assume-1.c0",
+     "ja": "全員がすでに新しい規則を知っていると思い込まないで。",
+     "meaning": "思い込む"
+    },
+    {
+     "text": "Ms. Kato will ___ the role of manager next month.",
+     "senseId": "assume.take_on",
+     "contextId": "c-assume-1.c1",
+     "ja": "加藤さんは来月マネージャーの役職に就く。",
+     "meaning": "（役職に）就く"
+    },
+    {
+     "text": "Who will ___ responsibility for the delay?",
+     "senseId": "assume.take_on",
+     "contextId": "c-assume-1.c2",
+     "ja": "遅延の責任は誰が負うのか。",
+     "meaning": "（責任を）引き受ける"
+    }
+   ],
+   "options": [
+    "assume",
+    "take",
+    "think",
+    "expect"
+   ],
+   "answers": [
+    "assume"
+   ],
+   "distractorNotes": {
+    "take": "2・3文目には入るが、Don't take that ～ とは言わない。",
+    "think": "1文目には入るが、think the role / think responsibility は不可。",
+    "expect": "1文目には入るが、expect the role of manager は意味が通らない。"
+   },
+   "hints": [
+    "2・3文目は『役職』『責任』が目的語です。",
+    "「思い込む・想定する」の意味は1文目だけです。"
+   ],
+   "explanation": "assume は「（根拠なく）そうだと思う」と「（役職・責任を）引き受ける」の2つが重要です。後ろが that 節か、role / responsibility などの名詞かで見分けます。"
+  },
+  {
+   "id": "c-admission-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "admission"
+   ],
+   "senseIds": [
+    "admission.confession",
+    "admission.entry"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-admission-1.c0",
+    "c-admission-1.c1",
+    "c-admission-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "___ to the museum is free on Sundays.",
+     "senseId": "admission.entry",
+     "contextId": "c-admission-1.c0",
+     "ja": "日曜日は博物館への入場が無料だ。",
+     "meaning": "入場"
+    },
+    {
+     "text": "Her ___ that she had made a mistake surprised everyone.",
+     "senseId": "admission.confession",
+     "contextId": "c-admission-1.c1",
+     "ja": "彼女が自分の誤りを認めたことに皆が驚いた。",
+     "meaning": "認めること"
+    },
+    {
+     "text": "He applied for ___ to three universities.",
+     "senseId": "admission.entry",
+     "contextId": "c-admission-1.c2",
+     "ja": "彼は3つの大学に入学を出願した。",
+     "meaning": "入学（の許可）"
+    }
+   ],
+   "options": [
+    "admission",
+    "entrance",
+    "entry",
+    "confession"
+   ],
+   "answers": [
+    "admission"
+   ],
+   "distractorNotes": {
+    "entrance": "1文目には入るが、Her entrance that she had made a mistake は不可。",
+    "entry": "1文目には入るが、2文目の「that 節で内容を認める」意味はない。",
+    "confession": "2文目には入るが、Confession to the museum は意味が通らない。"
+   },
+   "hints": [
+    "2文目は that 節で『何を』認めたかが続いています。"
+   ],
+   "explanation": "admission は動詞 admit（入れる／認める）の名詞です。そのため「入場・入学」と「（過ちを）認めること」の両方の意味になります。"
+  },
+  {
+   "id": "c-outlet-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outlet"
+   ],
+   "senseIds": [
+    "outlet.release",
+    "outlet.socket",
+    "outlet.store"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-outlet-1.c0",
+    "c-outlet-1.c1",
+    "c-outlet-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Is there a free ___ near the desk? My laptop needs charging.",
+     "senseId": "outlet.socket",
+     "contextId": "c-outlet-1.c0",
+     "ja": "机の近くに空いているコンセントはある？ノートPCを充電したい。",
+     "meaning": "コンセント"
+    },
+    {
+     "text": "The company opened a new retail ___ in Nagoya.",
+     "senseId": "outlet.store",
+     "contextId": "c-outlet-1.c1",
+     "ja": "その会社は名古屋に新しい小売店を開いた。",
+     "meaning": "販売店"
+    },
+    {
+     "text": "Running is a good ___ for stress.",
+     "senseId": "outlet.release",
+     "contextId": "c-outlet-1.c2",
+     "ja": "ランニングはストレスの良いはけ口だ。",
+     "meaning": "はけ口"
+    }
+   ],
+   "options": [
+    "outlet",
+    "socket",
+    "store",
+    "exit"
+   ],
+   "answers": [
+    "outlet"
+   ],
+   "distractorNotes": {
+    "socket": "1文目には入るが、retail socket は不可。",
+    "store": "2文目には入るが、1文目 a free store（無料の店）は意味が違い、3文目 a good store for stress も不自然。",
+    "exit": "「出口」の意味だけでは、充電にも小売にも合わない。"
+   },
+   "hints": [
+    "1文目は充電の話です。",
+    "メモの「出口」から、電気の出口・商品の出口・感情の出口と考えます。"
+   ],
+   "explanation": "outlet は「出口」が核で、電気の出口＝コンセント、商品の出口＝販売店、感情の出口＝はけ口と広がります。"
+  },
+  {
+   "id": "c-lean-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "lean"
+   ],
+   "senseIds": [
+    "lean.rest",
+    "lean.thin",
+    "lean.toward"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-lean-1.c0",
+    "c-lean-1.c1",
+    "c-lean-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Don't ___ against the door; it might open.",
+     "senseId": "lean.rest",
+     "contextId": "c-lean-1.c0",
+     "ja": "ドアに寄りかからないで。開くかもしれない。",
+     "meaning": "寄りかかる"
+    },
+    {
+     "text": "He stays ___ by swimming every morning.",
+     "senseId": "lean.thin",
+     "contextId": "c-lean-1.c1",
+     "ja": "彼は毎朝泳いで引き締まった体を保っている。",
+     "meaning": "引き締まった"
+    },
+    {
+     "text": "Most of the committee members ___ toward the second plan.",
+     "senseId": "lean.toward",
+     "contextId": "c-lean-1.c2",
+     "ja": "委員の大半は2つ目の案に傾いている。",
+     "meaning": "（意見が）傾く"
+    }
+   ],
+   "options": [
+    "lean",
+    "rest",
+    "thin",
+    "slim"
+   ],
+   "answers": [
+    "lean"
+   ],
+   "distractorNotes": {
+    "rest": "1文目には入るが、He stays rest は文法的に不可。",
+    "thin": "2文目には入るが、Don't thin against the door は不可。",
+    "slim": "2文目には入るが、1・3文目の動詞の位置に入らない。"
+   },
+   "hints": [
+    "1・3文目は動詞、2文目は形容詞の位置です。"
+   ],
+   "explanation": "lean は動詞で「傾く・寄りかかる」、そこから「意見が傾く」。形容詞では「脂肪のない・引き締まった」です。"
+  },
+  {
+   "id": "c-stall-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "stall"
+   ],
+   "senseIds": [
+    "stall.booth",
+    "stall.delay",
+    "stall.stop"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-stall-1.c0",
+    "c-stall-1.c1",
+    "c-stall-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "We bought fresh fruit at a ___ in the market.",
+     "senseId": "stall.booth",
+     "contextId": "c-stall-1.c0",
+     "ja": "市場の露店で新鮮な果物を買った。",
+     "meaning": "露店"
+    },
+    {
+     "text": "The talks may ___ if neither side compromises.",
+     "senseId": "stall.stop",
+     "contextId": "c-stall-1.c1",
+     "ja": "どちらも譲歩しなければ交渉は行き詰まるかもしれない。",
+     "meaning": "行き詰まる"
+    },
+    {
+     "text": "He tried to ___ for time by asking more questions.",
+     "senseId": "stall.delay",
+     "contextId": "c-stall-1.c2",
+     "ja": "彼はさらに質問をして時間稼ぎをしようとした。",
+     "meaning": "時間稼ぎをする"
+    }
+   ],
+   "options": [
+    "stall",
+    "stand",
+    "stop",
+    "delay"
+   ],
+   "answers": [
+    "stall"
+   ],
+   "distractorNotes": {
+    "stand": "1文目には入るが、The talks may stand は「行き詰まる」にならない。",
+    "stop": "2文目には入るが、stop for time とは言わず、市場の露店の意味もない。",
+    "delay": "1文目 at a delay in the market は意味が通らない。"
+   },
+   "hints": [
+    "3文目の stall for time は決まった言い方です。"
+   ],
+   "explanation": "stall は「（家畜の）仕切り」→「露店」、また「（エンジンなどが）止まる」→「（交渉が）行き詰まる」「（わざと）引き延ばす」と使われます。"
+  },
+  {
+   "id": "c-firm-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "firm"
+   ],
+   "senseIds": [
+    "firm.company",
+    "firm.definite",
+    "firm.solid"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-firm-1.c0",
+    "c-firm-1.c1",
+    "c-firm-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "She works for a law ___ in Tokyo.",
+     "senseId": "firm.company",
+     "contextId": "c-firm-1.c0",
+     "ja": "彼女は東京の法律事務所で働いている。",
+     "meaning": "事務所・会社"
+    },
+    {
+     "text": "The CEO made a ___ decision to invest in new technology.",
+     "senseId": "firm.definite",
+     "contextId": "c-firm-1.c1",
+     "ja": "CEOは新技術に投資する断固とした決定を下した。",
+     "meaning": "断固とした"
+    },
+    {
+     "text": "This mattress is too ___ for me; I prefer a softer one.",
+     "senseId": "firm.solid",
+     "contextId": "c-firm-1.c2",
+     "ja": "このマットレスは私には硬すぎる。もっと柔らかいのがいい。",
+     "meaning": "固い"
+    }
+   ],
+   "options": [
+    "firm",
+    "company",
+    "hard",
+    "strong"
+   ],
+   "answers": [
+    "firm"
+   ],
+   "distractorNotes": {
+    "company": "3文目 too company は文法的に不可。1文目も law firm が定型。",
+    "hard": "3文目には入るが、a law hard は不可。",
+    "strong": "2文目には入るが、a law strong は不可。"
+   },
+   "hints": [
+    "1文目は名詞、2・3文目は形容詞の位置です。",
+    "リスト2の例文 made a firm decision の firm です。"
+   ],
+   "explanation": "firm は形容詞で「固い・ぐらつかない」→「断固とした」。名詞では「会社（特に法律・会計などの事務所）」です。"
+  },
+  {
+   "id": "c-witness-draft",
+   "type": "common",
+   "version": 1,
+   "status": "draft",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19",
+    "notes": "確認未了"
+   },
+   "targetWords": [
+    "witness"
+   ],
+   "senseIds": [
+    "witness.era",
+    "witness.person",
+    "witness.see"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c-witness-draft.c0",
+    "c-witness-draft.c1",
+    "c-witness-draft.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Did anyone ___ the accident?",
+     "senseId": "witness.see",
+     "contextId": "c-witness-draft.c0",
+     "ja": "誰か事故を目撃しましたか。",
+     "meaning": "目撃する"
+    },
+    {
+     "text": "She was called to court as a ___.",
+     "senseId": "witness.person",
+     "contextId": "c-witness-draft.c1",
+     "ja": "彼女は証人として法廷に呼ばれた。",
+     "meaning": "証人"
+    },
+    {
+     "text": "This city will ___ big changes in the next ten years.",
+     "senseId": "witness.era",
+     "contextId": "c-witness-draft.c2",
+     "ja": "この街は今後10年で大きな変化を経験するだろう。",
+     "meaning": "経験する"
+    }
+   ],
+   "options": [
+    "witness",
+    "see",
+    "observe",
+    "watch"
+   ],
+   "answers": [
+    "witness"
+   ],
+   "distractorNotes": {
+    "see": "2文目 as a see は不可。",
+    "observe": "2文目は不可。",
+    "watch": "2文目 as a watch は意味が違う。"
+   },
+   "hints": [],
+   "explanation": "witness は「目撃する」「証人」「（時代・場所が）経験する」。"
+  },
+  {
+   "id": "s-consist-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "consist",
+    "comprise"
+   ],
+   "senseIds": [
+    "comprise.consist",
+    "consist.of",
+    "include.part"
+   ],
+   "directSenseIds": [
+    "comprise.consist",
+    "consist.of"
+   ],
+   "contextIds": [
+    "s-consist-1.c0",
+    "s-consist-1.c1",
+    "s-consist-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "consists",
+     "text": "consists"
+    },
+    {
+     "id": "comprises",
+     "text": "comprises"
+    },
+    {
+     "id": "includes",
+     "text": "includes"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The committee ___ of five members.",
+     "accept": [
+      "consists"
+     ],
+     "senseId": "consist.of",
+     "contextId": "s-consist-1.c0",
+     "ja": "委員会は5人で構成されている。",
+     "why": "後ろに of があるので consist。"
+    },
+    {
+     "text": "The committee ___ five members.",
+     "accept": [
+      "comprises",
+      "includes"
+     ],
+     "senseId": "comprise.consist",
+     "contextId": "s-consist-1.c1",
+     "ja": "委員会は5人から成る。",
+     "why": "of なしで全体の構成を言うのは comprise。"
+    },
+    {
+     "text": "The price ___ breakfast and dinner.",
+     "accept": [
+      "includes"
+     ],
+     "senseId": "include.part",
+     "contextId": "s-consist-1.c2",
+     "ja": "料金には朝食と夕食が含まれる。",
+     "why": "料金の一部として含むのは include。"
+    }
+   ],
+   "hints": [
+    "of の有無に注目してください。"
+   ],
+   "explanation": "consist は必ず consist of、comprise は of を付けずに目的語を取ります。include は「一部として含む」で、全体の構成を言い切りません。"
+  },
+  {
+   "id": "s-outcome-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outcome",
+    "consequence"
+   ],
+   "senseIds": [
+    "consequence.result",
+    "outcome.result",
+    "result.result"
+   ],
+   "directSenseIds": [
+    "consequence.result",
+    "outcome.result"
+   ],
+   "contextIds": [
+    "s-outcome-1.c0",
+    "s-outcome-1.c1",
+    "s-outcome-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "outcome",
+     "text": "outcome"
+    },
+    {
+     "id": "consequences",
+     "text": "consequences"
+    },
+    {
+     "id": "result",
+     "text": "result"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Nobody can predict the ___ of tomorrow's vote.",
+     "accept": [
+      "outcome",
+      "result"
+     ],
+     "senseId": "outcome.result",
+     "contextId": "s-outcome-1.c0",
+     "ja": "明日の投票の結果は誰にも予想できない。",
+     "why": "投票・交渉の最終的な結末は outcome（result も可）。"
+    },
+    {
+     "text": "Breaking the contract could have serious ___ for the company.",
+     "accept": [
+      "consequences"
+     ],
+     "senseId": "consequence.result",
+     "contextId": "s-outcome-1.c1",
+     "ja": "契約違反は会社に深刻な影響をもたらしうる。",
+     "why": "行為が引き起こす（悪い）結果は consequences。"
+    },
+    {
+     "text": "As a ___ of the storm, all flights were canceled.",
+     "accept": [
+      "result"
+     ],
+     "senseId": "result.result",
+     "contextId": "s-outcome-1.c2",
+     "ja": "嵐の結果、全便が欠航した。",
+     "why": "As a result of ～ は定型。冠詞 a と単数形が必要。"
+    }
+   ],
+   "hints": [
+    "3文目は As a ___ of の決まった形です。"
+   ],
+   "explanation": "outcome は「最終的にどう決着したか」、consequence は「ある行為・出来事が引き起こした結果（しばしば好ましくない）」です。"
+  },
+  {
+   "id": "s-comply-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "comply"
+   ],
+   "senseIds": [
+    "comply.obey",
+    "follow.instructions",
+    "obey.obey"
+   ],
+   "directSenseIds": [
+    "comply.obey"
+   ],
+   "contextIds": [
+    "s-comply-1.c0",
+    "s-comply-1.c1",
+    "s-comply-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "comply",
+     "text": "comply"
+    },
+    {
+     "id": "obey",
+     "text": "obey"
+    },
+    {
+     "id": "follow",
+     "text": "follow"
+    }
+   ],
+   "slots": [
+    {
+     "text": "All visitors must ___ with the safety rules.",
+     "accept": [
+      "comply"
+     ],
+     "senseId": "comply.obey",
+     "contextId": "s-comply-1.c0",
+     "ja": "来訪者は全員、安全規則に従わなければならない。",
+     "why": "with を取るのは comply。"
+    },
+    {
+     "text": "Children should ___ their parents.",
+     "accept": [
+      "obey"
+     ],
+     "senseId": "obey.obey",
+     "contextId": "s-comply-1.c1",
+     "ja": "子どもは親の言うことを聞くべきだ。",
+     "why": "人に従うのは obey（with 不要）。"
+    },
+    {
+     "text": "Please ___ the instructions on the screen.",
+     "accept": [
+      "follow",
+      "obey"
+     ],
+     "senseId": "follow.instructions",
+     "contextId": "s-comply-1.c2",
+     "ja": "画面の指示に従ってください。",
+     "why": "指示に沿って進めるのは follow。"
+    }
+   ],
+   "hints": [
+    "with の有無に注目してください。"
+   ],
+   "explanation": "comply は comply with ～ の形で規則・要求に従います。obey は人や命令に直接従い、follow は手順・指示に沿って行動します。"
+  },
+  {
+   "id": "s-outstanding-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outstanding"
+   ],
+   "senseIds": [
+    "excellent.great",
+    "outstanding.unpaid",
+    "overdue.late"
+   ],
+   "directSenseIds": [
+    "outstanding.unpaid"
+   ],
+   "contextIds": [
+    "s-outstanding-1.c0",
+    "s-outstanding-1.c1",
+    "s-outstanding-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "outstanding",
+     "text": "outstanding"
+    },
+    {
+     "id": "excellent",
+     "text": "excellent"
+    },
+    {
+     "id": "overdue",
+     "text": "overdue"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The bill is still ___; please pay it by Friday.",
+     "accept": [
+      "outstanding",
+      "overdue"
+     ],
+     "senseId": "outstanding.unpaid",
+     "contextId": "s-outstanding-1.c0",
+     "ja": "請求書はまだ未払いです。金曜までにお支払いください。",
+     "why": "未払いの意味の outstanding。"
+    },
+    {
+     "text": "His work is ___; he's the best on the team.",
+     "accept": [
+      "excellent",
+      "outstanding"
+     ],
+     "senseId": "excellent.great",
+     "contextId": "s-outstanding-1.c1",
+     "ja": "彼の仕事は優秀で、チームで一番だ。",
+     "why": "優れているのは excellent（outstanding も可）。"
+    },
+    {
+     "text": "The library book is ___; please return it today.",
+     "accept": [
+      "overdue"
+     ],
+     "senseId": "overdue.late",
+     "contextId": "s-outstanding-1.c2",
+     "ja": "図書館の本が返却期限を過ぎています。今日返してください。",
+     "why": "返却期限切れは overdue。"
+    }
+   ],
+   "hints": [
+    "3文目に入る語は1つだけです。"
+   ],
+   "explanation": "outstanding は「優れた」と「未払いの」の両方に使えます。overdue は「期限を過ぎた」で、図書館の本には outstanding は使いません。"
+  },
+  {
+   "id": "s-fare-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "fare"
+   ],
+   "senseIds": [
+    "fare.price",
+    "fee.fee",
+    "fine.penalty"
+   ],
+   "directSenseIds": [
+    "fare.price"
+   ],
+   "contextIds": [
+    "s-fare-1.c0",
+    "s-fare-1.c1",
+    "s-fare-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "fare",
+     "text": "fare"
+    },
+    {
+     "id": "fine",
+     "text": "fine"
+    },
+    {
+     "id": "fee",
+     "text": "fee"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The bus ___ went up to 250 yen.",
+     "accept": [
+      "fare"
+     ],
+     "senseId": "fare.price",
+     "contextId": "s-fare-1.c0",
+     "ja": "バスの運賃が250円に上がった。",
+     "why": "乗り物の運賃は fare。"
+    },
+    {
+     "text": "He had to pay a ___ for parking illegally.",
+     "accept": [
+      "fine"
+     ],
+     "senseId": "fine.penalty",
+     "contextId": "s-fare-1.c1",
+     "ja": "彼は違法駐車で罰金を払わなければならなかった。",
+     "why": "罰金は fine。"
+    },
+    {
+     "text": "The museum's entrance ___ is 1,000 yen.",
+     "accept": [
+      "fee"
+     ],
+     "senseId": "fee.fee",
+     "contextId": "s-fare-1.c2",
+     "ja": "博物館の入場料は1,000円だ。",
+     "why": "入場・サービスの料金は fee。"
+    }
+   ],
+   "hints": [
+    "乗り物・罰則・施設のどれかを考えます。"
+   ],
+   "explanation": "料金を表す語の使い分け：乗り物は fare、入場・手数料は fee、罰金は fine。"
+  },
+  {
+   "id": "s-modest-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "modest"
+   ],
+   "senseIds": [
+    "humble.humble",
+    "modest.small",
+    "slight.small"
+   ],
+   "directSenseIds": [
+    "modest.small"
+   ],
+   "contextIds": [
+    "s-modest-1.c0",
+    "s-modest-1.c1",
+    "s-modest-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "humble",
+     "text": "humble"
+    },
+    {
+     "id": "modest",
+     "text": "modest"
+    },
+    {
+     "id": "slight",
+     "text": "slight"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Despite winning the award, he remained ___.",
+     "accept": [
+      "humble",
+      "modest"
+     ],
+     "senseId": "humble.humble",
+     "contextId": "s-modest-1.c0",
+     "ja": "受賞しても彼は謙虚なままだった。",
+     "why": "人の態度は humble（modest も可）。"
+    },
+    {
+     "text": "There was only a ___ increase in sales.",
+     "accept": [
+      "modest",
+      "slight"
+     ],
+     "senseId": "modest.small",
+     "contextId": "s-modest-1.c1",
+     "ja": "売上はささやかな伸びにとどまった。",
+     "why": "数量が控えめなのは modest。"
+    },
+    {
+     "text": "I have a ___ headache, but it's not serious.",
+     "accept": [
+      "slight"
+     ],
+     "senseId": "slight.small",
+     "contextId": "s-modest-1.c2",
+     "ja": "軽い頭痛がするが深刻ではない。",
+     "why": "症状が軽いのは slight。modest headache とは言わない。"
+    }
+   ],
+   "hints": [
+    "まず3文目に入る語を決めると解けます。"
+   ],
+   "explanation": "modest は「謙虚な」と「（量・規模が）ささやかな」の両方の意味を持ちます。症状の軽さには slight を使います。"
+  },
+  {
+   "id": "s-complimentary-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "complimentary"
+   ],
+   "senseIds": [
+    "complementary.match",
+    "compliment.praise",
+    "complimentary.free"
+   ],
+   "directSenseIds": [
+    "complimentary.free"
+   ],
+   "contextIds": [
+    "s-complimentary-1.c0",
+    "s-complimentary-1.c1",
+    "s-complimentary-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "complimentary",
+     "text": "complimentary"
+    },
+    {
+     "id": "complementary",
+     "text": "complementary"
+    },
+    {
+     "id": "compliment",
+     "text": "compliment"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Breakfast is ___ for all hotel guests.",
+     "accept": [
+      "complimentary"
+     ],
+     "senseId": "complimentary.free",
+     "contextId": "s-complimentary-1.c0",
+     "ja": "宿泊客は全員、朝食が無料です。",
+     "why": "無料サービスは complimentary。"
+    },
+    {
+     "text": "The two colors are ___; they look great together.",
+     "accept": [
+      "complementary"
+     ],
+     "senseId": "complementary.match",
+     "contextId": "s-complimentary-1.c1",
+     "ja": "その2色は互いを引き立て合い、よく合う。",
+     "why": "補い合うのは complementary（e のつづり）。"
+    },
+    {
+     "text": "She paid me a ___ on my presentation.",
+     "accept": [
+      "compliment"
+     ],
+     "senseId": "compliment.praise",
+     "contextId": "s-complimentary-1.c2",
+     "ja": "彼女は私の発表をほめてくれた。",
+     "why": "pay a compliment で「ほめる」。名詞。"
+    }
+   ],
+   "hints": [
+    "2文目は『補い合う』です。"
+   ],
+   "explanation": "complimentary（無料の・称賛の）と complementary（補完的な）はつづり1字違いです。compliment は名詞・動詞の「ほめ言葉／ほめる」。"
+  },
+  {
+   "id": "s-content-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "content"
+   ],
+   "senseIds": [
+    "content.inside",
+    "content.satisfied",
+    "satisfied.satisfied"
+   ],
+   "directSenseIds": [
+    "content.inside",
+    "content.satisfied"
+   ],
+   "contextIds": [
+    "s-content-1.c0",
+    "s-content-1.c1",
+    "s-content-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "content",
+     "text": "content"
+    },
+    {
+     "id": "contents",
+     "text": "contents"
+    },
+    {
+     "id": "satisfied",
+     "text": "satisfied"
+    }
+   ],
+   "slots": [
+    {
+     "text": "She seemed ___ with the results of the annual review.",
+     "accept": [
+      "content",
+      "satisfied"
+     ],
+     "senseId": "content.satisfied",
+     "contextId": "s-content-1.c0",
+     "ja": "彼女は年次評価の結果に満足している様子だった。",
+     "why": "be content with ～ ＝満足して。satisfied も可。"
+    },
+    {
+     "text": "The ___ of the box were damaged during shipping.",
+     "accept": [
+      "contents"
+     ],
+     "senseId": "content.inside",
+     "contextId": "s-content-1.c1",
+     "ja": "箱の中身が輸送中に破損した。",
+     "why": "中身は複数形 contents。"
+    },
+    {
+     "text": "Customers were ___ with the new service.",
+     "accept": [
+      "satisfied",
+      "content"
+     ],
+     "senseId": "satisfied.satisfied",
+     "contextId": "s-content-1.c2",
+     "ja": "顧客は新サービスに満足していた。",
+     "why": "satisfied with ～。content も可。"
+    }
+   ],
+   "hints": [
+    "2文目は were に合う複数形です。"
+   ],
+   "explanation": "content は形容詞で「満足して」（発音は後ろにアクセント）、名詞で「中身・内容」（前にアクセント）。中身の意味では contents と複数形にすることが多いです。1文目と3文目は content と satisfied のどちらでも正解です。"
+  },
+  {
+   "id": "d-complimentary-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "complimentary"
+   ],
+   "senseIds": [
+    "complimentary.free",
+    "complimentary.praise"
+   ],
+   "directSenseIds": [
+    "complimentary.free"
+   ],
+   "contextIds": [
+    "d-complimentary-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "ホテルのフロントで、宿泊客が朝食について尋ねる。",
+   "lines": [
+    {
+     "speaker": "宿泊客",
+     "text": "Excuse me, how much is the breakfast?"
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "宿泊客",
+     "text": "Oh, great! What time does it start?"
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 1
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "It's complimentary for all guests staying with us.",
+     "senseId": "complimentary.free",
+     "ja": "ご宿泊の方は全員無料です。",
+     "contextId": "d-complimentary-1.a"
+    },
+    {
+     "id": "b",
+     "text": "It's served from 6:30 to 10:00 in the lobby.",
+     "ja": "ロビーで6時半から10時まで提供しています。"
+    },
+    {
+     "id": "c",
+     "text": "Thank you for your complimentary remarks.",
+     "senseId": "complimentary.praise",
+     "ja": "おほめの言葉をありがとうございます。",
+     "contextId": "d-complimentary-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "値段の質問に「Oh, great!」と喜んでいるので、1つ目は無料だと伝えるセリフ。2つ目は時間の質問への答え。",
+   "hints": [
+    "宿泊客は値段を聞いています。"
+   ],
+   "explanation": "complimentary は「無料の」と「称賛の」の2つの意味。値段を聞かれた場面なので「無料の」です。"
+  },
+  {
+   "id": "d-outstanding-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outstanding"
+   ],
+   "senseIds": [
+    "outstanding.excellent",
+    "outstanding.unpaid"
+   ],
+   "directSenseIds": [
+    "outstanding.unpaid"
+   ],
+   "contextIds": [
+    "d-outstanding-1.b"
+   ],
+   "difficulty": 1,
+   "scene": "経理担当者が取引先に電話をかける。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello, I'm calling about invoice No. 512."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "I'm sorry. We'll transfer the money today."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes? Is there a problem with it?",
+     "ja": "はい、何か問題がありましたか。"
+    },
+    {
+     "id": "b",
+     "text": "The payment is still outstanding. It was due last Friday.",
+     "senseId": "outstanding.unpaid",
+     "ja": "お支払いがまだです。期限は先週の金曜でした。",
+     "contextId": "d-outstanding-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Your team did an outstanding job on it.",
+     "senseId": "outstanding.excellent",
+     "ja": "御社チームの仕事は素晴らしかったです。",
+     "contextId": "d-outstanding-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "b",
+   "clue": "最後に B が謝って「今日送金します」と言うので、直前は支払いが済んでいないという指摘。",
+   "hints": [
+    "最後のセリフは謝罪と送金です。"
+   ],
+   "explanation": "outstanding は請求書・支払いについて言うと「未払いの」。ほめ言葉の outstanding job では謝罪と送金につながりません。"
+  },
+  {
+   "id": "d-assume-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "assume"
+   ],
+   "senseIds": [
+    "assume.suppose",
+    "assume.take_on"
+   ],
+   "directSenseIds": [
+    "assume.take_on"
+   ],
+   "contextIds": [
+    "d-assume-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "社内の休憩スペースで、同僚が人事の話をしている。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Mr. Ito is retiring in March."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "text": "Ms. Mori. It was announced this morning."
+    },
+    {
+     "speaker": "B",
+     "blank": 1
+    },
+    {
+     "speaker": "A",
+     "text": "Yes, she's worked there for ten years."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Really? Who will assume his position?",
+     "senseId": "assume.take_on",
+     "ja": "本当？誰が後任になるの？",
+     "contextId": "d-assume-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Good choice. She knows the sales team well, doesn't she?",
+     "ja": "いい人選だね。彼女は営業チームをよく知っているよね？"
+    },
+    {
+     "id": "c",
+     "text": "I assume he'll have a farewell party.",
+     "senseId": "assume.suppose",
+     "ja": "送別会があるんだろうね。",
+     "contextId": "d-assume-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "A が「Ms. Mori.」と人名で答えているので、直前は「誰が」と聞く質問。最後の Yes は付加疑問 doesn't she? への答え。",
+   "hints": [
+    "A は人の名前だけで答えています。"
+   ],
+   "explanation": "assume his position は「彼の役職を引き継ぐ」。I assume ～ は「～だと思う」で、人名の答えにはつながりません。"
+  },
+  {
+   "id": "d-yield-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "yield"
+   ],
+   "senseIds": [
+    "yield.give_way",
+    "yield.produce"
+   ],
+   "directSenseIds": [
+    "yield.produce"
+   ],
+   "contextIds": [
+    "d-yield-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "銀行の窓口で、顧客が投資先を相談する。",
+   "lines": [
+    {
+     "speaker": "顧客",
+     "text": "Which plan would you recommend for five years?"
+    },
+    {
+     "speaker": "担当者",
+     "blank": 0
+    },
+    {
+     "speaker": "顧客",
+     "blank": 1
+    },
+    {
+     "speaker": "担当者",
+     "text": "There's some risk, but it's been stable for ten years."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "This bond fund yields about 3% a year.",
+     "senseId": "yield.produce",
+     "ja": "この債券ファンドは年に約3%の利回りです。",
+     "contextId": "d-yield-1.a"
+    },
+    {
+     "id": "b",
+     "text": "That sounds good. Is it safe?",
+     "ja": "いいですね。安全ですか。"
+    },
+    {
+     "id": "c",
+     "text": "Please yield to cars coming from the right.",
+     "senseId": "yield.give_way",
+     "ja": "右から来る車に道を譲ってください。",
+     "contextId": "d-yield-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "おすすめを聞かれた担当者の答えで、最後に「リスク」と「安定」の話が続く。投資の利回りの話。",
+   "hints": [
+    "銀行の投資相談です。"
+   ],
+   "explanation": "yield は投資では「（利益を）生む」。銀行の場面で「道を譲る」は合いません。"
+  },
+  {
+   "id": "d-comply-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "comply"
+   ],
+   "senseIds": [
+    "complimentary.free",
+    "comply.obey"
+   ],
+   "directSenseIds": [
+    "comply.obey"
+   ],
+   "contextIds": [
+    "d-comply-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "工場見学の受付で、見学者がヘルメットについて尋ねる。",
+   "lines": [
+    {
+     "speaker": "見学者",
+     "text": "Do I really need to wear this helmet? We're only walking through."
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "見学者",
+     "blank": 1
+    },
+    {
+     "speaker": "スタッフ",
+     "text": "Thank you. Please follow me."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "I'm afraid so. Everyone must comply with our safety rules.",
+     "senseId": "comply.obey",
+     "ja": "申し訳ありませんが必要です。全員が安全規則に従う必要があります。",
+     "contextId": "d-comply-1.a"
+    },
+    {
+     "id": "b",
+     "text": "All right. I'll put it on.",
+     "ja": "わかりました。かぶります。"
+    },
+    {
+     "id": "c",
+     "text": "It's complimentary for all visitors.",
+     "senseId": "complimentary.free",
+     "ja": "見学者の方は無料です。",
+     "contextId": "d-comply-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "「本当に必要？」に対して、見学者が「わかりました。かぶります」と応じているので、規則で必要だと伝えるセリフが入る。",
+   "hints": [
+    "つづりの似た語に注意。"
+   ],
+   "explanation": "comply with ～ は「（規則に）従う」。つづりの似た complimentary（無料の）は、必要かどうかの質問に答えていません。"
+  },
+  {
+   "id": "d-fare-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "fare"
+   ],
+   "senseIds": [
+    "fare.do",
+    "fare.price"
+   ],
+   "directSenseIds": [
+    "fare.do"
+   ],
+   "contextIds": [
+    "d-fare-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "友人同士の会話。A は今朝、転職の面接を受けた。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "I had my job interview this morning."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "That's great! When will you hear back?"
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Oh, how did you fare?",
+     "senseId": "fare.do",
+     "ja": "へえ、どうだった？",
+     "contextId": "d-fare-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Better than I expected. They seemed to like me.",
+     "ja": "思ったより良かった。気に入ってもらえたみたい。"
+    },
+    {
+     "id": "c",
+     "text": "The taxi fare to the office was 3,000 yen.",
+     "senseId": "fare.price",
+     "ja": "会社までのタクシー代が3,000円だった。",
+     "contextId": "d-fare-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "A の答え「思ったより良かった」は、出来ばえを聞く質問への返事。How did you fare? は「どうだった？」。",
+   "hints": [
+    "A は出来ばえを答えています。"
+   ],
+   "explanation": "fare は名詞で「運賃」ですが、動詞で「（物事が）うまくいく・やっていく」の意味もあります。タクシー代の話では B の「That's great!」につながりません。"
+  },
+  {
+   "id": "d-witness-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "witness"
+   ],
+   "senseIds": [
+    "witness.era",
+    "witness.see"
+   ],
+   "directSenseIds": [
+    "witness.see"
+   ],
+   "contextIds": [
+    "d-witness-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "交差点で事故があり、警察官が周囲の人に話を聞いている。",
+   "lines": [
+    {
+     "speaker": "警察官",
+     "text": "Did anyone see what happened?"
+    },
+    {
+     "speaker": "通行人",
+     "blank": 0
+    },
+    {
+     "speaker": "警察官",
+     "blank": 1
+    },
+    {
+     "speaker": "通行人",
+     "text": "Sure. It's 090-1234-5678."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes, I witnessed it. The truck didn't stop at the red light.",
+     "senseId": "witness.see",
+     "ja": "はい、見ました。トラックが赤信号で止まりませんでした。",
+     "contextId": "d-witness-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Thank you. Could you give me your phone number?",
+     "ja": "ありがとうございます。電話番号を教えていただけますか。"
+    },
+    {
+     "id": "c",
+     "text": "This town has witnessed many changes over the years.",
+     "senseId": "witness.era",
+     "ja": "この町は長年多くの変化を見てきました。",
+     "contextId": "d-witness-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "「誰か見ましたか」への答えで、具体的な目撃内容が続く。最後に電話番号を答えるので、2つ目は番号を尋ねるセリフ。",
+   "hints": [
+    "警察官は事故を見た人を探しています。"
+   ],
+   "explanation": "witness は人が主語だと「目撃する」。町や時代が主語の witness は「（変化などを）経験してきた」で、事故の目撃にはなりません。"
+  },
+  {
+   "id": "d-decline-1",
+   "type": "dialogue",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "decline"
+   ],
+   "senseIds": [
+    "decline.decrease",
+    "decline.refuse"
+   ],
+   "directSenseIds": [
+    "decline.refuse"
+   ],
+   "contextIds": [
+    "d-decline-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "同僚同士の会話。B は銀行から内定をもらっていた。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you accept the job offer from Sakura Bank?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Mostly the long commute. It would take two hours each way."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "No, I decided to decline it.",
+     "senseId": "decline.refuse",
+     "ja": "いや、辞退することにしたよ。",
+     "contextId": "d-decline-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Really? Why?",
+     "ja": "本当？どうして？"
+    },
+    {
+     "id": "c",
+     "text": "Their sales declined by 5% last year.",
+     "senseId": "decline.decrease",
+     "ja": "あそこは去年売上が5%落ちたんだ。",
+     "contextId": "d-decline-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "「内定を受けたか」への答えで、その後「どうして？」「通勤が長いから」と続くので、断った理由を聞く流れ。",
+   "hints": [
+    "最後のセリフは断った理由です。"
+   ],
+   "explanation": "decline は人が申し出を主語に取ると「（丁寧に）断る」、売上などが主語だと「減少する」。"
+  },
+  {
+   "id": "r-yield-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "yield"
+   ],
+   "senseIds": [
+    "yield.give_in",
+    "yield.give_way",
+    "yield.produce"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-yield-1.A",
+    "r-yield-1.B",
+    "r-yield-1.C",
+    "r-yield-1.D",
+    "r-yield-1.E",
+    "r-yield-1.F",
+    "r-yield-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "He would not yield to pressure from his boss.",
+     "word": "yield",
+     "senseId": "yield.give_in",
+     "ja": "彼は上司の圧力に屈しなかった。",
+     "contextId": "r-yield-1.A"
+    },
+    {
+     "id": "B",
+     "text": "The new process yielded better results.",
+     "word": "yield",
+     "senseId": "yield.produce",
+     "ja": "新しい工程はより良い結果を生んだ。",
+     "contextId": "r-yield-1.B"
+    },
+    {
+     "id": "C",
+     "text": "These apple trees yield a lot of fruit.",
+     "word": "yield",
+     "senseId": "yield.produce",
+     "ja": "このリンゴの木はたくさん実をつける。",
+     "contextId": "r-yield-1.C"
+    },
+    {
+     "id": "D",
+     "text": "Yield to buses leaving the bus stop.",
+     "word": "yield",
+     "senseId": "yield.give_way",
+     "ja": "バス停を出るバスに道を譲ること。",
+     "contextId": "r-yield-1.D"
+    },
+    {
+     "id": "E",
+     "text": "The investment yielded a 5% return.",
+     "word": "yield",
+     "senseId": "yield.produce",
+     "ja": "その投資は5%の利益を生んだ。",
+     "contextId": "r-yield-1.E"
+    },
+    {
+     "id": "F",
+     "text": "The union refused to yield on wages.",
+     "word": "yield",
+     "senseId": "yield.give_in",
+     "ja": "労働組合は賃金について譲歩を拒んだ。",
+     "contextId": "r-yield-1.F"
+    },
+    {
+     "id": "H",
+     "text": "The company finally yielded to customer demands.",
+     "word": "yield",
+     "senseId": "yield.give_in",
+     "ja": "会社はついに顧客の要求に応じた。",
+     "contextId": "r-yield-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "yield.produce",
+     "word": "yield",
+     "ja": "yield が「生む・産出する」",
+     "en": "yield = produce"
+    },
+    {
+     "senseId": "yield.give_way",
+     "word": "yield",
+     "ja": "yield が「道を譲る」",
+     "en": "yield = give way"
+    },
+    {
+     "senseId": "yield.give_in",
+     "word": "yield",
+     "ja": "yield が「屈する・応じる」",
+     "en": "yield = give in"
+    }
+   ],
+   "hints": [
+    "左上から下へ進むのが近道とは限りません。"
+   ],
+   "explanation": "yield の3つの用法をたどります。目的語が作物・利益・結果なら「生む」、to ＋車・人で交通の場面なら「道を譲る」、to ＋圧力・要求、または on ＋争点なら「屈する・譲歩する」です。"
+  },
+  {
+   "id": "r-outstanding-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outstanding"
+   ],
+   "senseIds": [
+    "outstanding.excellent",
+    "outstanding.unpaid",
+    "outstanding.unresolved"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-outstanding-1.A",
+    "r-outstanding-1.B",
+    "r-outstanding-1.C",
+    "r-outstanding-1.D",
+    "r-outstanding-1.E",
+    "r-outstanding-1.F",
+    "r-outstanding-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "The hotel offers outstanding service.",
+     "word": "outstanding",
+     "senseId": "outstanding.excellent",
+     "ja": "そのホテルのサービスは際立って優れている。",
+     "contextId": "r-outstanding-1.A"
+    },
+    {
+     "id": "B",
+     "text": "She is an outstanding student.",
+     "word": "outstanding",
+     "senseId": "outstanding.excellent",
+     "ja": "彼女は際立って優秀な学生だ。",
+     "contextId": "r-outstanding-1.B"
+    },
+    {
+     "id": "C",
+     "text": "Two outstanding issues will be discussed tomorrow.",
+     "word": "outstanding",
+     "senseId": "outstanding.unresolved",
+     "ja": "未解決の2つの問題が明日話し合われる。",
+     "contextId": "r-outstanding-1.C"
+    },
+    {
+     "id": "D",
+     "text": "You have an outstanding balance of $200.",
+     "word": "outstanding",
+     "senseId": "outstanding.unpaid",
+     "ja": "200ドルの未払い残高があります。",
+     "contextId": "r-outstanding-1.D"
+    },
+    {
+     "id": "E",
+     "text": "There are still some outstanding questions about the budget.",
+     "word": "outstanding",
+     "senseId": "outstanding.unresolved",
+     "ja": "予算についてまだ未解決の疑問がある。",
+     "contextId": "r-outstanding-1.E"
+    },
+    {
+     "id": "F",
+     "text": "Please settle the outstanding amount by Friday.",
+     "word": "outstanding",
+     "senseId": "outstanding.unpaid",
+     "ja": "未払い額を金曜までに清算してください。",
+     "contextId": "r-outstanding-1.F"
+    },
+    {
+     "id": "H",
+     "text": "He gave an outstanding performance last night.",
+     "word": "outstanding",
+     "senseId": "outstanding.excellent",
+     "ja": "彼は昨夜すばらしい演技を見せた。",
+     "contextId": "r-outstanding-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "outstanding.excellent",
+     "word": "outstanding",
+     "ja": "outstanding が「優れた」",
+     "en": "outstanding = excellent"
+    },
+    {
+     "senseId": "outstanding.unpaid",
+     "word": "outstanding",
+     "ja": "outstanding が「未払いの」",
+     "en": "outstanding = unpaid"
+    },
+    {
+     "senseId": "outstanding.unresolved",
+     "word": "outstanding",
+     "ja": "outstanding が「未解決の」",
+     "en": "outstanding = unresolved"
+    }
+   ],
+   "hints": [
+    "名詞が何かを見ます：service / balance / questions"
+   ],
+   "explanation": "同じ outstanding でも、人の働き・演技なら「優れた」、残高なら「未払いの」、問題・疑問なら「未解決の」です。"
+  },
+  {
+   "id": "r-lean-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "lean"
+   ],
+   "senseIds": [
+    "lean.rest",
+    "lean.thin",
+    "lean.toward"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-lean-1.A",
+    "r-lean-1.C",
+    "r-lean-1.D",
+    "r-lean-1.E",
+    "r-lean-1.F",
+    "r-lean-1.H",
+    "r-lean-1.I"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     0,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "I"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "The runner has a lean, strong body.",
+     "word": "lean",
+     "senseId": "lean.thin",
+     "ja": "そのランナーは引き締まった強い体をしている。",
+     "contextId": "r-lean-1.A"
+    },
+    {
+     "id": "C",
+     "text": "Don't lean on the table; it's not stable.",
+     "word": "lean",
+     "senseId": "lean.rest",
+     "ja": "テーブルに寄りかからないで。ぐらぐらしているから。",
+     "contextId": "r-lean-1.C"
+    },
+    {
+     "id": "D",
+     "text": "I'm leaning toward the cheaper option.",
+     "word": "lean",
+     "senseId": "lean.toward",
+     "ja": "安い方の案に気持ちが傾いている。",
+     "contextId": "r-lean-1.D"
+    },
+    {
+     "id": "E",
+     "text": "We run a lean operation with only five staff.",
+     "word": "lean",
+     "senseId": "lean.efficient",
+     "ja": "我々はたった5人で無駄のない運営をしている。",
+     "contextId": "r-lean-1.E"
+    },
+    {
+     "id": "F",
+     "text": "He leaned out of the window to wave.",
+     "word": "lean",
+     "senseId": "lean.rest",
+     "ja": "彼は手を振るため窓から身を乗り出した。",
+     "contextId": "r-lean-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Lean meat has less fat.",
+     "word": "lean",
+     "senseId": "lean.thin",
+     "ja": "赤身の肉は脂肪が少ない。",
+     "contextId": "r-lean-1.H"
+    },
+    {
+     "id": "I",
+     "text": "Our team stayed lean during the slow season.",
+     "word": "lean",
+     "senseId": "lean.efficient",
+     "ja": "閑散期の間、チームは少人数の無駄のない体制を保った。",
+     "contextId": "r-lean-1.I"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "lean.rest",
+     "word": "lean",
+     "ja": "lean が「寄りかかる・体を傾ける」",
+     "en": "lean = rest your body"
+    },
+    {
+     "senseId": "lean.toward",
+     "word": "lean",
+     "ja": "lean が「（意見が）傾く」",
+     "en": "lean toward = prefer"
+    },
+    {
+     "senseId": "lean.thin",
+     "word": "lean",
+     "ja": "lean が「引き締まった・やせた」",
+     "en": "lean = thin and fit"
+    }
+   ],
+   "hints": [
+    "終点は右上です。"
+   ],
+   "explanation": "lean は体の動きの「傾く」から意見の「傾く」へ。形容詞の lean は体なら「引き締まった」、組織なら「無駄のない」です。"
+  },
+  {
+   "id": "r-stall-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "stall"
+   ],
+   "senseIds": [
+    "stall.booth",
+    "stall.delay",
+    "stall.stop"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-stall-1.A",
+    "r-stall-1.B",
+    "r-stall-1.C",
+    "r-stall-1.D",
+    "r-stall-1.E",
+    "r-stall-1.F",
+    "r-stall-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "He stalled for time by asking another question.",
+     "word": "stall",
+     "senseId": "stall.delay",
+     "ja": "彼はもう一つ質問して時間稼ぎをした。",
+     "contextId": "r-stall-1.A"
+    },
+    {
+     "id": "B",
+     "text": "Farmers set up stalls along the road.",
+     "word": "stall",
+     "senseId": "stall.booth",
+     "ja": "農家が道沿いに露店を出した。",
+     "contextId": "r-stall-1.B"
+    },
+    {
+     "id": "C",
+     "text": "She sells handmade soap at a stall near the station.",
+     "word": "stall",
+     "senseId": "stall.booth",
+     "ja": "彼女は駅の近くの露店で手作り石けんを売っている。",
+     "contextId": "r-stall-1.C"
+    },
+    {
+     "id": "D",
+     "text": "The negotiations stalled over the price.",
+     "word": "stall",
+     "senseId": "stall.stop",
+     "ja": "交渉は価格をめぐって行き詰まった。",
+     "contextId": "r-stall-1.D"
+    },
+    {
+     "id": "E",
+     "text": "We had lunch at a noodle stall.",
+     "word": "stall",
+     "senseId": "stall.booth",
+     "ja": "麺の屋台で昼食をとった。",
+     "contextId": "r-stall-1.E"
+    },
+    {
+     "id": "F",
+     "text": "He stalled when I asked about the money.",
+     "word": "stall",
+     "senseId": "stall.delay",
+     "ja": "お金のことを聞くと彼は答えをはぐらかした。",
+     "contextId": "r-stall-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Stop stalling and give me an answer!",
+     "word": "stall",
+     "senseId": "stall.delay",
+     "ja": "引き延ばしはやめて答えてくれ！",
+     "contextId": "r-stall-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "stall.booth",
+     "word": "stall",
+     "ja": "stall が「露店・屋台」",
+     "en": "stall = booth"
+    },
+    {
+     "senseId": "stall.stop",
+     "word": "stall",
+     "ja": "stall が「止まる・行き詰まる」",
+     "en": "stall = stop making progress"
+    },
+    {
+     "senseId": "stall.delay",
+     "word": "stall",
+     "ja": "stall が「引き延ばす・時間稼ぎ」",
+     "en": "stall = delay on purpose"
+    }
+   ],
+   "hints": [
+    "名詞か動詞かをまず見ます。"
+   ],
+   "explanation": "stall は名詞で「露店」、動詞で「（交渉・エンジンが）止まる」「（わざと）引き延ばす」。主語が交渉・車なら「止まる」、人が答えを避けているなら「引き延ばす」と見分けます。"
+  },
+  {
+   "id": "r-outlet-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outlet"
+   ],
+   "senseIds": [
+    "outlet.release",
+    "outlet.socket",
+    "outlet.store"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-outlet-1.A",
+    "r-outlet-1.B",
+    "r-outlet-1.C",
+    "r-outlet-1.D",
+    "r-outlet-1.E",
+    "r-outlet-1.F",
+    "r-outlet-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "Plug the charger into the outlet by the window.",
+     "word": "outlet",
+     "senseId": "outlet.socket",
+     "ja": "充電器を窓際のコンセントに差して。",
+     "contextId": "r-outlet-1.A"
+    },
+    {
+     "id": "B",
+     "text": "Music is an outlet for my feelings.",
+     "word": "outlet",
+     "senseId": "outlet.release",
+     "ja": "音楽は私の気持ちのはけ口だ。",
+     "contextId": "r-outlet-1.B"
+    },
+    {
+     "id": "C",
+     "text": "Sports are a healthy outlet for young people's energy.",
+     "word": "outlet",
+     "senseId": "outlet.release",
+     "ja": "スポーツは若者のエネルギーの健全なはけ口だ。",
+     "contextId": "r-outlet-1.C"
+    },
+    {
+     "id": "D",
+     "text": "The brand has outlets in ten countries.",
+     "word": "outlet",
+     "senseId": "outlet.store",
+     "ja": "そのブランドは10か国に販売店がある。",
+     "contextId": "r-outlet-1.D"
+    },
+    {
+     "id": "E",
+     "text": "Painting is a creative outlet for her.",
+     "word": "outlet",
+     "senseId": "outlet.release",
+     "ja": "絵を描くことは彼女の創造的なはけ口だ。",
+     "contextId": "r-outlet-1.E"
+    },
+    {
+     "id": "F",
+     "text": "Is there an outlet near the sofa?",
+     "word": "outlet",
+     "senseId": "outlet.socket",
+     "ja": "ソファの近くにコンセントはある？",
+     "contextId": "r-outlet-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Every seat on the train has a power outlet.",
+     "word": "outlet",
+     "senseId": "outlet.socket",
+     "ja": "その列車は全席に電源コンセントがある。",
+     "contextId": "r-outlet-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "outlet.socket",
+     "word": "outlet",
+     "ja": "outlet が「コンセント」",
+     "en": "outlet = power socket"
+    },
+    {
+     "senseId": "outlet.store",
+     "word": "outlet",
+     "ja": "outlet が「販売店」",
+     "en": "outlet = store"
+    },
+    {
+     "senseId": "outlet.release",
+     "word": "outlet",
+     "ja": "outlet が「はけ口」",
+     "en": "outlet = a way to release feelings"
+    }
+   ],
+   "hints": [
+    "充電・プラグの話か、店舗の話か、気持ちの話かで分けます。"
+   ],
+   "explanation": "outlet の核は「出口」。電気の出口、商品の出口、感情の出口と考えると3つの用法がつながります（歴史的な派生順の説明ではありません）。"
+  },
+  {
+   "id": "r-admission-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "admission"
+   ],
+   "senseIds": [
+    "admission.confession",
+    "admission.entry",
+    "admission.hospital"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-admission-1.A",
+    "r-admission-1.C",
+    "r-admission-1.D",
+    "r-admission-1.E",
+    "r-admission-1.F",
+    "r-admission-1.H",
+    "r-admission-1.I"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     0,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "I"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "Hospital admissions rise every winter.",
+     "word": "admission",
+     "senseId": "admission.hospital",
+     "ja": "毎年冬には入院が増える。",
+     "contextId": "r-admission-1.A"
+    },
+    {
+     "id": "C",
+     "text": "Admission to the concert hall begins at 6 p.m.",
+     "word": "admission",
+     "senseId": "admission.entry",
+     "ja": "コンサートホールへの入場は午後6時に始まる。",
+     "contextId": "r-admission-1.C"
+    },
+    {
+     "id": "D",
+     "text": "His silence was an admission of guilt.",
+     "word": "admission",
+     "senseId": "admission.confession",
+     "ja": "彼の沈黙は罪を認めたも同然だった。",
+     "contextId": "r-admission-1.D"
+    },
+    {
+     "id": "E",
+     "text": "She gained admission to a top university.",
+     "word": "admission",
+     "senseId": "admission.entry",
+     "ja": "彼女は一流大学への入学を許可された。",
+     "contextId": "r-admission-1.E"
+    },
+    {
+     "id": "F",
+     "text": "Admission is free for children under six.",
+     "word": "admission",
+     "senseId": "admission.entry",
+     "ja": "6歳未満の子どもは入場無料です。",
+     "contextId": "r-admission-1.F"
+    },
+    {
+     "id": "H",
+     "text": "The report was an admission that the plan had failed.",
+     "word": "admission",
+     "senseId": "admission.confession",
+     "ja": "その報告書は計画の失敗を認めるものだった。",
+     "contextId": "r-admission-1.H"
+    },
+    {
+     "id": "I",
+     "text": "Emergency admissions increased last month.",
+     "word": "admission",
+     "senseId": "admission.hospital",
+     "ja": "先月、救急での入院が増えた。",
+     "contextId": "r-admission-1.I"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "admission.entry",
+     "word": "admission",
+     "ja": "admission が「入場・入学」",
+     "en": "admission = entry"
+    },
+    {
+     "senseId": "admission.confession",
+     "word": "admission",
+     "ja": "admission が「認めること」",
+     "en": "admission = confession"
+    },
+    {
+     "senseId": "admission.hospital",
+     "word": "admission",
+     "ja": "admission が「入院」",
+     "en": "admission = entering a hospital"
+    }
+   ],
+   "hints": [
+    "終点は右上です。"
+   ],
+   "explanation": "admission は admit（入れる／認める）の名詞。場所・学校に入れば「入場・入学」、病院なら「入院」、過ちなら「認めること」。"
+  },
+  {
+   "id": "r-decline-1",
+   "type": "route",
+   "version": 2,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "decline"
+   ],
+   "senseIds": [
+    "decline.decrease",
+    "decline.refuse",
+    "decline.worsen"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-decline-1.A",
+    "r-decline-1.B",
+    "r-decline-1.C",
+    "r-decline-1.D",
+    "r-decline-1.E",
+    "r-decline-1.F",
+    "r-decline-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "His health declined rapidly last year.",
+     "word": "decline",
+     "senseId": "decline.worsen",
+     "ja": "去年、彼の健康は急速に衰えた。",
+     "contextId": "r-decline-1.A"
+    },
+    {
+     "id": "B",
+     "text": "He declined to comment on the rumor.",
+     "word": "decline",
+     "senseId": "decline.refuse",
+     "ja": "彼はうわさについてのコメントを控えた。",
+     "contextId": "r-decline-1.B"
+    },
+    {
+     "id": "C",
+     "text": "There has been a steady decline in sales.",
+     "word": "decline",
+     "senseId": "decline.decrease",
+     "ja": "売上が着実に減少している。",
+     "contextId": "r-decline-1.C"
+    },
+    {
+     "id": "D",
+     "text": "I'm afraid I must decline your invitation.",
+     "word": "decline",
+     "senseId": "decline.refuse",
+     "ja": "残念ながらご招待を辞退しなければなりません。",
+     "contextId": "r-decline-1.D"
+    },
+    {
+     "id": "E",
+     "text": "Membership declined by 10% this year.",
+     "word": "decline",
+     "senseId": "decline.decrease",
+     "ja": "今年、会員数は10%減った。",
+     "contextId": "r-decline-1.E"
+    },
+    {
+     "id": "F",
+     "text": "The town declined after the factory closed.",
+     "word": "decline",
+     "senseId": "decline.worsen",
+     "ja": "工場が閉鎖されてから町は衰退した。",
+     "contextId": "r-decline-1.F"
+    },
+    {
+     "id": "H",
+     "text": "The quality of the service has declined since the merger.",
+     "word": "decline",
+     "senseId": "decline.worsen",
+     "ja": "合併以来、サービスの質が落ちている。",
+     "contextId": "r-decline-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "decline.decrease",
+     "word": "decline",
+     "ja": "decline が「減少（する）」",
+     "en": "decline = go down in number"
+    },
+    {
+     "senseId": "decline.refuse",
+     "word": "decline",
+     "ja": "decline が「（丁寧に）断る」",
+     "en": "decline = politely say no"
+    },
+    {
+     "senseId": "decline.worsen",
+     "word": "decline",
+     "ja": "decline が「（質・健康が）衰える」",
+     "en": "decline = get worse"
+    }
+   ],
+   "hints": [
+    "主語と目的語を見ます。"
+   ],
+   "explanation": "decline は数が主語なら「減る」、人が申し出を目的語にすれば「断る」、健康・質が主語なら「衰える」。リスト2の例文 a steady decline in sales は「減少」です。"
+  },
+  {
+   "id": "r-net-1",
+   "type": "route",
+   "version": 3,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "net"
+   ],
+   "senseIds": [
+    "net.after",
+    "net.earn",
+    "net.mesh"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r-net-1.A",
+    "r-net-1.C",
+    "r-net-1.D",
+    "r-net-1.E",
+    "r-net-1.F",
+    "r-net-1.H",
+    "r-net-1.I"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     0,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "I"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "The sale netted the company $5 million.",
+     "word": "net",
+     "senseId": "net.earn",
+     "ja": "その売却で会社は500万ドルの純益を得た。",
+     "contextId": "r-net-1.A"
+    },
+    {
+     "id": "C",
+     "text": "The fishermen pulled in their nets.",
+     "word": "net",
+     "senseId": "net.mesh",
+     "ja": "漁師たちは網を引き上げた。",
+     "contextId": "r-net-1.C"
+    },
+    {
+     "id": "D",
+     "text": "The company reported a net profit of $2 million.",
+     "word": "net",
+     "senseId": "net.after",
+     "ja": "会社は200万ドルの純利益を報告した。",
+     "contextId": "r-net-1.D"
+    },
+    {
+     "id": "E",
+     "text": "The ball hit the net and went out.",
+     "word": "net",
+     "senseId": "net.mesh",
+     "ja": "ボールはネットに当たって外に出た。",
+     "contextId": "r-net-1.E"
+    },
+    {
+     "id": "F",
+     "text": "We use fine netting to filter the solution.",
+     "word": "net",
+     "senseId": "net.mesh",
+     "ja": "溶液をこすのに目の細かい網を使う。",
+     "contextId": "r-net-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Our net income fell slightly this year.",
+     "word": "net",
+     "senseId": "net.after",
+     "ja": "今年の純利益はわずかに減った。",
+     "contextId": "r-net-1.H"
+    },
+    {
+     "id": "I",
+     "text": "The net weight of the coffee is 200 g.",
+     "word": "net",
+     "senseId": "net.after",
+     "ja": "このコーヒーの正味重量は200グラムだ。",
+     "contextId": "r-net-1.I"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "net.mesh",
+     "word": "net",
+     "ja": "net が「網・ネット」",
+     "en": "net = mesh"
+    },
+    {
+     "senseId": "net.after",
+     "word": "net",
+     "ja": "net が「正味の・差し引き後の」",
+     "en": "net = after costs are taken away"
+    },
+    {
+     "senseId": "net.earn",
+     "word": "net",
+     "ja": "net が「純益として得る（動詞）」",
+     "en": "net = earn as profit"
+    }
+   ],
+   "hints": [
+    "終点は右上です。動詞の net は過去形 netted になっています。"
+   ],
+   "explanation": "net は名詞で「網」、形容詞で「正味の（net profit / net weight）」、動詞で「純益を得る」。"
+  }
+ ]
+}

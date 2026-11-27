@@ -1,0 +1,5204 @@
+{
+ "schemaVersion": 1,
+ "packId": "batch3-v1",
+ "packVersion": 1,
+ "title": "第3弾：作成待ちから20語",
+ "createdAt": "2026-11-19",
+ "note": "開発担当AI（Claude）が作成・確認した教材文。人による監修・辞書照合は未実施。",
+ "words": [
+  {
+   "text": "allowance"
+  },
+  {
+   "text": "associate"
+  },
+  {
+   "text": "bring up"
+  },
+  {
+   "text": "circulate"
+  },
+  {
+   "text": "cite"
+  },
+  {
+   "text": "compensation"
+  },
+  {
+   "text": "constitution"
+  },
+  {
+   "text": "desert"
+  },
+  {
+   "text": "digest"
+  },
+  {
+   "text": "eligible"
+  },
+  {
+   "text": "fairly"
+  },
+  {
+   "text": "foster"
+  },
+  {
+   "text": "initiative"
+  },
+  {
+   "text": "involve"
+  },
+  {
+   "text": "liable"
+  },
+  {
+   "text": "moderate"
+  },
+  {
+   "text": "outgoing"
+  },
+  {
+   "text": "retain"
+  },
+  {
+   "text": "vacancy"
+  },
+  {
+   "text": "valid"
+  }
+ ],
+ "senses": [
+  {
+   "id": "outgoing.sociable",
+   "word": "outgoing",
+   "pos": "形",
+   "gloss": "社交的な・外向的な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outgoing.leaving",
+   "word": "outgoing",
+   "pos": "形",
+   "gloss": "（役職を）退任する・去っていく",
+   "nuance": "the outgoing CEO",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "outgoing.out",
+   "word": "outgoing",
+   "pos": "形",
+   "gloss": "外へ出ていく・発信の",
+   "nuance": "outgoing mail / calls",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "constitution.law",
+   "word": "constitution",
+   "pos": "名",
+   "gloss": "憲法",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "constitution.rules",
+   "word": "constitution",
+   "pos": "名",
+   "gloss": "（団体の）規約・定款",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "constitution.health",
+   "word": "constitution",
+   "pos": "名",
+   "gloss": "体質・体力",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "constitution.makeup",
+   "word": "constitution",
+   "pos": "名",
+   "gloss": "構成",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "allowance.pay",
+   "word": "allowance",
+   "pos": "名",
+   "gloss": "手当",
+   "nuance": "housing / travel allowance",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "allowance.limit",
+   "word": "allowance",
+   "pos": "名",
+   "gloss": "許容量・限度",
+   "nuance": "baggage allowance",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "allowance.consider",
+   "word": "allowance",
+   "pos": "名",
+   "gloss": "make allowance(s) for ～：～を考慮に入れる・大目に見る",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "bring up.topic",
+   "word": "bring up",
+   "pos": "動",
+   "gloss": "（話題を）持ち出す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "bring up.child",
+   "word": "bring up",
+   "pos": "動",
+   "gloss": "（子どもを）育てる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "bring up.screen",
+   "word": "bring up",
+   "pos": "動",
+   "gloss": "（画面に）表示する・呼び出す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "retain.keep",
+   "word": "retain",
+   "pos": "動",
+   "gloss": "保持する・保つ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "retain.staff",
+   "word": "retain",
+   "pos": "動",
+   "gloss": "（人材を）引き留める",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "retain.hire",
+   "word": "retain",
+   "pos": "動",
+   "gloss": "（弁護士などを）雇う・依頼する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "associate.link",
+   "word": "associate",
+   "pos": "動",
+   "gloss": "（AをBと）結びつけて考える・連想する",
+   "nuance": "associate A with B",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "associate.colleague",
+   "word": "associate",
+   "pos": "名",
+   "gloss": "仕事仲間・同僚",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "associate.title",
+   "word": "associate",
+   "pos": "形",
+   "gloss": "準～・副～（肩書き）",
+   "nuance": "associate professor",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "digest.food",
+   "word": "digest",
+   "pos": "動",
+   "gloss": "（食べ物を）消化する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "digest.understand",
+   "word": "digest",
+   "pos": "動",
+   "gloss": "（情報を）よく理解する・のみこむ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "digest.summary",
+   "word": "digest",
+   "pos": "名",
+   "gloss": "要約・ダイジェスト",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "moderate.amount",
+   "word": "moderate",
+   "pos": "形",
+   "gloss": "適度な・ほどほどの",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "moderate.chair",
+   "word": "moderate",
+   "pos": "動",
+   "gloss": "（討論の）司会をする",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "moderate.reduce",
+   "word": "moderate",
+   "pos": "動",
+   "gloss": "（調子・要求を）和らげる・抑える",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "circulate.share",
+   "word": "circulate",
+   "pos": "動",
+   "gloss": "（文書を）回覧する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "circulate.flow",
+   "word": "circulate",
+   "pos": "動",
+   "gloss": "（空気・血液が）循環する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "circulate.spread",
+   "word": "circulate",
+   "pos": "動",
+   "gloss": "（うわさが）広まる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "initiative.plan",
+   "word": "initiative",
+   "pos": "名",
+   "gloss": "（新しい）取り組み・計画",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "initiative.self",
+   "word": "initiative",
+   "pos": "名",
+   "gloss": "自発性・主体性",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "initiative.lead",
+   "word": "initiative",
+   "pos": "名",
+   "gloss": "主導権",
+   "nuance": "take the initiative",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "liable.responsible",
+   "word": "liable",
+   "pos": "形",
+   "gloss": "（法的に）責任がある",
+   "nuance": "be liable for ～",
+   "confusables": [
+    "eligible"
+   ],
+   "helper": false
+  },
+  {
+   "id": "liable.likely",
+   "word": "liable",
+   "pos": "形",
+   "gloss": "～しがちである・～する可能性がある",
+   "nuance": "be liable to do",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "cite.quote",
+   "word": "cite",
+   "pos": "動",
+   "gloss": "引用する・出典として示す",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "cite.reason",
+   "word": "cite",
+   "pos": "動",
+   "gloss": "（理由・例として）挙げる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "cite.summon",
+   "word": "cite",
+   "pos": "動",
+   "gloss": "（違反で）呼び出す・召喚する",
+   "nuance": "米語。be cited for speeding",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "desert.sand",
+   "word": "desert",
+   "pos": "名",
+   "gloss": "砂漠",
+   "nuance": "",
+   "confusables": [
+    "dessert"
+   ],
+   "helper": false
+  },
+  {
+   "id": "desert.abandon",
+   "word": "desert",
+   "pos": "動",
+   "gloss": "見捨てる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "desert.empty",
+   "word": "desert",
+   "pos": "形",
+   "gloss": "人の住まない",
+   "nuance": "desert island＝無人島",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "compensation.damage",
+   "word": "compensation",
+   "pos": "名",
+   "gloss": "（損害への）補償・埋め合わせ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "compensation.pay",
+   "word": "compensation",
+   "pos": "名",
+   "gloss": "報酬・給与",
+   "nuance": "compensation package",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "valid.effective",
+   "word": "valid",
+   "pos": "形",
+   "gloss": "（書類・切符が）有効な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "valid.reasonable",
+   "word": "valid",
+   "pos": "形",
+   "gloss": "（主張が）妥当な・もっともな",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "fairly.just",
+   "word": "fairly",
+   "pos": "副",
+   "gloss": "公平に",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "fairly.quite",
+   "word": "fairly",
+   "pos": "副",
+   "gloss": "かなり・まあまあ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "eligible.qualified",
+   "word": "eligible",
+   "pos": "形",
+   "gloss": "（～の）資格がある・対象になる",
+   "nuance": "be eligible for ～",
+   "confusables": [
+    "liable"
+   ],
+   "helper": false
+  },
+  {
+   "id": "vacancy.job",
+   "word": "vacancy",
+   "pos": "名",
+   "gloss": "欠員・求人",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "vacancy.room",
+   "word": "vacancy",
+   "pos": "名",
+   "gloss": "空室",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "foster.promote",
+   "word": "foster",
+   "pos": "動",
+   "gloss": "促進する・育む",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "foster.care",
+   "word": "foster",
+   "pos": "動",
+   "gloss": "（里親として）育てる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "involve.include",
+   "word": "involve",
+   "pos": "動",
+   "gloss": "（必然的に）伴う・含む",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "distribute.d",
+   "word": "distribute",
+   "pos": "",
+   "gloss": "配る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "rotate.r",
+   "word": "rotate",
+   "pos": "",
+   "gloss": "交代で回る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "flow.f",
+   "word": "flow",
+   "pos": "",
+   "gloss": "流れる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "spread.s",
+   "word": "spread",
+   "pos": "",
+   "gloss": "広まる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "project.p",
+   "word": "project",
+   "pos": "",
+   "gloss": "計画",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "effort.e",
+   "word": "effort",
+   "pos": "",
+   "gloss": "努力",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "lead.l",
+   "word": "lead",
+   "pos": "",
+   "gloss": "先頭",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "responsible.r",
+   "word": "responsible",
+   "pos": "",
+   "gloss": "責任がある",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "likely.l",
+   "word": "likely",
+   "pos": "",
+   "gloss": "ありそうな",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "subject.s",
+   "word": "subject",
+   "pos": "",
+   "gloss": "対象となる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "quote.q",
+   "word": "quote",
+   "pos": "",
+   "gloss": "引用する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "name.n",
+   "word": "name",
+   "pos": "",
+   "gloss": "名前を挙げる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "fine.f",
+   "word": "fine",
+   "pos": "",
+   "gloss": "罰金を科す",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "abandon.a",
+   "word": "abandon",
+   "pos": "",
+   "gloss": "捨てる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "leave.l",
+   "word": "leave",
+   "pos": "",
+   "gloss": "去る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "lonely.l",
+   "word": "lonely",
+   "pos": "",
+   "gloss": "寂しい",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "salary.s",
+   "word": "salary",
+   "pos": "",
+   "gloss": "給料",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "payment.p",
+   "word": "payment",
+   "pos": "",
+   "gloss": "支払い",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "reward.r",
+   "word": "reward",
+   "pos": "",
+   "gloss": "報酬",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "commission.c",
+   "word": "commission",
+   "pos": "",
+   "gloss": "歩合",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "current.c",
+   "word": "current",
+   "pos": "",
+   "gloss": "現在の",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "fair.f",
+   "word": "fair",
+   "pos": "",
+   "gloss": "公正な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "legal.l",
+   "word": "legal",
+   "pos": "",
+   "gloss": "法律の",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "equally.e",
+   "word": "equally",
+   "pos": "",
+   "gloss": "等しく",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "quite.q",
+   "word": "quite",
+   "pos": "",
+   "gloss": "かなり",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "rather.r",
+   "word": "rather",
+   "pos": "",
+   "gloss": "やや",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "vacation.v",
+   "word": "vacation",
+   "pos": "",
+   "gloss": "休暇",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "vacant.v",
+   "word": "vacant",
+   "pos": "",
+   "gloss": "空いている",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "maintain.m",
+   "word": "maintain",
+   "pos": "",
+   "gloss": "維持する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "obtain.o",
+   "word": "obtain",
+   "pos": "",
+   "gloss": "得る",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "adopt.a",
+   "word": "adopt",
+   "pos": "",
+   "gloss": "養子にする",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "promote.p",
+   "word": "promote",
+   "pos": "",
+   "gloss": "宣伝する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "effective.e",
+   "word": "effective",
+   "pos": "",
+   "gloss": "効力のある",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "efficient.e",
+   "word": "efficient",
+   "pos": "",
+   "gloss": "効率の良い",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "include.i",
+   "word": "include",
+   "pos": "",
+   "gloss": "含む",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "invite.i",
+   "word": "invite",
+   "pos": "",
+   "gloss": "招く",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  }
+ ],
+ "contexts": [
+  {
+   "id": "c3-circulate-1.c0",
+   "senseId": "circulate.share",
+   "en": "Please circulate this memo to all department heads.",
+   "ja": "このメモを全部長に回覧してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-circulate-1.c1",
+   "senseId": "circulate.flow",
+   "en": "Ceiling fans help air circulate in the room.",
+   "ja": "天井の扇風機は部屋の空気の循環を助ける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-circulate-1.c2",
+   "senseId": "circulate.spread",
+   "en": "Rumors began to circulate that the CEO would resign.",
+   "ja": "CEOが辞任するといううわさが広まり始めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-initiative-1.c0",
+   "senseId": "initiative.plan",
+   "en": "The city launched a new initiative to reduce traffic.",
+   "ja": "市は交通量を減らす新たな取り組みを始めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-initiative-1.c1",
+   "senseId": "initiative.self",
+   "en": "She showed great initiative by solving the problem herself.",
+   "ja": "彼女は自分で問題を解決し、大いに主体性を示した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-initiative-1.c2",
+   "senseId": "initiative.lead",
+   "en": "Our company has taken the initiative in green energy.",
+   "ja": "当社はグリーンエネルギーで主導権を握ってきた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-liable-1.c0",
+   "senseId": "liable.responsible",
+   "en": "The company is liable for any damage caused by its products.",
+   "ja": "会社は製品による損害に責任を負う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-liable-1.c1",
+   "senseId": "liable.likely",
+   "en": "Prices are liable to change without notice.",
+   "ja": "価格は予告なく変わることがある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-liable-1.c2",
+   "senseId": "liable.likely",
+   "en": "Old pipes are liable to burst in very cold weather.",
+   "ja": "古い水道管はひどく寒いと破裂しやすい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-cite-1.c0",
+   "senseId": "cite.quote",
+   "en": "Her research has been cited in many textbooks.",
+   "ja": "彼女の研究は多くの教科書で引用されている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-cite-1.c1",
+   "senseId": "cite.reason",
+   "en": "He cited health problems as the reason for his resignation.",
+   "ja": "彼は辞任の理由に健康問題を挙げた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-cite-1.c2",
+   "senseId": "cite.summon",
+   "en": "The driver was cited for speeding.",
+   "ja": "その運転手はスピード違反で呼び出しを受けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-desert-1.c0",
+   "senseId": "desert.sand",
+   "en": "Camels can travel across the desert for days without water.",
+   "ja": "ラクダは水なしで何日も砂漠を移動できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-desert-1.c1",
+   "senseId": "desert.abandon",
+   "en": "He would never desert his friends when they needed help.",
+   "ja": "彼は友人が助けを必要としているときに見捨てたりしない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-desert-1.c2",
+   "senseId": "desert.empty",
+   "en": "The sailors lived on a desert island for three months.",
+   "ja": "船乗りたちは3か月間、無人島で暮らした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-compensation-1.c0",
+   "senseId": "compensation.damage",
+   "en": "She received compensation for the injury she suffered at work.",
+   "ja": "彼女は仕事中のけがに対する補償を受けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-compensation-1.c1",
+   "senseId": "compensation.pay",
+   "en": "The job offers a competitive compensation package.",
+   "ja": "その仕事は他社に負けない報酬・福利厚生を提示している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-compensation-1.c2",
+   "senseId": "compensation.damage",
+   "en": "As compensation for the delay, the airline gave us free meals.",
+   "ja": "遅延の埋め合わせとして、航空会社は無料の食事をくれた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-valid-1.c0",
+   "senseId": "valid.effective",
+   "en": "Please bring a valid passport to the airport.",
+   "ja": "空港には有効なパスポートを持ってきてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-valid-1.c1",
+   "senseId": "valid.reasonable",
+   "en": "That's a valid point, and we should think about it.",
+   "ja": "それはもっともな指摘で、検討すべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-valid-1.c2",
+   "senseId": "valid.effective",
+   "en": "This ticket is valid for three days.",
+   "ja": "この切符は3日間有効だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-fairly-1.c0",
+   "senseId": "fairly.just",
+   "en": "The rules should be applied fairly to everyone.",
+   "ja": "規則は全員に公平に適用されるべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-fairly-1.c1",
+   "senseId": "fairly.quite",
+   "en": "The test was fairly easy, so most people passed.",
+   "ja": "試験はかなり易しかったので、ほとんどの人が合格した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c3-fairly-1.c2",
+   "senseId": "fairly.quite",
+   "en": "I'm fairly sure he'll come to the party.",
+   "ja": "彼はパーティーに来るとかなり確信している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-liable-1.c0",
+   "senseId": "liable.responsible",
+   "en": "You may be liable for any damage to the rental car.",
+   "ja": "レンタカーの損傷については責任を負う場合があります。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-liable-1.c1",
+   "senseId": "eligible.qualified",
+   "en": "Employees are eligible for a bonus after one year.",
+   "ja": "従業員は1年経つとボーナスの対象になる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-liable-1.c2",
+   "senseId": "likely.l",
+   "en": "It's likely to rain this afternoon.",
+   "ja": "午後は雨が降りそうだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-vacancy-1.c0",
+   "senseId": "vacancy.job",
+   "en": "We have a vacancy for a sales manager.",
+   "ja": "営業部長のポストに欠員がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-vacancy-1.c1",
+   "senseId": "vacation.v",
+   "en": "I'm taking a week of vacation in August.",
+   "ja": "8月に1週間休暇を取る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-vacancy-1.c2",
+   "senseId": "vacant.v",
+   "en": "The apartment next door has been vacant for months.",
+   "ja": "隣の部屋は何か月も空いている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-retain-1.c0",
+   "senseId": "retain.staff",
+   "en": "We need to retain our best employees.",
+   "ja": "優秀な社員を引き留める必要がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-retain-1.c1",
+   "senseId": "maintain.m",
+   "en": "Regular checks help maintain the equipment.",
+   "ja": "定期点検は設備の維持に役立つ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-retain-1.c2",
+   "senseId": "obtain.o",
+   "en": "You must obtain a permit before building.",
+   "ja": "建築の前に許可を取得しなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-circulate-1.c0",
+   "senseId": "circulate.share",
+   "en": "Please circulate this report to the whole team.",
+   "ja": "この報告書をチーム全員に回覧してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-circulate-1.c1",
+   "senseId": "distribute.d",
+   "en": "We will distribute free samples at the station.",
+   "ja": "駅で無料サンプルを配ります。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-circulate-1.c2",
+   "senseId": "rotate.r",
+   "en": "Staff rotate between the two offices every month.",
+   "ja": "スタッフは毎月2つの事務所を交代で回る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-compensation-1.c0",
+   "senseId": "compensation.damage",
+   "en": "Victims received compensation for their losses.",
+   "ja": "被害者は損失への補償を受けた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-compensation-1.c1",
+   "senseId": "commission.c",
+   "en": "Sales staff earn a 5% commission on every sale.",
+   "ja": "販売員は売上ごとに5%の歩合を得る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-compensation-1.c2",
+   "senseId": "salary.s",
+   "en": "Her monthly salary is paid on the 25th.",
+   "ja": "彼女の月給は25日に支払われる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-foster-1.c0",
+   "senseId": "foster.promote",
+   "en": "The program aims to foster creativity in children.",
+   "ja": "その計画は子どもの創造性を育むことを目指している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-foster-1.c1",
+   "senseId": "adopt.a",
+   "en": "The couple decided to adopt a baby girl.",
+   "ja": "その夫婦は女の子を養子にすることに決めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-foster-1.c2",
+   "senseId": "promote.p",
+   "en": "The company will promote the new product on TV.",
+   "ja": "その会社は新製品をテレビで宣伝する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-valid-1.c0",
+   "senseId": "effective.e",
+   "en": "The new rule becomes effective on April 1.",
+   "ja": "新しい規則は4月1日から施行される。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-valid-1.c1",
+   "senseId": "valid.effective",
+   "en": "Your passport is valid for ten years.",
+   "ja": "パスポートは10年間有効だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-valid-1.c2",
+   "senseId": "efficient.e",
+   "en": "This printer is fast and energy-efficient.",
+   "ja": "このプリンターは速くて省エネだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-involve-1.c0",
+   "senseId": "involve.include",
+   "en": "The new role will involve a lot of travel.",
+   "ja": "新しい役職には出張が多く伴う。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-involve-1.c1",
+   "senseId": "include.i",
+   "en": "Does the price include tax?",
+   "ja": "価格に税は含まれていますか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s3-involve-1.c2",
+   "senseId": "invite.i",
+   "en": "Let's invite Ken to the party.",
+   "ja": "ケンをパーティーに招待しよう。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-outgoing-1.a",
+   "senseId": "outgoing.sociable",
+   "en": "How about Aya? She's very outgoing.",
+   "ja": "アヤはどう？とても社交的だよ。",
+   "scene": "店長同士が受付担当を相談している。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-outgoing-1.c",
+   "senseId": "outgoing.leaving",
+   "en": "The outgoing president will give a farewell speech.",
+   "ja": "退任する社長がお別れのスピーチをする。",
+   "scene": "店長同士が受付担当を相談している。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-bringup-1.a",
+   "senseId": "bring up.topic",
+   "en": "No, I didn't get a chance to bring it up.",
+   "ja": "いや、話を切り出す機会がなかった。",
+   "scene": "同僚同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-bringup-1.c",
+   "senseId": "bring up.child",
+   "en": "I was brought up in a small town.",
+   "ja": "私は小さな町で育った。",
+   "scene": "同僚同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-retain-1.a",
+   "senseId": "retain.staff",
+   "en": "We need a better plan to retain our staff.",
+   "ja": "社員を引き留めるもっと良い計画が必要だ。",
+   "scene": "部長会議で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-retain-1.c",
+   "senseId": "retain.keep",
+   "en": "Please retain your receipt for returns.",
+   "ja": "返品の際はレシートを保管してください。",
+   "scene": "部長会議で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-eligible-1.a",
+   "senseId": "eligible.qualified",
+   "en": "Yes, you're eligible for our senior discount.",
+   "ja": "はい、シニア割引の対象です。",
+   "scene": "映画館の窓口で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-eligible-1.c",
+   "senseId": "liable.responsible",
+   "en": "You may be liable for any damage to the seats.",
+   "ja": "座席の損傷については責任を負っていただく場合があります。",
+   "scene": "映画館の窓口で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-vacancy-1.a",
+   "senseId": "vacancy.room",
+   "en": "I'm sorry, we have no vacancies that night.",
+   "ja": "申し訳ありません、その夜は空室がございません。",
+   "scene": "ホテルへの電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-vacancy-1.c",
+   "senseId": "vacancy.job",
+   "en": "We have a vacancy for a night receptionist.",
+   "ja": "夜間の受付係の求人があります。",
+   "scene": "ホテルへの電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-allowance-1.a",
+   "senseId": "allowance.pay",
+   "en": "Yes, you'll receive a monthly transportation allowance.",
+   "ja": "はい、毎月交通費の手当が支給されます。",
+   "scene": "新入社員が人事担当に質問する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-allowance-1.c",
+   "senseId": "allowance.limit",
+   "en": "The baggage allowance is 20 kilograms.",
+   "ja": "手荷物の許容量は20キロです。",
+   "scene": "新入社員が人事担当に質問する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-fairly-1.a",
+   "senseId": "fairly.quite",
+   "en": "It was fairly difficult, but I finished all the questions.",
+   "ja": "かなり難しかったけど、全問解き終えたよ。",
+   "scene": "TOEIC受験の翌日、同僚同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-fairly-1.c",
+   "senseId": "fairly.just",
+   "en": "The judges treated every team fairly.",
+   "ja": "審査員はどのチームも公平に扱った。",
+   "scene": "TOEIC受験の翌日、同僚同士。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-cite-1.a",
+   "senseId": "cite.reason",
+   "en": "He cited family reasons, but I'm not sure.",
+   "ja": "家庭の事情を理由に挙げていたけど、本当かはわからない。",
+   "scene": "社内の休憩室で。",
+   "difficulty": 2
+  },
+  {
+   "id": "d3-cite-1.c",
+   "senseId": "cite.quote",
+   "en": "The report cites three recent studies.",
+   "ja": "その報告書は最近の研究を3つ引用している。",
+   "scene": "社内の休憩室で。",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.k",
+   "senseId": "outgoing.out",
+   "en": "Outgoing calls cost 10 yen per minute.",
+   "ja": "発信通話は1分10円です。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.l",
+   "senseId": "outgoing.sociable",
+   "en": "Outgoing people often enjoy sales jobs.",
+   "ja": "社交的な人は営業の仕事を楽しむことが多い。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.m",
+   "senseId": "outgoing.leaving",
+   "en": "The outgoing chair handed over to her successor.",
+   "ja": "退任する議長は後任に引き継いだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.n",
+   "senseId": "outgoing.leaving",
+   "en": "The outgoing mayor will leave office in May.",
+   "ja": "退任する市長は5月に職を離れる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.o",
+   "senseId": "outgoing.sociable",
+   "en": "Our new receptionist is friendly and outgoing.",
+   "ja": "新しい受付係は親しみやすく社交的だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.p",
+   "senseId": "outgoing.leaving",
+   "en": "The outgoing CEO thanked the staff for their support.",
+   "ja": "退任するCEOは社員の支えに感謝した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-outgoing-1.q",
+   "senseId": "outgoing.out",
+   "en": "Outgoing mail is collected at 4 p.m.",
+   "ja": "発送する郵便物は午後4時に集荷される。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.a",
+   "senseId": "constitution.law",
+   "en": "The right to vote is protected by the constitution.",
+   "ja": "選挙権は憲法で守られている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.b",
+   "senseId": "constitution.health",
+   "en": "You need a strong constitution to work night shifts.",
+   "ja": "夜勤をするには丈夫な体が必要だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.c",
+   "senseId": "constitution.law",
+   "en": "Japan's constitution took effect in 1947.",
+   "ja": "日本国憲法は1947年に施行された。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.d",
+   "senseId": "constitution.rules",
+   "en": "The company's constitution requires equal benefits for all employees.",
+   "ja": "会社の定款は全従業員に平等な福利厚生を定めている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.e",
+   "senseId": "constitution.rules",
+   "en": "Under the club's constitution, members elect a president every year.",
+   "ja": "クラブの規約により、会員は毎年会長を選ぶ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.f",
+   "senseId": "constitution.health",
+   "en": "She has a strong constitution and rarely gets sick.",
+   "ja": "彼女は体が丈夫でめったに病気にならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.g",
+   "senseId": "constitution.law",
+   "en": "Several countries are rewriting their constitutions.",
+   "ja": "いくつかの国が憲法を書き直している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.h",
+   "senseId": "constitution.health",
+   "en": "He has a weak constitution and catches colds easily.",
+   "ja": "彼は体が弱く、すぐかぜをひく。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.i",
+   "senseId": "constitution.rules",
+   "en": "The association amended its constitution last year.",
+   "ja": "その協会は昨年規約を改正した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-constitution-1.j",
+   "senseId": "constitution.makeup",
+   "en": "The constitution of the committee was changed to include students.",
+   "ja": "委員会の構成が変わり、学生も加わった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.A",
+   "senseId": "allowance.limit",
+   "en": "Check the daily data allowance on your phone plan.",
+   "ja": "スマホのプランの1日あたりのデータ容量を確認して。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.B",
+   "senseId": "allowance.consider",
+   "en": "The schedule makes allowance for possible delays.",
+   "ja": "その日程は遅れの可能性を考慮に入れている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.C",
+   "senseId": "allowance.pay",
+   "en": "Employees receive a monthly housing allowance.",
+   "ja": "従業員は毎月住宅手当を受け取る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.D",
+   "senseId": "allowance.pay",
+   "en": "Staff get a travel allowance for business trips.",
+   "ja": "社員は出張で旅費手当を受け取る。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.E",
+   "senseId": "allowance.limit",
+   "en": "Is there a weight allowance for carry-on bags?",
+   "ja": "機内持ち込み手荷物に重量制限はありますか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.F",
+   "senseId": "allowance.limit",
+   "en": "The baggage allowance on this flight is 23 kilograms.",
+   "ja": "この便の手荷物許容量は23キロだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-allowance-1.H",
+   "senseId": "allowance.consider",
+   "en": "We should make allowances for his lack of experience.",
+   "ja": "彼の経験不足は大目に見るべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.a",
+   "senseId": "bring up.child",
+   "en": "They brought up three children while running a shop.",
+   "ja": "彼らは店を営みながら3人の子どもを育てた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.b",
+   "senseId": "bring up.screen",
+   "en": "Please bring up the map on your phone.",
+   "ja": "スマホに地図を表示してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.c",
+   "senseId": "bring up.topic",
+   "en": "Don't bring up the budget issue today.",
+   "ja": "今日は予算の問題を持ち出さないで。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.d",
+   "senseId": "bring up.topic",
+   "en": "She brought up an interesting point during the meeting.",
+   "ja": "彼女は会議中に興味深い点を持ち出した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.e",
+   "senseId": "bring up.child",
+   "en": "He was brought up by his grandparents in Osaka.",
+   "ja": "彼は大阪で祖父母に育てられた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.f",
+   "senseId": "bring up.screen",
+   "en": "Can you bring up the sales figures on the screen?",
+   "ja": "売上の数字を画面に出してもらえますか。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.g",
+   "senseId": "bring up.topic",
+   "en": "I'll bring up your idea at the next meeting.",
+   "ja": "あなたの案を次の会議で出しておきます。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.h",
+   "senseId": "bring up.child",
+   "en": "Bringing up kids in a big city is expensive.",
+   "ja": "大都市で子育てをするのはお金がかかる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.i",
+   "senseId": "bring up.screen",
+   "en": "Click here to bring up the search menu.",
+   "ja": "ここをクリックすると検索メニューが出ます。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-bringup-1.j",
+   "senseId": "bring up.topic",
+   "en": "Who brought up the topic of salaries?",
+   "ja": "給与の話を持ち出したのは誰？",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.k",
+   "senseId": "retain.keep",
+   "en": "Please retain your receipt for 30 days.",
+   "ja": "レシートは30日間保管してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.l",
+   "senseId": "retain.staff",
+   "en": "It's hard to retain good engineers in this market.",
+   "ja": "この市場では優秀な技術者を引き留めるのが難しい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.m",
+   "senseId": "retain.keep",
+   "en": "This fabric retains its color after washing.",
+   "ja": "この生地は洗濯しても色が落ちない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.n",
+   "senseId": "retain.hire",
+   "en": "The company retained a lawyer to handle the case.",
+   "ja": "会社はその件の対応に弁護士を雇った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.o",
+   "senseId": "retain.hire",
+   "en": "We retained a consultant to review our systems.",
+   "ja": "システムの見直しにコンサルタントを雇った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.p",
+   "senseId": "retain.staff",
+   "en": "Higher pay helps retain experienced nurses.",
+   "ja": "給与を上げると経験豊かな看護師を引き留めやすい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-retain-1.q",
+   "senseId": "retain.keep",
+   "en": "Keep the lid on to retain the heat.",
+   "ja": "熱を保つためにふたをしておいて。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.A",
+   "senseId": "associate.link",
+   "en": "Many people associate the color red with danger.",
+   "ja": "多くの人は赤い色を危険と結びつける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.B",
+   "senseId": "associate.colleague",
+   "en": "She discussed the plan with her business associates.",
+   "ja": "彼女はその計画を仕事仲間と話し合った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.C",
+   "senseId": "associate.title",
+   "en": "Ms. Park is an associate professor of economics.",
+   "ja": "パクさんは経済学の准教授だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.D",
+   "senseId": "associate.link",
+   "en": "I always associate this song with my school days.",
+   "ja": "この歌を聞くといつも学生時代を思い出す。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.E",
+   "senseId": "associate.title",
+   "en": "He was promoted to associate director last year.",
+   "ja": "彼は昨年、副部長に昇進した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.F",
+   "senseId": "associate.colleague",
+   "en": "He met an old associate from his first job.",
+   "ja": "彼は最初の職場の昔の仲間に会った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-associate-1.H",
+   "senseId": "associate.link",
+   "en": "Customers associate our brand with quality.",
+   "ja": "顧客は当社のブランドを品質と結びつけている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.a",
+   "senseId": "digest.food",
+   "en": "Some people find it hard to digest milk.",
+   "ja": "牛乳を消化しにくい人もいる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.b",
+   "senseId": "digest.understand",
+   "en": "Give me a moment to digest this news.",
+   "ja": "この知らせを受け止めるのに少し時間をちょうだい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.c",
+   "senseId": "digest.understand",
+   "en": "It takes time to digest such a long report.",
+   "ja": "そんなに長い報告書を理解するには時間がかかる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.d",
+   "senseId": "digest.summary",
+   "en": "Read the digest before the meeting.",
+   "ja": "会議の前に要約を読んでおいて。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.e",
+   "senseId": "digest.food",
+   "en": "Rice is easy to digest.",
+   "ja": "米は消化しやすい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.f",
+   "senseId": "digest.summary",
+   "en": "The newsletter includes a weekly digest of industry news.",
+   "ja": "そのニュースレターには業界ニュースの週間まとめが載っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.g",
+   "senseId": "digest.food",
+   "en": "Fruit is digested quickly.",
+   "ja": "果物はすぐ消化される。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.h",
+   "senseId": "digest.understand",
+   "en": "I'm still digesting what she told me.",
+   "ja": "彼女に言われたことをまだのみこめていない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.i",
+   "senseId": "digest.summary",
+   "en": "We send a monthly email digest to members.",
+   "ja": "会員に月1回のメールのまとめを送っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-digest-1.j",
+   "senseId": "digest.food",
+   "en": "Chewing well helps you digest your food.",
+   "ja": "よく噛むと食べ物の消化を助ける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.k",
+   "senseId": "moderate.chair",
+   "en": "Who's going to moderate tonight's debate?",
+   "ja": "今夜の討論会の司会は誰？",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.l",
+   "senseId": "moderate.reduce",
+   "en": "Please moderate your language in front of clients.",
+   "ja": "取引先の前では言葉づかいを控えめにしてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.m",
+   "senseId": "moderate.amount",
+   "en": "Do moderate exercise three times a week.",
+   "ja": "週3回、適度な運動をしなさい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.n",
+   "senseId": "moderate.reduce",
+   "en": "He moderated his tone after the customer complained.",
+   "ja": "客が苦情を言うと、彼は口調を和らげた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.o",
+   "senseId": "moderate.amount",
+   "en": "A moderate amount of coffee is fine for most people.",
+   "ja": "ほとんどの人にとって適量のコーヒーは問題ない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.p",
+   "senseId": "moderate.chair",
+   "en": "Professor Kim will moderate the panel discussion.",
+   "ja": "キム教授がパネル討論の司会をする。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r3-moderate-1.q",
+   "senseId": "moderate.amount",
+   "en": "Prices at this hotel are moderate.",
+   "ja": "このホテルの料金は手ごろだ。",
+   "scene": "",
+   "difficulty": 2
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "c3-circulate-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "circulate"
+   ],
+   "senseIds": [
+    "circulate.flow",
+    "circulate.share",
+    "circulate.spread"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-circulate-1.c0",
+    "c3-circulate-1.c1",
+    "c3-circulate-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Please ___ this memo to all department heads.",
+     "senseId": "circulate.share",
+     "contextId": "c3-circulate-1.c0",
+     "ja": "このメモを全部長に回覧してください。",
+     "meaning": "回覧する"
+    },
+    {
+     "text": "Ceiling fans help air ___ in the room.",
+     "senseId": "circulate.flow",
+     "contextId": "c3-circulate-1.c1",
+     "ja": "天井の扇風機は部屋の空気の循環を助ける。",
+     "meaning": "循環する"
+    },
+    {
+     "text": "Rumors began to ___ that the CEO would resign.",
+     "senseId": "circulate.spread",
+     "contextId": "c3-circulate-1.c2",
+     "ja": "CEOが辞任するといううわさが広まり始めた。",
+     "meaning": "広まる"
+    }
+   ],
+   "options": [
+    "circulate",
+    "distribute",
+    "flow",
+    "spread"
+   ],
+   "answers": [
+    "circulate"
+   ],
+   "distractorNotes": {
+    "distribute": "1文目には入るが、air distribute（空気が配る）は不可。",
+    "flow": "2文目には入るが、flow this memo は不可。",
+    "spread": "3文目には入るが、2文目の空気の循環は spread では表せない。"
+   },
+   "hints": [
+    "2文目は空気がぐるぐる回る様子です。"
+   ],
+   "explanation": "circulate は「ぐるりと回る」が核で、文書を回す（回覧）、空気・血液が回る（循環）、うわさが出回る（広まる）。名詞 circulation（発行部数・循環）も頻出です。"
+  },
+  {
+   "id": "c3-initiative-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "initiative"
+   ],
+   "senseIds": [
+    "initiative.lead",
+    "initiative.plan",
+    "initiative.self"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-initiative-1.c0",
+    "c3-initiative-1.c1",
+    "c3-initiative-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The city launched a new ___ to reduce traffic.",
+     "senseId": "initiative.plan",
+     "contextId": "c3-initiative-1.c0",
+     "ja": "市は交通量を減らす新たな取り組みを始めた。",
+     "meaning": "取り組み"
+    },
+    {
+     "text": "She showed great ___ by solving the problem herself.",
+     "senseId": "initiative.self",
+     "contextId": "c3-initiative-1.c1",
+     "ja": "彼女は自分で問題を解決し、大いに主体性を示した。",
+     "meaning": "自発性"
+    },
+    {
+     "text": "Our company has taken the ___ in green energy.",
+     "senseId": "initiative.lead",
+     "contextId": "c3-initiative-1.c2",
+     "ja": "当社はグリーンエネルギーで主導権を握ってきた。",
+     "meaning": "主導権"
+    }
+   ],
+   "options": [
+    "initiative",
+    "project",
+    "effort",
+    "lead"
+   ],
+   "answers": [
+    "initiative"
+   ],
+   "distractorNotes": {
+    "project": "1文目には入るが、showed great project は不可。",
+    "effort": "1・2文目には入るが、take the effort とは言わない。",
+    "lead": "3文目（take the lead）には入るが、launched a new lead は不可。"
+   },
+   "hints": [
+    "3文目は take the ___ の決まった形です。"
+   ],
+   "explanation": "initiative は「最初の一歩」が核で、新しい取り組み、自分から動く力（自発性）、take the initiative（主導権を握る・率先する）。"
+  },
+  {
+   "id": "c3-liable-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "liable"
+   ],
+   "senseIds": [
+    "liable.likely",
+    "liable.responsible"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-liable-1.c0",
+    "c3-liable-1.c1",
+    "c3-liable-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "The company is ___ for any damage caused by its products.",
+     "senseId": "liable.responsible",
+     "contextId": "c3-liable-1.c0",
+     "ja": "会社は製品による損害に責任を負う。",
+     "meaning": "責任がある"
+    },
+    {
+     "text": "Prices are ___ to change without notice.",
+     "senseId": "liable.likely",
+     "contextId": "c3-liable-1.c1",
+     "ja": "価格は予告なく変わることがある。",
+     "meaning": "～する可能性がある"
+    },
+    {
+     "text": "Old pipes are ___ to burst in very cold weather.",
+     "senseId": "liable.likely",
+     "contextId": "c3-liable-1.c2",
+     "ja": "古い水道管はひどく寒いと破裂しやすい。",
+     "meaning": "～しがち"
+    }
+   ],
+   "options": [
+    "liable",
+    "responsible",
+    "likely",
+    "subject"
+   ],
+   "answers": [
+    "liable"
+   ],
+   "distractorNotes": {
+    "responsible": "1文目には入るが、responsible to change（変わる責任）は不可。",
+    "likely": "2・3文目には入るが、likely for any damage は不可。",
+    "subject": "2文目（subject to change）には入るが、subject for any damage は不可。"
+   },
+   "hints": [
+    "1文目は for、2・3文目は to ＋動詞です。"
+   ],
+   "explanation": "liable は be liable for ～ で「～に（法的）責任がある」、be liable to do で「～しがちだ」。リスト3の eligible（資格がある）と混同しないように。"
+  },
+  {
+   "id": "c3-cite-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "cite"
+   ],
+   "senseIds": [
+    "cite.quote",
+    "cite.reason",
+    "cite.summon"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-cite-1.c0",
+    "c3-cite-1.c1",
+    "c3-cite-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "Her research has been ___ in many textbooks.",
+     "senseId": "cite.quote",
+     "contextId": "c3-cite-1.c0",
+     "ja": "彼女の研究は多くの教科書で引用されている。",
+     "meaning": "引用される"
+    },
+    {
+     "text": "He ___ health problems as the reason for his resignation.",
+     "senseId": "cite.reason",
+     "contextId": "c3-cite-1.c1",
+     "ja": "彼は辞任の理由に健康問題を挙げた。",
+     "meaning": "（理由として）挙げた"
+    },
+    {
+     "text": "The driver was ___ for speeding.",
+     "senseId": "cite.summon",
+     "contextId": "c3-cite-1.c2",
+     "ja": "その運転手はスピード違反で呼び出しを受けた。",
+     "meaning": "（違反で）呼び出された"
+    }
+   ],
+   "options": [
+    "cited",
+    "quoted",
+    "named",
+    "fined"
+   ],
+   "answers": [
+    "cited"
+   ],
+   "distractorNotes": {
+    "quoted": "1文目には入るが、quoted for speeding は不可。",
+    "named": "1・2文目には入り得るが、named for speeding は「スピード違反にちなんで名付けられた」になる。",
+    "fined": "3文目には入るが、1・2文目には入らない。"
+   },
+   "hints": [
+    "3文目は交通違反の場面です。"
+   ],
+   "explanation": "cite は「（証拠として）呼び出す」が核で、文献を引用する、理由・例を挙げる、（主に米語で）違反で呼び出す。リスト1のメモ「quote」に近いのは1文目です。"
+  },
+  {
+   "id": "c3-desert-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "desert"
+   ],
+   "senseIds": [
+    "desert.abandon",
+    "desert.empty",
+    "desert.sand"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-desert-1.c0",
+    "c3-desert-1.c1",
+    "c3-desert-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Camels can travel across the ___ for days without water.",
+     "senseId": "desert.sand",
+     "contextId": "c3-desert-1.c0",
+     "ja": "ラクダは水なしで何日も砂漠を移動できる。",
+     "meaning": "砂漠"
+    },
+    {
+     "text": "He would never ___ his friends when they needed help.",
+     "senseId": "desert.abandon",
+     "contextId": "c3-desert-1.c1",
+     "ja": "彼は友人が助けを必要としているときに見捨てたりしない。",
+     "meaning": "見捨てる"
+    },
+    {
+     "text": "The sailors lived on a ___ island for three months.",
+     "senseId": "desert.empty",
+     "contextId": "c3-desert-1.c2",
+     "ja": "船乗りたちは3か月間、無人島で暮らした。",
+     "meaning": "人の住まない"
+    }
+   ],
+   "options": [
+    "desert",
+    "abandon",
+    "leave",
+    "lonely"
+   ],
+   "answers": [
+    "desert"
+   ],
+   "distractorNotes": {
+    "abandon": "2文目には入るが、across the abandon は不可。",
+    "leave": "2文目には入るが、a leave island は不可。",
+    "lonely": "3文目には入るが、across the lonely は不可。"
+   },
+   "hints": [
+    "3文目の ___ island は決まった言い方です。"
+   ],
+   "explanation": "desert は名詞「砂漠」、動詞「見捨てる」、desert island で「無人島」。つづりの似た dessert（デザート）は s が2つです。"
+  },
+  {
+   "id": "c3-compensation-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "compensation"
+   ],
+   "senseIds": [
+    "compensation.damage",
+    "compensation.pay"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-compensation-1.c0",
+    "c3-compensation-1.c1",
+    "c3-compensation-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "She received ___ for the injury she suffered at work.",
+     "senseId": "compensation.damage",
+     "contextId": "c3-compensation-1.c0",
+     "ja": "彼女は仕事中のけがに対する補償を受けた。",
+     "meaning": "補償"
+    },
+    {
+     "text": "The job offers a competitive ___ package.",
+     "senseId": "compensation.pay",
+     "contextId": "c3-compensation-1.c1",
+     "ja": "その仕事は他社に負けない報酬・福利厚生を提示している。",
+     "meaning": "報酬"
+    },
+    {
+     "text": "As ___ for the delay, the airline gave us free meals.",
+     "senseId": "compensation.damage",
+     "contextId": "c3-compensation-1.c2",
+     "ja": "遅延の埋め合わせとして、航空会社は無料の食事をくれた。",
+     "meaning": "埋め合わせ"
+    }
+   ],
+   "options": [
+    "compensation",
+    "salary",
+    "payment",
+    "reward"
+   ],
+   "answers": [
+    "compensation"
+   ],
+   "distractorNotes": {
+    "salary": "2文目には入り得るが、salary for the injury は不可。",
+    "payment": "1文目には入り得るが、As payment for the delay は意味が通らない。",
+    "reward": "As reward for the delay（遅延へのごほうび）は不自然。"
+   },
+   "hints": [
+    "3文目は損失の埋め合わせです。"
+   ],
+   "explanation": "compensation は雇用の文脈では「報酬」（compensation package＝給与・福利厚生一式）、損害の文脈では「補償・埋め合わせ」。"
+  },
+  {
+   "id": "c3-valid-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "valid"
+   ],
+   "senseIds": [
+    "valid.effective",
+    "valid.reasonable"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-valid-1.c0",
+    "c3-valid-1.c1",
+    "c3-valid-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Please bring a ___ passport to the airport.",
+     "senseId": "valid.effective",
+     "contextId": "c3-valid-1.c0",
+     "ja": "空港には有効なパスポートを持ってきてください。",
+     "meaning": "有効な"
+    },
+    {
+     "text": "That's a ___ point, and we should think about it.",
+     "senseId": "valid.reasonable",
+     "contextId": "c3-valid-1.c1",
+     "ja": "それはもっともな指摘で、検討すべきだ。",
+     "meaning": "妥当な"
+    },
+    {
+     "text": "This ticket is ___ for three days.",
+     "senseId": "valid.effective",
+     "contextId": "c3-valid-1.c2",
+     "ja": "この切符は3日間有効だ。",
+     "meaning": "有効な"
+    }
+   ],
+   "options": [
+    "valid",
+    "current",
+    "fair",
+    "legal"
+   ],
+   "answers": [
+    "valid"
+   ],
+   "distractorNotes": {
+    "current": "1文目には入るが、a current point は意味が通らない。",
+    "fair": "2文目には入るが、a fair passport は不可。",
+    "legal": "1・3文目では「合法の」になり有効期限の意味にならない。"
+   },
+   "hints": [
+    "2文目は意見について言っています。"
+   ],
+   "explanation": "valid は書類・切符なら「有効な」、意見・理由なら「妥当な・もっともな」。反対語は invalid です。"
+  },
+  {
+   "id": "c3-fairly-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "fairly"
+   ],
+   "senseIds": [
+    "fairly.just",
+    "fairly.quite"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c3-fairly-1.c0",
+    "c3-fairly-1.c1",
+    "c3-fairly-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The rules should be applied ___ to everyone.",
+     "senseId": "fairly.just",
+     "contextId": "c3-fairly-1.c0",
+     "ja": "規則は全員に公平に適用されるべきだ。",
+     "meaning": "公平に"
+    },
+    {
+     "text": "The test was ___ easy, so most people passed.",
+     "senseId": "fairly.quite",
+     "contextId": "c3-fairly-1.c1",
+     "ja": "試験はかなり易しかったので、ほとんどの人が合格した。",
+     "meaning": "かなり"
+    },
+    {
+     "text": "I'm ___ sure he'll come to the party.",
+     "senseId": "fairly.quite",
+     "contextId": "c3-fairly-1.c2",
+     "ja": "彼はパーティーに来るとかなり確信している。",
+     "meaning": "かなり"
+    }
+   ],
+   "options": [
+    "fairly",
+    "equally",
+    "quite",
+    "rather"
+   ],
+   "answers": [
+    "fairly"
+   ],
+   "distractorNotes": {
+    "equally": "1文目には入るが、equally easy（同じくらい易しい）は比べる相手がない。",
+    "quite": "2・3文目には入るが、applied quite to everyone は不可。",
+    "rather": "2文目には入るが、applied rather to everyone は不可。"
+   },
+   "hints": [
+    "2・3文目は形容詞を強める位置です。"
+   ],
+   "explanation": "fairly は動詞を修飾すると「公平に」、形容詞の前では「かなり・まあまあ」。リスト2のメモにある通り両方の意味があります。"
+  },
+  {
+   "id": "s3-liable-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "liable",
+    "eligible"
+   ],
+   "senseIds": [
+    "eligible.qualified",
+    "liable.responsible",
+    "likely.l"
+   ],
+   "directSenseIds": [
+    "eligible.qualified",
+    "liable.responsible"
+   ],
+   "contextIds": [
+    "s3-liable-1.c0",
+    "s3-liable-1.c1",
+    "s3-liable-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "liable",
+     "text": "liable"
+    },
+    {
+     "id": "eligible",
+     "text": "eligible"
+    },
+    {
+     "id": "likely",
+     "text": "likely"
+    }
+   ],
+   "slots": [
+    {
+     "text": "You may be ___ for any damage to the rental car.",
+     "accept": [
+      "liable"
+     ],
+     "senseId": "liable.responsible",
+     "contextId": "s3-liable-1.c0",
+     "ja": "レンタカーの損傷については責任を負う場合があります。",
+     "why": "損害の責任は liable for。"
+    },
+    {
+     "text": "Employees are ___ for a bonus after one year.",
+     "accept": [
+      "eligible"
+     ],
+     "senseId": "eligible.qualified",
+     "contextId": "s3-liable-1.c1",
+     "ja": "従業員は1年経つとボーナスの対象になる。",
+     "why": "受ける資格は eligible for。"
+    },
+    {
+     "text": "It's ___ to rain this afternoon.",
+     "accept": [
+      "likely",
+      "liable"
+     ],
+     "senseId": "likely.l",
+     "contextId": "s3-liable-1.c2",
+     "ja": "午後は雨が降りそうだ。",
+     "why": "可能性は likely to（liable to も可）。"
+    }
+   ],
+   "hints": [
+    "for の後ろが『損害』か『ボーナス』かを見ます。"
+   ],
+   "explanation": "liable for は「責任がある（悪いことを負う）」、eligible for は「資格がある（良いものを受け取れる）」。どちらも for を取るので意味で見分けます。"
+  },
+  {
+   "id": "s3-vacancy-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "vacancy"
+   ],
+   "senseIds": [
+    "vacancy.job",
+    "vacant.v",
+    "vacation.v"
+   ],
+   "directSenseIds": [
+    "vacancy.job"
+   ],
+   "contextIds": [
+    "s3-vacancy-1.c0",
+    "s3-vacancy-1.c1",
+    "s3-vacancy-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "vacancy",
+     "text": "vacancy"
+    },
+    {
+     "id": "vacation",
+     "text": "vacation"
+    },
+    {
+     "id": "vacant",
+     "text": "vacant"
+    }
+   ],
+   "slots": [
+    {
+     "text": "We have a ___ for a sales manager.",
+     "accept": [
+      "vacancy"
+     ],
+     "senseId": "vacancy.job",
+     "contextId": "s3-vacancy-1.c0",
+     "ja": "営業部長のポストに欠員がある。",
+     "why": "欠員・求人は vacancy。"
+    },
+    {
+     "text": "I'm taking a week of ___ in August.",
+     "accept": [
+      "vacation"
+     ],
+     "senseId": "vacation.v",
+     "contextId": "s3-vacancy-1.c1",
+     "ja": "8月に1週間休暇を取る。",
+     "why": "休暇は vacation。"
+    },
+    {
+     "text": "The apartment next door has been ___ for months.",
+     "accept": [
+      "vacant"
+     ],
+     "senseId": "vacant.v",
+     "contextId": "s3-vacancy-1.c2",
+     "ja": "隣の部屋は何か月も空いている。",
+     "why": "空いているは形容詞 vacant。"
+    }
+   ],
+   "hints": [
+    "3文目は has been の後なので形容詞です。"
+   ],
+   "explanation": "vacancy（名：欠員・空室）、vacant（形：空いている）、vacation（名：休暇）はつづりが似ています。品詞と意味で見分けます。"
+  },
+  {
+   "id": "s3-retain-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "retain"
+   ],
+   "senseIds": [
+    "maintain.m",
+    "obtain.o",
+    "retain.staff"
+   ],
+   "directSenseIds": [
+    "retain.staff"
+   ],
+   "contextIds": [
+    "s3-retain-1.c0",
+    "s3-retain-1.c1",
+    "s3-retain-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "retain",
+     "text": "retain"
+    },
+    {
+     "id": "maintain",
+     "text": "maintain"
+    },
+    {
+     "id": "obtain",
+     "text": "obtain"
+    }
+   ],
+   "slots": [
+    {
+     "text": "We need to ___ our best employees.",
+     "accept": [
+      "retain"
+     ],
+     "senseId": "retain.staff",
+     "contextId": "s3-retain-1.c0",
+     "ja": "優秀な社員を引き留める必要がある。",
+     "why": "人材を引き留めるのは retain。"
+    },
+    {
+     "text": "Regular checks help ___ the equipment.",
+     "accept": [
+      "maintain"
+     ],
+     "senseId": "maintain.m",
+     "contextId": "s3-retain-1.c1",
+     "ja": "定期点検は設備の維持に役立つ。",
+     "why": "設備を整備・維持するのは maintain。"
+    },
+    {
+     "text": "You must ___ a permit before building.",
+     "accept": [
+      "obtain"
+     ],
+     "senseId": "obtain.o",
+     "contextId": "s3-retain-1.c2",
+     "ja": "建築の前に許可を取得しなければならない。",
+     "why": "取得するのは obtain。"
+    }
+   ],
+   "hints": [
+    "2文目は設備の手入れです。"
+   ],
+   "explanation": "retain（保持する・引き留める）、maintain（整備・維持する）、obtain（手に入れる）は -tain の仲間です。"
+  },
+  {
+   "id": "s3-circulate-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "circulate"
+   ],
+   "senseIds": [
+    "circulate.share",
+    "distribute.d",
+    "rotate.r"
+   ],
+   "directSenseIds": [
+    "circulate.share"
+   ],
+   "contextIds": [
+    "s3-circulate-1.c0",
+    "s3-circulate-1.c1",
+    "s3-circulate-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "circulate",
+     "text": "circulate"
+    },
+    {
+     "id": "distribute",
+     "text": "distribute"
+    },
+    {
+     "id": "rotate",
+     "text": "rotate"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Please ___ this report to the whole team.",
+     "accept": [
+      "circulate",
+      "distribute"
+     ],
+     "senseId": "circulate.share",
+     "contextId": "s3-circulate-1.c0",
+     "ja": "この報告書をチーム全員に回覧してください。",
+     "why": "文書を回すのは circulate（distribute も可）。"
+    },
+    {
+     "text": "We will ___ free samples at the station.",
+     "accept": [
+      "distribute"
+     ],
+     "senseId": "distribute.d",
+     "contextId": "s3-circulate-1.c1",
+     "ja": "駅で無料サンプルを配ります。",
+     "why": "物を配るのは distribute。"
+    },
+    {
+     "text": "Staff ___ between the two offices every month.",
+     "accept": [
+      "rotate"
+     ],
+     "senseId": "rotate.r",
+     "contextId": "s3-circulate-1.c2",
+     "ja": "スタッフは毎月2つの事務所を交代で回る。",
+     "why": "交代で回るのは rotate。"
+    }
+   ],
+   "hints": [
+    "2文目のサンプルは配るものです。"
+   ],
+   "explanation": "circulate は「（順に）回して読ませる」、distribute は「（多くの人に）配る」、rotate は「交代する・回転する」。"
+  },
+  {
+   "id": "s3-compensation-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "compensation"
+   ],
+   "senseIds": [
+    "commission.c",
+    "compensation.damage",
+    "salary.s"
+   ],
+   "directSenseIds": [
+    "compensation.damage"
+   ],
+   "contextIds": [
+    "s3-compensation-1.c0",
+    "s3-compensation-1.c1",
+    "s3-compensation-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "compensation",
+     "text": "compensation"
+    },
+    {
+     "id": "commission",
+     "text": "commission"
+    },
+    {
+     "id": "salary",
+     "text": "salary"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Victims received ___ for their losses.",
+     "accept": [
+      "compensation"
+     ],
+     "senseId": "compensation.damage",
+     "contextId": "s3-compensation-1.c0",
+     "ja": "被害者は損失への補償を受けた。",
+     "why": "損失への補償は compensation。"
+    },
+    {
+     "text": "Sales staff earn a 5% ___ on every sale.",
+     "accept": [
+      "commission"
+     ],
+     "senseId": "commission.c",
+     "contextId": "s3-compensation-1.c1",
+     "ja": "販売員は売上ごとに5%の歩合を得る。",
+     "why": "売上に応じた歩合は commission。"
+    },
+    {
+     "text": "Her monthly ___ is paid on the 25th.",
+     "accept": [
+      "salary",
+      "compensation"
+     ],
+     "senseId": "salary.s",
+     "contextId": "s3-compensation-1.c2",
+     "ja": "彼女の月給は25日に支払われる。",
+     "why": "月給は salary。"
+    }
+   ],
+   "hints": [
+    "2文目は売上の％です。"
+   ],
+   "explanation": "compensation は損失への「補償」と、雇用の「報酬」全体。commission は売上に応じた「歩合・手数料」、salary は「月給・固定給」です。"
+  },
+  {
+   "id": "s3-foster-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "foster"
+   ],
+   "senseIds": [
+    "adopt.a",
+    "foster.promote",
+    "promote.p"
+   ],
+   "directSenseIds": [
+    "foster.promote"
+   ],
+   "contextIds": [
+    "s3-foster-1.c0",
+    "s3-foster-1.c1",
+    "s3-foster-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "foster",
+     "text": "foster"
+    },
+    {
+     "id": "adopt",
+     "text": "adopt"
+    },
+    {
+     "id": "promote",
+     "text": "promote"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The program aims to ___ creativity in children.",
+     "accept": [
+      "foster",
+      "promote"
+     ],
+     "senseId": "foster.promote",
+     "contextId": "s3-foster-1.c0",
+     "ja": "その計画は子どもの創造性を育むことを目指している。",
+     "why": "能力や関係を育むのは foster。"
+    },
+    {
+     "text": "The couple decided to ___ a baby girl.",
+     "accept": [
+      "adopt",
+      "foster"
+     ],
+     "senseId": "adopt.a",
+     "contextId": "s3-foster-1.c1",
+     "ja": "その夫婦は女の子を養子にすることに決めた。",
+     "why": "養子にするのは adopt（foster は一時的に里親として育てる）。"
+    },
+    {
+     "text": "The company will ___ the new product on TV.",
+     "accept": [
+      "promote"
+     ],
+     "senseId": "promote.p",
+     "contextId": "s3-foster-1.c2",
+     "ja": "その会社は新製品をテレビで宣伝する。",
+     "why": "宣伝するのは promote。"
+    }
+   ],
+   "hints": [
+    "3文目は宣伝です。"
+   ],
+   "explanation": "foster は「（才能・関係を）育む」「（里親として一時的に）育てる」。adopt は法的に「養子にする」、promote は「宣伝する・促進する」。"
+  },
+  {
+   "id": "s3-valid-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "valid"
+   ],
+   "senseIds": [
+    "effective.e",
+    "efficient.e",
+    "valid.effective"
+   ],
+   "directSenseIds": [
+    "valid.effective"
+   ],
+   "contextIds": [
+    "s3-valid-1.c0",
+    "s3-valid-1.c1",
+    "s3-valid-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "effective",
+     "text": "effective"
+    },
+    {
+     "id": "valid",
+     "text": "valid"
+    },
+    {
+     "id": "efficient",
+     "text": "efficient"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The new rule becomes ___ on April 1.",
+     "accept": [
+      "effective"
+     ],
+     "senseId": "effective.e",
+     "contextId": "s3-valid-1.c0",
+     "ja": "新しい規則は4月1日から施行される。",
+     "why": "（法律・規則が）施行されるは become effective。"
+    },
+    {
+     "text": "Your passport is ___ for ten years.",
+     "accept": [
+      "valid",
+      "effective"
+     ],
+     "senseId": "valid.effective",
+     "contextId": "s3-valid-1.c1",
+     "ja": "パスポートは10年間有効だ。",
+     "why": "期間有効は valid。"
+    },
+    {
+     "text": "This printer is fast and energy-___.",
+     "accept": [
+      "efficient"
+     ],
+     "senseId": "efficient.e",
+     "contextId": "s3-valid-1.c2",
+     "ja": "このプリンターは速くて省エネだ。",
+     "why": "energy-efficient（省エネの）。"
+    }
+   ],
+   "hints": [
+    "3文目は energy-___ の決まった形です。"
+   ],
+   "explanation": "valid は書類の「有効な」、effective は規則が「効力を持つ・施行される」、efficient は「効率の良い」。"
+  },
+  {
+   "id": "s3-involve-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "involve"
+   ],
+   "senseIds": [
+    "include.i",
+    "invite.i",
+    "involve.include"
+   ],
+   "directSenseIds": [
+    "involve.include"
+   ],
+   "contextIds": [
+    "s3-involve-1.c0",
+    "s3-involve-1.c1",
+    "s3-involve-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "involve",
+     "text": "involve"
+    },
+    {
+     "id": "include",
+     "text": "include"
+    },
+    {
+     "id": "invite",
+     "text": "invite"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The new role will ___ a lot of travel.",
+     "accept": [
+      "involve",
+      "include"
+     ],
+     "senseId": "involve.include",
+     "contextId": "s3-involve-1.c0",
+     "ja": "新しい役職には出張が多く伴う。",
+     "why": "仕事に必然的に伴うのは involve。"
+    },
+    {
+     "text": "Does the price ___ tax?",
+     "accept": [
+      "include"
+     ],
+     "senseId": "include.i",
+     "contextId": "s3-involve-1.c1",
+     "ja": "価格に税は含まれていますか。",
+     "why": "（一部として）含むは include。"
+    },
+    {
+     "text": "Let's ___ Ken to the party.",
+     "accept": [
+      "invite"
+     ],
+     "senseId": "invite.i",
+     "contextId": "s3-involve-1.c2",
+     "ja": "ケンをパーティーに招待しよう。",
+     "why": "招待は invite。"
+    }
+   ],
+   "hints": [
+    "2文目の tax と組むのは？"
+   ],
+   "explanation": "involve は「（必然的に）伴う・（人を）巻き込む」、include は「（一部として）含む」。リスト2の例文 involve close collaboration は「緊密な連携を伴う」です。"
+  },
+  {
+   "id": "d3-outgoing-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outgoing"
+   ],
+   "senseIds": [
+    "outgoing.leaving",
+    "outgoing.sociable"
+   ],
+   "directSenseIds": [
+    "outgoing.sociable"
+   ],
+   "contextIds": [
+    "d3-outgoing-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "店長同士が受付担当を相談している。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "We need someone to greet visitors at the front desk."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, she chats with every customer who comes in."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "How about Aya? She's very outgoing.",
+     "senseId": "outgoing.sociable",
+     "ja": "アヤはどう？とても社交的だよ。",
+     "contextId": "d3-outgoing-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Good idea. Is she comfortable talking to strangers?",
+     "ja": "いいね。知らない人と話すのは平気かな。"
+    },
+    {
+     "id": "c",
+     "text": "The outgoing president will give a farewell speech.",
+     "senseId": "outgoing.leaving",
+     "ja": "退任する社長がお別れのスピーチをする。",
+     "contextId": "d3-outgoing-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "受付の人選の話で、最後に「客みんなとおしゃべりする」と続くので、人柄を勧めるセリフ。",
+   "hints": [
+    "人選の相談です。"
+   ],
+   "explanation": "outgoing は人の性格なら「社交的な」、役職名の前なら「退任する」（the outgoing CEO）。"
+  },
+  {
+   "id": "d3-bringup-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "bring up"
+   ],
+   "senseIds": [
+    "bring up.child",
+    "bring up.topic"
+   ],
+   "directSenseIds": [
+    "bring up.topic"
+   ],
+   "contextIds": [
+    "d3-bringup-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "同僚同士の会話。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Did you ask the manager about working from home?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Maybe tomorrow. She was very busy today."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "No, I didn't get a chance to bring it up.",
+     "senseId": "bring up.topic",
+     "ja": "いや、話を切り出す機会がなかった。",
+     "contextId": "d3-bringup-1.a"
+    },
+    {
+     "id": "b",
+     "text": "So when will you ask her?",
+     "ja": "じゃあ、いつ聞くの？"
+    },
+    {
+     "id": "c",
+     "text": "I was brought up in a small town.",
+     "senseId": "bring up.child",
+     "ja": "私は小さな町で育った。",
+     "contextId": "d3-bringup-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "「マネージャーに聞いた？」への答えで、その後「いつ聞くの？」「明日かな」と続くので、まだ話していないという答え。",
+   "hints": [
+    "まだ聞けていない様子です。"
+   ],
+   "explanation": "bring ～ up は「（話題を）持ち出す」。受け身の be brought up は「育てられる＝育つ」。リスト2のメモの「育てる」と例文の「持ち出す」の両方があります。"
+  },
+  {
+   "id": "d3-retain-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "retain"
+   ],
+   "senseIds": [
+    "retain.keep",
+    "retain.staff"
+   ],
+   "directSenseIds": [
+    "retain.staff"
+   ],
+   "contextIds": [
+    "d3-retain-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "部長会議で。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Three engineers quit last month."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Good point. Let's compare them with other companies."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "We need a better plan to retain our staff.",
+     "senseId": "retain.staff",
+     "ja": "社員を引き留めるもっと良い計画が必要だ。",
+     "contextId": "d3-retain-1.a"
+    },
+    {
+     "id": "b",
+     "text": "I agree. Maybe we should review salaries first.",
+     "ja": "同感だ。まず給与を見直すべきかもしれない。"
+    },
+    {
+     "id": "c",
+     "text": "Please retain your receipt for returns.",
+     "senseId": "retain.keep",
+     "ja": "返品の際はレシートを保管してください。",
+     "contextId": "d3-retain-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "退職が続いた話に対する対策の提案で、A が「同感。給与の見直しを」と応じている。",
+   "hints": [
+    "退職が続いている話です。"
+   ],
+   "explanation": "retain は物なら「保管する」、人材なら「引き留める」。retain skilled employees はリスト3にある表現です。"
+  },
+  {
+   "id": "d3-eligible-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "eligible"
+   ],
+   "senseIds": [
+    "eligible.qualified",
+    "liable.responsible"
+   ],
+   "directSenseIds": [
+    "eligible.qualified"
+   ],
+   "contextIds": [
+    "d3-eligible-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "映画館の窓口で。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "I'm 65. Can I get a discount on this ticket?"
+    },
+    {
+     "speaker": "係員",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "係員",
+     "text": "Yes, please. Any photo ID is fine."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes, you're eligible for our senior discount.",
+     "ja": "はい、シニア割引の対象です。",
+     "senseId": "eligible.qualified",
+     "contextId": "d3-eligible-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Great. Do you need to see my ID?",
+     "ja": "よかった。身分証は必要ですか。"
+    },
+    {
+     "id": "c",
+     "text": "You may be liable for any damage to the seats.",
+     "senseId": "liable.responsible",
+     "ja": "座席の損傷については責任を負っていただく場合があります。",
+     "contextId": "d3-eligible-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "割引を受けられるかの質問への答えで、客が「よかった」と続ける。",
+   "hints": [
+    "客は割引を受けたいと言っています。"
+   ],
+   "explanation": "eligible for ～ は「（良いものを受ける）資格がある」。似た形の liable for ～ は「（損害などに）責任がある」で、割引の答えになりません。"
+  },
+  {
+   "id": "d3-vacancy-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "vacancy"
+   ],
+   "senseIds": [
+    "vacancy.job",
+    "vacancy.room"
+   ],
+   "directSenseIds": [
+    "vacancy.room"
+   ],
+   "contextIds": [
+    "d3-vacancy-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "ホテルへの電話。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "Do you have any rooms for this Saturday?"
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "スタッフ",
+     "text": "Yes, we have two rooms available on Sunday."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "I'm sorry, we have no vacancies that night.",
+     "senseId": "vacancy.room",
+     "ja": "申し訳ありません、その夜は空室がございません。",
+     "contextId": "d3-vacancy-1.a"
+    },
+    {
+     "id": "b",
+     "text": "What about Sunday?",
+     "ja": "日曜はどうですか。"
+    },
+    {
+     "id": "c",
+     "text": "We have a vacancy for a night receptionist.",
+     "senseId": "vacancy.job",
+     "ja": "夜間の受付係の求人があります。",
+     "contextId": "d3-vacancy-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "土曜の空きを聞かれ、客が「日曜は？」と聞き直しているので、土曜は空いていないという答え。",
+   "hints": [
+    "客は別の日を聞き直しています。"
+   ],
+   "explanation": "vacancy はホテルでは「空室」（No Vacancy＝満室）、会社では「欠員・求人」。"
+  },
+  {
+   "id": "d3-allowance-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "allowance"
+   ],
+   "senseIds": [
+    "allowance.limit",
+    "allowance.pay"
+   ],
+   "directSenseIds": [
+    "allowance.pay"
+   ],
+   "contextIds": [
+    "d3-allowance-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "新入社員が人事担当に質問する。",
+   "lines": [
+    {
+     "speaker": "社員",
+     "text": "Will the company pay for my train to the office?"
+    },
+    {
+     "speaker": "人事",
+     "blank": 0
+    },
+    {
+     "speaker": "社員",
+     "blank": 1
+    },
+    {
+     "speaker": "人事",
+     "text": "Yes, it's paid together with your salary on the 25th."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes, you'll receive a monthly transportation allowance.",
+     "senseId": "allowance.pay",
+     "ja": "はい、毎月交通費の手当が支給されます。",
+     "contextId": "d3-allowance-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Is it included in my salary payment?",
+     "ja": "給与と一緒に支払われますか。"
+    },
+    {
+     "id": "c",
+     "text": "The baggage allowance is 20 kilograms.",
+     "senseId": "allowance.limit",
+     "ja": "手荷物の許容量は20キロです。",
+     "contextId": "d3-allowance-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "通勤費の質問への答えで、その後に支払い方法の話が続く。",
+   "hints": [
+    "通勤費の話です。"
+   ],
+   "explanation": "allowance は会社では「手当」（transportation / housing allowance）、空港では「許容量」（baggage allowance）。"
+  },
+  {
+   "id": "d3-fairly-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "fairly"
+   ],
+   "senseIds": [
+    "fairly.just",
+    "fairly.quite"
+   ],
+   "directSenseIds": [
+    "fairly.quite"
+   ],
+   "contextIds": [
+    "d3-fairly-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "TOEIC受験の翌日、同僚同士。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "How was the TOEIC test yesterday?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "In about three weeks."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "It was fairly difficult, but I finished all the questions.",
+     "senseId": "fairly.quite",
+     "ja": "かなり難しかったけど、全問解き終えたよ。",
+     "contextId": "d3-fairly-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Nice! When will you get your score?",
+     "ja": "すごい！スコアはいつ出るの？"
+    },
+    {
+     "id": "c",
+     "text": "The judges treated every team fairly.",
+     "senseId": "fairly.just",
+     "ja": "審査員はどのチームも公平に扱った。",
+     "contextId": "d3-fairly-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "試験の感想を聞かれた答えで、その後スコアの時期の話になる。",
+   "hints": [
+    "試験の感想を答えます。"
+   ],
+   "explanation": "fairly は形容詞 difficult の前では「かなり」、動詞 treated を修飾すると「公平に」。"
+  },
+  {
+   "id": "d3-cite-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "cite"
+   ],
+   "senseIds": [
+    "cite.quote",
+    "cite.reason"
+   ],
+   "directSenseIds": [
+    "cite.reason"
+   ],
+   "contextIds": [
+    "d3-cite-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "社内の休憩室で。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Why did Mr. Ono leave the company?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Ms. Ito, starting next week."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "He cited family reasons, but I'm not sure.",
+     "senseId": "cite.reason",
+     "ja": "家庭の事情を理由に挙げていたけど、本当かはわからない。",
+     "contextId": "d3-cite-1.a"
+    },
+    {
+     "id": "b",
+     "text": "I see. Who's taking over his projects?",
+     "ja": "そうか。彼の担当は誰が引き継ぐの？"
+    },
+    {
+     "id": "c",
+     "text": "The report cites three recent studies.",
+     "senseId": "cite.quote",
+     "ja": "その報告書は最近の研究を3つ引用している。",
+     "contextId": "d3-cite-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "退職の理由を聞かれた答えで、最後に後任者の名前が出るので、2つ目は引き継ぎを尋ねるセリフ。",
+   "hints": [
+    "A は退職の理由を聞いています。"
+   ],
+   "explanation": "cite は理由・例を「挙げる」（cite family reasons）と、文献を「引用する」（cite a study）。"
+  },
+  {
+   "id": "r3-outgoing-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "outgoing"
+   ],
+   "senseIds": [
+    "outgoing.leaving",
+    "outgoing.out",
+    "outgoing.sociable"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-outgoing-1.k",
+    "r3-outgoing-1.l",
+    "r3-outgoing-1.m",
+    "r3-outgoing-1.n",
+    "r3-outgoing-1.o",
+    "r3-outgoing-1.p",
+    "r3-outgoing-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "Outgoing calls cost 10 yen per minute.",
+     "word": "outgoing",
+     "senseId": "outgoing.out",
+     "ja": "発信通話は1分10円です。",
+     "contextId": "r3-outgoing-1.k"
+    },
+    {
+     "id": "l",
+     "text": "Outgoing people often enjoy sales jobs.",
+     "word": "outgoing",
+     "senseId": "outgoing.sociable",
+     "ja": "社交的な人は営業の仕事を楽しむことが多い。",
+     "contextId": "r3-outgoing-1.l"
+    },
+    {
+     "id": "m",
+     "text": "The outgoing chair handed over to her successor.",
+     "word": "outgoing",
+     "senseId": "outgoing.leaving",
+     "ja": "退任する議長は後任に引き継いだ。",
+     "contextId": "r3-outgoing-1.m"
+    },
+    {
+     "id": "n",
+     "text": "The outgoing mayor will leave office in May.",
+     "word": "outgoing",
+     "senseId": "outgoing.leaving",
+     "ja": "退任する市長は5月に職を離れる。",
+     "contextId": "r3-outgoing-1.n"
+    },
+    {
+     "id": "o",
+     "text": "Our new receptionist is friendly and outgoing.",
+     "word": "outgoing",
+     "senseId": "outgoing.sociable",
+     "ja": "新しい受付係は親しみやすく社交的だ。",
+     "contextId": "r3-outgoing-1.o"
+    },
+    {
+     "id": "p",
+     "text": "The outgoing CEO thanked the staff for their support.",
+     "word": "outgoing",
+     "senseId": "outgoing.leaving",
+     "ja": "退任するCEOは社員の支えに感謝した。",
+     "contextId": "r3-outgoing-1.p"
+    },
+    {
+     "id": "q",
+     "text": "Outgoing mail is collected at 4 p.m.",
+     "word": "outgoing",
+     "senseId": "outgoing.out",
+     "ja": "発送する郵便物は午後4時に集荷される。",
+     "contextId": "r3-outgoing-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "outgoing.sociable",
+     "word": "outgoing",
+     "ja": "outgoing が「社交的な」",
+     "en": "outgoing = sociable"
+    },
+    {
+     "senseId": "outgoing.leaving",
+     "word": "outgoing",
+     "ja": "outgoing が「退任する」",
+     "en": "outgoing = about to leave a position"
+    },
+    {
+     "senseId": "outgoing.out",
+     "word": "outgoing",
+     "ja": "outgoing が「外へ出ていく・発信の」",
+     "en": "outgoing = going out"
+    }
+   ],
+   "hints": [
+    "始点と終点は真ん中の段の左右です。"
+   ],
+   "explanation": "outgoing は人の性格なら「社交的な」、役職名（CEO・mayor・chair）の前なら「退任する」、郵便・電話なら「外へ出ていく・発信の」。反対は incoming（着信の・新任の）です。"
+  },
+  {
+   "id": "r3-constitution-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "constitution"
+   ],
+   "senseIds": [
+    "constitution.health",
+    "constitution.law",
+    "constitution.rules"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-constitution-1.a",
+    "r3-constitution-1.b",
+    "r3-constitution-1.c",
+    "r3-constitution-1.d",
+    "r3-constitution-1.e",
+    "r3-constitution-1.f",
+    "r3-constitution-1.g",
+    "r3-constitution-1.h",
+    "r3-constitution-1.i",
+    "r3-constitution-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "The right to vote is protected by the constitution.",
+     "word": "constitution",
+     "senseId": "constitution.law",
+     "ja": "選挙権は憲法で守られている。",
+     "contextId": "r3-constitution-1.a"
+    },
+    {
+     "id": "b",
+     "text": "You need a strong constitution to work night shifts.",
+     "word": "constitution",
+     "senseId": "constitution.health",
+     "ja": "夜勤をするには丈夫な体が必要だ。",
+     "contextId": "r3-constitution-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Japan's constitution took effect in 1947.",
+     "word": "constitution",
+     "senseId": "constitution.law",
+     "ja": "日本国憲法は1947年に施行された。",
+     "contextId": "r3-constitution-1.c"
+    },
+    {
+     "id": "d",
+     "text": "The company's constitution requires equal benefits for all employees.",
+     "word": "constitution",
+     "senseId": "constitution.rules",
+     "ja": "会社の定款は全従業員に平等な福利厚生を定めている。",
+     "contextId": "r3-constitution-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Under the club's constitution, members elect a president every year.",
+     "word": "constitution",
+     "senseId": "constitution.rules",
+     "ja": "クラブの規約により、会員は毎年会長を選ぶ。",
+     "contextId": "r3-constitution-1.e"
+    },
+    {
+     "id": "f",
+     "text": "She has a strong constitution and rarely gets sick.",
+     "word": "constitution",
+     "senseId": "constitution.health",
+     "ja": "彼女は体が丈夫でめったに病気にならない。",
+     "contextId": "r3-constitution-1.f"
+    },
+    {
+     "id": "g",
+     "text": "Several countries are rewriting their constitutions.",
+     "word": "constitution",
+     "senseId": "constitution.law",
+     "ja": "いくつかの国が憲法を書き直している。",
+     "contextId": "r3-constitution-1.g"
+    },
+    {
+     "id": "h",
+     "text": "He has a weak constitution and catches colds easily.",
+     "word": "constitution",
+     "senseId": "constitution.health",
+     "ja": "彼は体が弱く、すぐかぜをひく。",
+     "contextId": "r3-constitution-1.h"
+    },
+    {
+     "id": "i",
+     "text": "The association amended its constitution last year.",
+     "word": "constitution",
+     "senseId": "constitution.rules",
+     "ja": "その協会は昨年規約を改正した。",
+     "contextId": "r3-constitution-1.i"
+    },
+    {
+     "id": "j",
+     "text": "The constitution of the committee was changed to include students.",
+     "word": "constitution",
+     "senseId": "constitution.makeup",
+     "ja": "委員会の構成が変わり、学生も加わった。",
+     "contextId": "r3-constitution-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "constitution.law",
+     "word": "constitution",
+     "ja": "constitution が「憲法」",
+     "en": "constitution = a country's basic law"
+    },
+    {
+     "senseId": "constitution.rules",
+     "word": "constitution",
+     "ja": "constitution が「（団体の）規約・定款」",
+     "en": "constitution = an organization's rules"
+    },
+    {
+     "senseId": "constitution.health",
+     "word": "constitution",
+     "ja": "constitution が「体質・体力」",
+     "en": "constitution = physical health"
+    }
+   ],
+   "hints": [
+    "国・団体・人の体のどれについての文かを見ます。"
+   ],
+   "explanation": "constitution は「成り立ち」が核で、国の成り立ち＝憲法、団体の決まり＝規約・定款、体の成り立ち＝体質、メンバーの成り立ち＝構成。リスト2の例文 the company's constitution は「定款」です。"
+  },
+  {
+   "id": "r3-allowance-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "allowance"
+   ],
+   "senseIds": [
+    "allowance.consider",
+    "allowance.limit",
+    "allowance.pay"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-allowance-1.A",
+    "r3-allowance-1.B",
+    "r3-allowance-1.C",
+    "r3-allowance-1.D",
+    "r3-allowance-1.E",
+    "r3-allowance-1.F",
+    "r3-allowance-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "Check the daily data allowance on your phone plan.",
+     "word": "allowance",
+     "senseId": "allowance.limit",
+     "ja": "スマホのプランの1日あたりのデータ容量を確認して。",
+     "contextId": "r3-allowance-1.A"
+    },
+    {
+     "id": "B",
+     "text": "The schedule makes allowance for possible delays.",
+     "word": "allowance",
+     "senseId": "allowance.consider",
+     "ja": "その日程は遅れの可能性を考慮に入れている。",
+     "contextId": "r3-allowance-1.B"
+    },
+    {
+     "id": "C",
+     "text": "Employees receive a monthly housing allowance.",
+     "word": "allowance",
+     "senseId": "allowance.pay",
+     "ja": "従業員は毎月住宅手当を受け取る。",
+     "contextId": "r3-allowance-1.C"
+    },
+    {
+     "id": "D",
+     "text": "Staff get a travel allowance for business trips.",
+     "word": "allowance",
+     "senseId": "allowance.pay",
+     "ja": "社員は出張で旅費手当を受け取る。",
+     "contextId": "r3-allowance-1.D"
+    },
+    {
+     "id": "E",
+     "text": "Is there a weight allowance for carry-on bags?",
+     "word": "allowance",
+     "senseId": "allowance.limit",
+     "ja": "機内持ち込み手荷物に重量制限はありますか。",
+     "contextId": "r3-allowance-1.E"
+    },
+    {
+     "id": "F",
+     "text": "The baggage allowance on this flight is 23 kilograms.",
+     "word": "allowance",
+     "senseId": "allowance.limit",
+     "ja": "この便の手荷物許容量は23キロだ。",
+     "contextId": "r3-allowance-1.F"
+    },
+    {
+     "id": "H",
+     "text": "We should make allowances for his lack of experience.",
+     "word": "allowance",
+     "senseId": "allowance.consider",
+     "ja": "彼の経験不足は大目に見るべきだ。",
+     "contextId": "r3-allowance-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "allowance.pay",
+     "word": "allowance",
+     "ja": "allowance が「手当」",
+     "en": "allowance = money paid for a purpose"
+    },
+    {
+     "senseId": "allowance.limit",
+     "word": "allowance",
+     "ja": "allowance が「許容量・限度」",
+     "en": "allowance = the amount allowed"
+    },
+    {
+     "senseId": "allowance.consider",
+     "word": "allowance",
+     "ja": "make allowance(s) for が「考慮する」",
+     "en": "make allowance for = take into account"
+    }
+   ],
+   "hints": [
+    "中央を通らないルートもあります。"
+   ],
+   "explanation": "allowance は allow（許す）の名詞で、許されたお金＝手当、許された量＝許容量、make allowance(s) for＝（事情を）許して考慮に入れる。"
+  },
+  {
+   "id": "r3-bringup-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "bring up"
+   ],
+   "senseIds": [
+    "bring up.child",
+    "bring up.screen",
+    "bring up.topic"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-bringup-1.a",
+    "r3-bringup-1.b",
+    "r3-bringup-1.c",
+    "r3-bringup-1.d",
+    "r3-bringup-1.e",
+    "r3-bringup-1.f",
+    "r3-bringup-1.g",
+    "r3-bringup-1.h",
+    "r3-bringup-1.i",
+    "r3-bringup-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "They brought up three children while running a shop.",
+     "word": "bring up",
+     "senseId": "bring up.child",
+     "ja": "彼らは店を営みながら3人の子どもを育てた。",
+     "contextId": "r3-bringup-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Please bring up the map on your phone.",
+     "word": "bring up",
+     "senseId": "bring up.screen",
+     "ja": "スマホに地図を表示してください。",
+     "contextId": "r3-bringup-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Don't bring up the budget issue today.",
+     "word": "bring up",
+     "senseId": "bring up.topic",
+     "ja": "今日は予算の問題を持ち出さないで。",
+     "contextId": "r3-bringup-1.c"
+    },
+    {
+     "id": "d",
+     "text": "She brought up an interesting point during the meeting.",
+     "word": "bring up",
+     "senseId": "bring up.topic",
+     "ja": "彼女は会議中に興味深い点を持ち出した。",
+     "contextId": "r3-bringup-1.d"
+    },
+    {
+     "id": "e",
+     "text": "He was brought up by his grandparents in Osaka.",
+     "word": "bring up",
+     "senseId": "bring up.child",
+     "ja": "彼は大阪で祖父母に育てられた。",
+     "contextId": "r3-bringup-1.e"
+    },
+    {
+     "id": "f",
+     "text": "Can you bring up the sales figures on the screen?",
+     "word": "bring up",
+     "senseId": "bring up.screen",
+     "ja": "売上の数字を画面に出してもらえますか。",
+     "contextId": "r3-bringup-1.f"
+    },
+    {
+     "id": "g",
+     "text": "I'll bring up your idea at the next meeting.",
+     "word": "bring up",
+     "senseId": "bring up.topic",
+     "ja": "あなたの案を次の会議で出しておきます。",
+     "contextId": "r3-bringup-1.g"
+    },
+    {
+     "id": "h",
+     "text": "Bringing up kids in a big city is expensive.",
+     "word": "bring up",
+     "senseId": "bring up.child",
+     "ja": "大都市で子育てをするのはお金がかかる。",
+     "contextId": "r3-bringup-1.h"
+    },
+    {
+     "id": "i",
+     "text": "Click here to bring up the search menu.",
+     "word": "bring up",
+     "senseId": "bring up.screen",
+     "ja": "ここをクリックすると検索メニューが出ます。",
+     "contextId": "r3-bringup-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Who brought up the topic of salaries?",
+     "word": "bring up",
+     "senseId": "bring up.topic",
+     "ja": "給与の話を持ち出したのは誰？",
+     "contextId": "r3-bringup-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "bring up.topic",
+     "word": "bring up",
+     "ja": "bring up が「（話題を）持ち出す」",
+     "en": "bring up = mention a topic"
+    },
+    {
+     "senseId": "bring up.child",
+     "word": "bring up",
+     "ja": "bring up が「（子どもを）育てる」",
+     "en": "bring up = raise a child"
+    },
+    {
+     "senseId": "bring up.screen",
+     "word": "bring up",
+     "ja": "bring up が「（画面に）表示する」",
+     "en": "bring up = display on a screen"
+    }
+   ],
+   "hints": [
+    "目的語を見ます。"
+   ],
+   "explanation": "bring up は目的語が話題・案なら「持ち出す」、子どもなら「育てる」、地図・数字・メニューなら「画面に出す」。"
+  },
+  {
+   "id": "r3-retain-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "retain"
+   ],
+   "senseIds": [
+    "retain.hire",
+    "retain.keep",
+    "retain.staff"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-retain-1.k",
+    "r3-retain-1.l",
+    "r3-retain-1.m",
+    "r3-retain-1.n",
+    "r3-retain-1.o",
+    "r3-retain-1.p",
+    "r3-retain-1.q"
+   ],
+   "difficulty": 3,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "Please retain your receipt for 30 days.",
+     "word": "retain",
+     "senseId": "retain.keep",
+     "ja": "レシートは30日間保管してください。",
+     "contextId": "r3-retain-1.k"
+    },
+    {
+     "id": "l",
+     "text": "It's hard to retain good engineers in this market.",
+     "word": "retain",
+     "senseId": "retain.staff",
+     "ja": "この市場では優秀な技術者を引き留めるのが難しい。",
+     "contextId": "r3-retain-1.l"
+    },
+    {
+     "id": "m",
+     "text": "This fabric retains its color after washing.",
+     "word": "retain",
+     "senseId": "retain.keep",
+     "ja": "この生地は洗濯しても色が落ちない。",
+     "contextId": "r3-retain-1.m"
+    },
+    {
+     "id": "n",
+     "text": "The company retained a lawyer to handle the case.",
+     "word": "retain",
+     "senseId": "retain.hire",
+     "ja": "会社はその件の対応に弁護士を雇った。",
+     "contextId": "r3-retain-1.n"
+    },
+    {
+     "id": "o",
+     "text": "We retained a consultant to review our systems.",
+     "word": "retain",
+     "senseId": "retain.hire",
+     "ja": "システムの見直しにコンサルタントを雇った。",
+     "contextId": "r3-retain-1.o"
+    },
+    {
+     "id": "p",
+     "text": "Higher pay helps retain experienced nurses.",
+     "word": "retain",
+     "senseId": "retain.staff",
+     "ja": "給与を上げると経験豊かな看護師を引き留めやすい。",
+     "contextId": "r3-retain-1.p"
+    },
+    {
+     "id": "q",
+     "text": "Keep the lid on to retain the heat.",
+     "word": "retain",
+     "senseId": "retain.keep",
+     "ja": "熱を保つためにふたをしておいて。",
+     "contextId": "r3-retain-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "retain.keep",
+     "word": "retain",
+     "ja": "retain が「保持する・保つ」",
+     "en": "retain = keep"
+    },
+    {
+     "senseId": "retain.staff",
+     "word": "retain",
+     "ja": "retain が「（人材を）引き留める」",
+     "en": "retain = keep employees from leaving"
+    },
+    {
+     "senseId": "retain.hire",
+     "word": "retain",
+     "ja": "retain が「（専門家を）雇う」",
+     "en": "retain = hire a professional"
+    }
+   ],
+   "hints": [
+    "3枚目は終点の隣です。"
+   ],
+   "explanation": "retain は「保つ」が核。物・熱・色なら「保持する」、社員なら「辞めないよう引き留める」、弁護士・コンサルタントなら「（契約して）雇う」。"
+  },
+  {
+   "id": "r3-associate-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "associate"
+   ],
+   "senseIds": [
+    "associate.colleague",
+    "associate.link",
+    "associate.title"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-associate-1.A",
+    "r3-associate-1.B",
+    "r3-associate-1.C",
+    "r3-associate-1.D",
+    "r3-associate-1.E",
+    "r3-associate-1.F",
+    "r3-associate-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "Many people associate the color red with danger.",
+     "word": "associate",
+     "senseId": "associate.link",
+     "ja": "多くの人は赤い色を危険と結びつける。",
+     "contextId": "r3-associate-1.A"
+    },
+    {
+     "id": "B",
+     "text": "She discussed the plan with her business associates.",
+     "word": "associate",
+     "senseId": "associate.colleague",
+     "ja": "彼女はその計画を仕事仲間と話し合った。",
+     "contextId": "r3-associate-1.B"
+    },
+    {
+     "id": "C",
+     "text": "Ms. Park is an associate professor of economics.",
+     "word": "associate",
+     "senseId": "associate.title",
+     "ja": "パクさんは経済学の准教授だ。",
+     "contextId": "r3-associate-1.C"
+    },
+    {
+     "id": "D",
+     "text": "I always associate this song with my school days.",
+     "word": "associate",
+     "senseId": "associate.link",
+     "ja": "この歌を聞くといつも学生時代を思い出す。",
+     "contextId": "r3-associate-1.D"
+    },
+    {
+     "id": "E",
+     "text": "He was promoted to associate director last year.",
+     "word": "associate",
+     "senseId": "associate.title",
+     "ja": "彼は昨年、副部長に昇進した。",
+     "contextId": "r3-associate-1.E"
+    },
+    {
+     "id": "F",
+     "text": "He met an old associate from his first job.",
+     "word": "associate",
+     "senseId": "associate.colleague",
+     "ja": "彼は最初の職場の昔の仲間に会った。",
+     "contextId": "r3-associate-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Customers associate our brand with quality.",
+     "word": "associate",
+     "senseId": "associate.link",
+     "ja": "顧客は当社のブランドを品質と結びつけている。",
+     "contextId": "r3-associate-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "associate.link",
+     "word": "associate",
+     "ja": "associate が「結びつけて考える」",
+     "en": "associate A with B = connect in your mind"
+    },
+    {
+     "senseId": "associate.colleague",
+     "word": "associate",
+     "ja": "associate が「仕事仲間」",
+     "en": "associate = a business partner or colleague"
+    },
+    {
+     "senseId": "associate.title",
+     "word": "associate",
+     "ja": "associate が「準～・副～（肩書き）」",
+     "en": "associate = a lower rank in a title"
+    }
+   ],
+   "hints": [
+    "右上の角を回るルートもあります。"
+   ],
+   "explanation": "associate は動詞 associate A with B で「AをBと結びつけて考える」、名詞で「仕事仲間」、肩書きの前で「准～・副～」。リスト1のメモ「連想する」は動詞の用法です。"
+  },
+  {
+   "id": "r3-digest-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "digest"
+   ],
+   "senseIds": [
+    "digest.food",
+    "digest.summary",
+    "digest.understand"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-digest-1.a",
+    "r3-digest-1.b",
+    "r3-digest-1.c",
+    "r3-digest-1.d",
+    "r3-digest-1.e",
+    "r3-digest-1.f",
+    "r3-digest-1.g",
+    "r3-digest-1.h",
+    "r3-digest-1.i",
+    "r3-digest-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "Some people find it hard to digest milk.",
+     "word": "digest",
+     "senseId": "digest.food",
+     "ja": "牛乳を消化しにくい人もいる。",
+     "contextId": "r3-digest-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Give me a moment to digest this news.",
+     "word": "digest",
+     "senseId": "digest.understand",
+     "ja": "この知らせを受け止めるのに少し時間をちょうだい。",
+     "contextId": "r3-digest-1.b"
+    },
+    {
+     "id": "c",
+     "text": "It takes time to digest such a long report.",
+     "word": "digest",
+     "senseId": "digest.understand",
+     "ja": "そんなに長い報告書を理解するには時間がかかる。",
+     "contextId": "r3-digest-1.c"
+    },
+    {
+     "id": "d",
+     "text": "Read the digest before the meeting.",
+     "word": "digest",
+     "senseId": "digest.summary",
+     "ja": "会議の前に要約を読んでおいて。",
+     "contextId": "r3-digest-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Rice is easy to digest.",
+     "word": "digest",
+     "senseId": "digest.food",
+     "ja": "米は消化しやすい。",
+     "contextId": "r3-digest-1.e"
+    },
+    {
+     "id": "f",
+     "text": "The newsletter includes a weekly digest of industry news.",
+     "word": "digest",
+     "senseId": "digest.summary",
+     "ja": "そのニュースレターには業界ニュースの週間まとめが載っている。",
+     "contextId": "r3-digest-1.f"
+    },
+    {
+     "id": "g",
+     "text": "Fruit is digested quickly.",
+     "word": "digest",
+     "senseId": "digest.food",
+     "ja": "果物はすぐ消化される。",
+     "contextId": "r3-digest-1.g"
+    },
+    {
+     "id": "h",
+     "text": "I'm still digesting what she told me.",
+     "word": "digest",
+     "senseId": "digest.understand",
+     "ja": "彼女に言われたことをまだのみこめていない。",
+     "contextId": "r3-digest-1.h"
+    },
+    {
+     "id": "i",
+     "text": "We send a monthly email digest to members.",
+     "word": "digest",
+     "senseId": "digest.summary",
+     "ja": "会員に月1回のメールのまとめを送っている。",
+     "contextId": "r3-digest-1.i"
+    },
+    {
+     "id": "j",
+     "text": "Chewing well helps you digest your food.",
+     "word": "digest",
+     "senseId": "digest.food",
+     "ja": "よく噛むと食べ物の消化を助ける。",
+     "contextId": "r3-digest-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "digest.food",
+     "word": "digest",
+     "ja": "digest が「消化する」",
+     "en": "digest = break down food"
+    },
+    {
+     "senseId": "digest.understand",
+     "word": "digest",
+     "ja": "digest が「よく理解する・のみこむ」",
+     "en": "digest = understand fully"
+    },
+    {
+     "senseId": "digest.summary",
+     "word": "digest",
+     "ja": "digest が「要約・まとめ（名詞）」",
+     "en": "digest = a summary"
+    }
+   ],
+   "hints": [
+    "3枚目は名詞の digest です。"
+   ],
+   "explanation": "digest は食べ物なら「消化する」、情報・知らせなら「（時間をかけて）理解する」、名詞なら「要約・まとめ」。"
+  },
+  {
+   "id": "r3-moderate-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "moderate"
+   ],
+   "senseIds": [
+    "moderate.amount",
+    "moderate.chair",
+    "moderate.reduce"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r3-moderate-1.k",
+    "r3-moderate-1.l",
+    "r3-moderate-1.m",
+    "r3-moderate-1.n",
+    "r3-moderate-1.o",
+    "r3-moderate-1.p",
+    "r3-moderate-1.q"
+   ],
+   "difficulty": 3,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "Who's going to moderate tonight's debate?",
+     "word": "moderate",
+     "senseId": "moderate.chair",
+     "ja": "今夜の討論会の司会は誰？",
+     "contextId": "r3-moderate-1.k"
+    },
+    {
+     "id": "l",
+     "text": "Please moderate your language in front of clients.",
+     "word": "moderate",
+     "senseId": "moderate.reduce",
+     "ja": "取引先の前では言葉づかいを控えめにしてください。",
+     "contextId": "r3-moderate-1.l"
+    },
+    {
+     "id": "m",
+     "text": "Do moderate exercise three times a week.",
+     "word": "moderate",
+     "senseId": "moderate.amount",
+     "ja": "週3回、適度な運動をしなさい。",
+     "contextId": "r3-moderate-1.m"
+    },
+    {
+     "id": "n",
+     "text": "He moderated his tone after the customer complained.",
+     "word": "moderate",
+     "senseId": "moderate.reduce",
+     "ja": "客が苦情を言うと、彼は口調を和らげた。",
+     "contextId": "r3-moderate-1.n"
+    },
+    {
+     "id": "o",
+     "text": "A moderate amount of coffee is fine for most people.",
+     "word": "moderate",
+     "senseId": "moderate.amount",
+     "ja": "ほとんどの人にとって適量のコーヒーは問題ない。",
+     "contextId": "r3-moderate-1.o"
+    },
+    {
+     "id": "p",
+     "text": "Professor Kim will moderate the panel discussion.",
+     "word": "moderate",
+     "senseId": "moderate.chair",
+     "ja": "キム教授がパネル討論の司会をする。",
+     "contextId": "r3-moderate-1.p"
+    },
+    {
+     "id": "q",
+     "text": "Prices at this hotel are moderate.",
+     "word": "moderate",
+     "senseId": "moderate.amount",
+     "ja": "このホテルの料金は手ごろだ。",
+     "contextId": "r3-moderate-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "moderate.amount",
+     "word": "moderate",
+     "ja": "moderate が「適度な・ほどほどの」",
+     "en": "moderate = not too much"
+    },
+    {
+     "senseId": "moderate.chair",
+     "word": "moderate",
+     "ja": "moderate が「（討論の）司会をする」",
+     "en": "moderate = lead a discussion"
+    },
+    {
+     "senseId": "moderate.reduce",
+     "word": "moderate",
+     "ja": "moderate が「和らげる・抑える」",
+     "en": "moderate = make less extreme"
+    }
+   ],
+   "hints": [
+    "3枚目は終点の隣です。"
+   ],
+   "explanation": "moderate は形容詞で「適度な」、動詞で討論を「司会する」、口調・要求を「和らげる」。討論・パネルが目的語なら司会、tone / language / demands なら抑える、と見分けます。"
+  }
+ ]
+}

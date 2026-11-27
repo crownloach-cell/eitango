@@ -1,0 +1,5173 @@
+{
+ "schemaVersion": 1,
+ "packId": "batch4-v1",
+ "packVersion": 1,
+ "title": "第4弾：作成待ちから20語",
+ "createdAt": "2026-11-19",
+ "note": "開発担当AI（Claude）が作成・確認した教材文。人による監修・辞書照合は未実施。",
+ "words": [
+  {
+   "text": "accessible"
+  },
+  {
+   "text": "afford"
+  },
+  {
+   "text": "binding"
+  },
+  {
+   "text": "champion"
+  },
+  {
+   "text": "courtesy"
+  },
+  {
+   "text": "discretion"
+  },
+  {
+   "text": "embrace"
+  },
+  {
+   "text": "endorse"
+  },
+  {
+   "text": "exclusive"
+  },
+  {
+   "text": "exempt"
+  },
+  {
+   "text": "further"
+  },
+  {
+   "text": "incorporate"
+  },
+  {
+   "text": "liability"
+  },
+  {
+   "text": "peer"
+  },
+  {
+   "text": "redeem"
+  },
+  {
+   "text": "reimburse"
+  },
+  {
+   "text": "remotely"
+  },
+  {
+   "text": "shallow"
+  },
+  {
+   "text": "terminate"
+  },
+  {
+   "text": "waive"
+  }
+ ],
+ "senses": [
+  {
+   "id": "exclusive.only",
+   "word": "exclusive",
+   "pos": "形",
+   "gloss": "独占的な・限定の",
+   "nuance": "exclusive rights / interview",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exclusive.members",
+   "word": "exclusive",
+   "pos": "形",
+   "gloss": "会員制の・高級な",
+   "nuance": "exclusive club / neighborhood",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exclusive.of",
+   "word": "exclusive",
+   "pos": "形",
+   "gloss": "exclusive of ～：～を除いて・別で",
+   "nuance": "exclusive of tax",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "exclusive.mutual",
+   "word": "exclusive",
+   "pos": "形",
+   "gloss": "mutually exclusive：両立しない",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "courtesy.manners",
+   "word": "courtesy",
+   "pos": "名",
+   "gloss": "礼儀・思いやり",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "courtesy.free",
+   "word": "courtesy",
+   "pos": "名",
+   "gloss": "無料の（サービス）",
+   "nuance": "courtesy bus / car",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "courtesy.of",
+   "word": "courtesy",
+   "pos": "名",
+   "gloss": "courtesy of ～：～の提供・厚意による",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "terminate.end",
+   "word": "terminate",
+   "pos": "動",
+   "gloss": "（契約などを）終了させる・終わる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "terminate.dismiss",
+   "word": "terminate",
+   "pos": "動",
+   "gloss": "解雇する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "terminate.stop",
+   "word": "terminate",
+   "pos": "動",
+   "gloss": "（列車・バスが）終点に着く",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "peer.colleague",
+   "word": "peer",
+   "pos": "名",
+   "gloss": "同僚・同等の立場の人",
+   "nuance": "peer pressure",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "peer.look",
+   "word": "peer",
+   "pos": "動",
+   "gloss": "（よく見ようと）じっと見る・のぞく",
+   "nuance": "peer at / into",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "embrace.hug",
+   "word": "embrace",
+   "pos": "動",
+   "gloss": "抱きしめる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "embrace.accept",
+   "word": "embrace",
+   "pos": "動",
+   "gloss": "（考え・変化を）受け入れる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "liability.legal",
+   "word": "liability",
+   "pos": "名",
+   "gloss": "（法的）責任",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "liability.debt",
+   "word": "liability",
+   "pos": "名",
+   "gloss": "（複数形で）負債",
+   "nuance": "assets の反対",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "liability.burden",
+   "word": "liability",
+   "pos": "名",
+   "gloss": "お荷物・不利になるもの",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "champion.winner",
+   "word": "champion",
+   "pos": "名",
+   "gloss": "優勝者",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "champion.supporter",
+   "word": "champion",
+   "pos": "名",
+   "gloss": "（主義などの）擁護者",
+   "nuance": "a champion of ～",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "champion.support",
+   "word": "champion",
+   "pos": "動",
+   "gloss": "擁護する・推進する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "endorse.support",
+   "word": "endorse",
+   "pos": "動",
+   "gloss": "（公に）支持する・承認する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "endorse.advertise",
+   "word": "endorse",
+   "pos": "動",
+   "gloss": "（広告で商品を）推奨する",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "endorse.sign",
+   "word": "endorse",
+   "pos": "動",
+   "gloss": "（小切手に）裏書きする",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "further.additional",
+   "word": "further",
+   "pos": "形",
+   "gloss": "さらなる・追加の",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "further.promote",
+   "word": "further",
+   "pos": "動",
+   "gloss": "促進する・推し進める",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "further.more",
+   "word": "further",
+   "pos": "副",
+   "gloss": "さらに・それ以上",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "redeem.exchange",
+   "word": "redeem",
+   "pos": "動",
+   "gloss": "（券・ポイントを）引き換える",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "redeem.recover",
+   "word": "redeem",
+   "pos": "動",
+   "gloss": "（失敗の）埋め合わせをする・挽回する",
+   "nuance": "redeem oneself",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "accessible.reach",
+   "word": "accessible",
+   "pos": "形",
+   "gloss": "（場所に）行きやすい",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "accessible.disabled",
+   "word": "accessible",
+   "pos": "形",
+   "gloss": "（障害のある人が）利用しやすい",
+   "nuance": "wheelchair-accessible",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "accessible.understand",
+   "word": "accessible",
+   "pos": "形",
+   "gloss": "わかりやすい",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "remotely.distance",
+   "word": "remotely",
+   "pos": "副",
+   "gloss": "遠隔で・離れた場所から",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "remotely.slightly",
+   "word": "remotely",
+   "pos": "副",
+   "gloss": "（否定で）少しも・まったく",
+   "nuance": "not remotely",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "shallow.depth",
+   "word": "shallow",
+   "pos": "形",
+   "gloss": "浅い",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "shallow.superficial",
+   "word": "shallow",
+   "pos": "形",
+   "gloss": "浅はかな・表面的な",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "incorporate.include",
+   "word": "incorporate",
+   "pos": "動",
+   "gloss": "（一部として）組み込む・取り入れる",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "incorporate.company",
+   "word": "incorporate",
+   "pos": "動",
+   "gloss": "法人化する・会社組織にする",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "binding.legal",
+   "word": "binding",
+   "pos": "形",
+   "gloss": "（法的）拘束力のある",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "binding.book",
+   "word": "binding",
+   "pos": "名",
+   "gloss": "（本の）製本・装丁",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "discretion.judgment",
+   "word": "discretion",
+   "pos": "名",
+   "gloss": "裁量・自由な判断",
+   "nuance": "at one's discretion",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "discretion.care",
+   "word": "discretion",
+   "pos": "名",
+   "gloss": "慎重さ・口の堅さ",
+   "nuance": "",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "waive.fee",
+   "word": "waive",
+   "pos": "動",
+   "gloss": "（料金・権利を）免除する・放棄する",
+   "nuance": "",
+   "confusables": [
+    "exempt"
+   ],
+   "helper": false
+  },
+  {
+   "id": "exempt.free",
+   "word": "exempt",
+   "pos": "形",
+   "gloss": "（義務を）免除された",
+   "nuance": "be exempt from ～",
+   "confusables": [
+    "waive"
+   ],
+   "helper": false
+  },
+  {
+   "id": "reimburse.pay",
+   "word": "reimburse",
+   "pos": "動",
+   "gloss": "（立て替えた費用を）払い戻す",
+   "nuance": "",
+   "confusables": [
+    "refund",
+    "repay"
+   ],
+   "helper": false
+  },
+  {
+   "id": "afford.money",
+   "word": "afford",
+   "pos": "動",
+   "gloss": "（お金・時間の）余裕がある",
+   "nuance": "can't afford",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "afford.provide",
+   "word": "afford",
+   "pos": "動",
+   "gloss": "（眺め・機会を）与える・提供する",
+   "nuance": "改まった言い方",
+   "confusables": [],
+   "helper": false
+  },
+  {
+   "id": "more.m",
+   "word": "more",
+   "pos": "",
+   "gloss": "もっと",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "additional.a",
+   "word": "additional",
+   "pos": "",
+   "gloss": "追加の",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "promote.p",
+   "word": "promote",
+   "pos": "",
+   "gloss": "促進する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "exchange.e",
+   "word": "exchange",
+   "pos": "",
+   "gloss": "交換する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "use.u",
+   "word": "use",
+   "pos": "",
+   "gloss": "使う",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "recover.r",
+   "word": "recover",
+   "pos": "",
+   "gloss": "取り戻す",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "available.a",
+   "word": "available",
+   "pos": "",
+   "gloss": "利用できる",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "convenient.c",
+   "word": "convenient",
+   "pos": "",
+   "gloss": "便利な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "simple.s",
+   "word": "simple",
+   "pos": "",
+   "gloss": "簡単な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "online.o",
+   "word": "online",
+   "pos": "",
+   "gloss": "オンラインで",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "distantly.d",
+   "word": "distantly",
+   "pos": "",
+   "gloss": "遠くに",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "slightly.s",
+   "word": "slightly",
+   "pos": "",
+   "gloss": "わずかに",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "low.l",
+   "word": "low",
+   "pos": "",
+   "gloss": "低い",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "thin.t",
+   "word": "thin",
+   "pos": "",
+   "gloss": "薄い",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "include.i",
+   "word": "include",
+   "pos": "",
+   "gloss": "含む",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "add.a",
+   "word": "add",
+   "pos": "",
+   "gloss": "加える",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "register.r",
+   "word": "register",
+   "pos": "",
+   "gloss": "登録する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "valid.v",
+   "word": "valid",
+   "pos": "",
+   "gloss": "有効な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "cover.c",
+   "word": "cover",
+   "pos": "",
+   "gloss": "表紙",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "final.f",
+   "word": "final",
+   "pos": "",
+   "gloss": "最終の",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "decision.d",
+   "word": "decision",
+   "pos": "",
+   "gloss": "決定",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "care.c",
+   "word": "care",
+   "pos": "",
+   "gloss": "注意",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "choice.c",
+   "word": "choice",
+   "pos": "",
+   "gloss": "選択",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "deduct.d",
+   "word": "deduct",
+   "pos": "",
+   "gloss": "差し引く",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "refund.r",
+   "word": "refund",
+   "pos": "",
+   "gloss": "返金する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "repay.r",
+   "word": "repay",
+   "pos": "",
+   "gloss": "返済する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "inclusive.i",
+   "word": "inclusive",
+   "pos": "",
+   "gloss": "含んだ",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "expensive.e",
+   "word": "expensive",
+   "pos": "",
+   "gloss": "高価な",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "allow.a",
+   "word": "allow",
+   "pos": "",
+   "gloss": "許す",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "offer.o",
+   "word": "offer",
+   "pos": "",
+   "gloss": "提供する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "approve.a",
+   "word": "approve",
+   "pos": "",
+   "gloss": "承認する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "sign.s",
+   "word": "sign",
+   "pos": "",
+   "gloss": "署名する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "cancel.c",
+   "word": "cancel",
+   "pos": "",
+   "gloss": "取り消す",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "postpone.p",
+   "word": "postpone",
+   "pos": "",
+   "gloss": "延期する",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "colleague.c",
+   "word": "colleague",
+   "pos": "",
+   "gloss": "同僚",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "client.c",
+   "word": "client",
+   "pos": "",
+   "gloss": "顧客",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "responsibility.r",
+   "word": "responsibility",
+   "pos": "",
+   "gloss": "責任・務め",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  },
+  {
+   "id": "asset.a",
+   "word": "asset",
+   "pos": "",
+   "gloss": "財産・強み",
+   "nuance": "",
+   "confusables": [],
+   "helper": true
+  }
+ ],
+ "contexts": [
+  {
+   "id": "c4-further-1.c0",
+   "senseId": "further.additional",
+   "en": "For further information, please visit our website.",
+   "ja": "詳しくは当社ウェブサイトをご覧ください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-further-1.c1",
+   "senseId": "further.promote",
+   "en": "Our goal is to further cooperation between the two cities.",
+   "ja": "目標は2都市間の協力を推し進めることだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-further-1.c2",
+   "senseId": "further.more",
+   "en": "We cannot discuss the matter any further today.",
+   "ja": "今日はこれ以上その件を話し合えない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-redeem-1.c0",
+   "senseId": "redeem.exchange",
+   "en": "You can redeem this voucher at any of our stores.",
+   "ja": "このクーポンは全店舗で引き換えられます。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-redeem-1.c1",
+   "senseId": "redeem.recover",
+   "en": "He worked hard to redeem himself after the mistake.",
+   "ja": "彼はミスの後、名誉を挽回しようと懸命に働いた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-redeem-1.c2",
+   "senseId": "redeem.exchange",
+   "en": "Customers can redeem their points for free coffee.",
+   "ja": "客はポイントを無料のコーヒーと交換できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-accessible-1.c0",
+   "senseId": "accessible.disabled",
+   "en": "The museum is fully accessible to wheelchair users.",
+   "ja": "その博物館は車いすの人も完全に利用できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-accessible-1.c1",
+   "senseId": "accessible.reach",
+   "en": "The hotel is easily accessible by train from the airport.",
+   "ja": "そのホテルは空港から電車で簡単に行ける。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-accessible-1.c2",
+   "senseId": "accessible.understand",
+   "en": "The book explains science in an accessible way for young readers.",
+   "ja": "その本は若い読者にわかりやすく科学を説明している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-remotely-1.c0",
+   "senseId": "remotely.distance",
+   "en": "Many employees now work remotely from home.",
+   "ja": "今では多くの社員が自宅からリモートで働いている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-remotely-1.c1",
+   "senseId": "remotely.distance",
+   "en": "The air conditioner can be controlled remotely using an app.",
+   "ja": "エアコンはアプリで遠隔操作できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-remotely-1.c2",
+   "senseId": "remotely.slightly",
+   "en": "I'm not remotely interested in moving to Tokyo.",
+   "ja": "東京に引っ越すことにはまったく興味がない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-shallow-1.c0",
+   "senseId": "shallow.depth",
+   "en": "The water is shallow here, so children can play safely.",
+   "ja": "ここは水が浅いので、子どもが安全に遊べる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-shallow-1.c1",
+   "senseId": "shallow.superficial",
+   "en": "His analysis was too shallow to be useful.",
+   "ja": "彼の分析は表面的すぎて役に立たなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-shallow-1.c2",
+   "senseId": "shallow.depth",
+   "en": "Plant the seeds in a shallow hole.",
+   "ja": "浅い穴に種をまきなさい。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-incorporate-1.c0",
+   "senseId": "incorporate.include",
+   "en": "We will incorporate your suggestions into the final design.",
+   "ja": "皆さんの提案を最終デザインに取り入れます。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-incorporate-1.c1",
+   "senseId": "incorporate.company",
+   "en": "They plan to incorporate the business next year.",
+   "ja": "彼らは来年その事業を法人化する予定だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-incorporate-1.c2",
+   "senseId": "incorporate.include",
+   "en": "The new phone will incorporate a faster chip.",
+   "ja": "新しい電話はより高速なチップを組み込む。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-binding-1.c0",
+   "senseId": "binding.legal",
+   "en": "The contract is legally binding once both sides sign it.",
+   "ja": "双方が署名すれば、契約は法的拘束力を持つ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-binding-1.c1",
+   "senseId": "binding.legal",
+   "en": "Both parties agreed that the decision would be binding.",
+   "ja": "両当事者はその決定に拘束力があることに合意した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-binding-1.c2",
+   "senseId": "binding.book",
+   "en": "The book's binding came apart after years of use.",
+   "ja": "長年使ったので本の製本がばらばらになった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-discretion-1.c0",
+   "senseId": "discretion.judgment",
+   "en": "Bonuses are paid at the manager's discretion.",
+   "ja": "賞与はマネージャーの裁量で支払われる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-discretion-1.c1",
+   "senseId": "discretion.care",
+   "en": "Please use discretion when discussing client information.",
+   "ja": "顧客情報を話すときは慎重にしてください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "c4-discretion-1.c2",
+   "senseId": "discretion.judgment",
+   "en": "You may leave early at your own discretion.",
+   "ja": "自分の判断で早退してかまいません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-waive-1.c0",
+   "senseId": "waive.fee",
+   "en": "The bank agreed to waive the late fee this time.",
+   "ja": "銀行は今回は延滞料を免除することに同意した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-waive-1.c1",
+   "senseId": "exempt.free",
+   "en": "Small businesses are exempt from this tax.",
+   "ja": "小規模事業者はこの税を免除されている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-waive-1.c2",
+   "senseId": "deduct.d",
+   "en": "The company will deduct tax from your salary.",
+   "ja": "会社は給与から税金を差し引く。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-reimburse-1.c0",
+   "senseId": "reimburse.pay",
+   "en": "The company will reimburse you for travel expenses.",
+   "ja": "会社は旅費を立て替え分として払い戻します。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-reimburse-1.c1",
+   "senseId": "refund.r",
+   "en": "The store will refund your money if you are not satisfied.",
+   "ja": "ご満足いただけなければ返金いたします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-reimburse-1.c2",
+   "senseId": "repay.r",
+   "en": "I'll repay the loan within five years.",
+   "ja": "ローンを5年以内に返済します。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-exclusive-1.c0",
+   "senseId": "exclusive.only",
+   "en": "The magazine got an exclusive interview with the CEO.",
+   "ja": "その雑誌はCEOへの独占インタビューを取った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-exclusive-1.c1",
+   "senseId": "inclusive.i",
+   "en": "The price is inclusive of tax.",
+   "ja": "価格は税込みです。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-exclusive-1.c2",
+   "senseId": "expensive.e",
+   "en": "The hotel is too expensive for us.",
+   "ja": "そのホテルは私たちには高すぎる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-afford-1.c0",
+   "senseId": "afford.money",
+   "en": "We can't afford a new car right now.",
+   "ja": "今は新車を買う余裕がない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-afford-1.c1",
+   "senseId": "allow.a",
+   "en": "My parents won't allow me to stay out late.",
+   "ja": "両親は私が夜遅くまで出歩くのを許さない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-afford-1.c2",
+   "senseId": "offer.o",
+   "en": "The hotel can offer guests a free breakfast.",
+   "ja": "そのホテルは宿泊客に無料の朝食を提供できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-endorse-1.c0",
+   "senseId": "endorse.advertise",
+   "en": "The famous athlete agreed to endorse the sports drink in TV ads.",
+   "ja": "その有名選手はテレビ広告でスポーツドリンクを推奨することに同意した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-endorse-1.c1",
+   "senseId": "approve.a",
+   "en": "The board must approve the budget before spending begins.",
+   "ja": "支出開始前に取締役会が予算を承認しなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-endorse-1.c2",
+   "senseId": "sign.s",
+   "en": "Please sign your name on the last page.",
+   "ja": "最後のページに署名してください。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-terminate-1.c0",
+   "senseId": "terminate.end",
+   "en": "The landlord can terminate the lease with 30 days' notice.",
+   "ja": "家主は30日前の通知で賃貸契約を終了できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-terminate-1.c1",
+   "senseId": "postpone.p",
+   "en": "We had to postpone the meeting until next week.",
+   "ja": "会議を来週に延期しなければならなかった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-terminate-1.c2",
+   "senseId": "cancel.c",
+   "en": "Please cancel my order; I don't need it anymore.",
+   "ja": "注文を取り消してください。もう必要ありません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-peer-1.c0",
+   "senseId": "peer.colleague",
+   "en": "Teenagers often feel pressure from their peers.",
+   "ja": "10代はよく仲間からの圧力を感じる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-peer-1.c1",
+   "senseId": "colleague.c",
+   "en": "She discussed the problem with her colleagues at work.",
+   "ja": "彼女は職場の同僚とその問題を話し合った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-peer-1.c2",
+   "senseId": "client.c",
+   "en": "Most of our clients are small businesses.",
+   "ja": "当社の顧客の多くは中小企業だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-liability-1.c0",
+   "senseId": "liability.legal",
+   "en": "The company denied liability for the accident.",
+   "ja": "会社は事故の法的責任を否定した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-liability-1.c1",
+   "senseId": "responsibility.r",
+   "en": "Taking care of the dog is your responsibility.",
+   "ja": "犬の世話はあなたの務めだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "s4-liability-1.c2",
+   "senseId": "asset.a",
+   "en": "Our employees are our greatest asset.",
+   "ja": "社員は当社の最大の財産だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-courtesy-1.a",
+   "senseId": "courtesy.free",
+   "en": "We have a courtesy shuttle that leaves every hour.",
+   "ja": "1時間ごとに無料送迎バスが出ています。",
+   "scene": "ホテルのフロントで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-courtesy-1.c",
+   "senseId": "courtesy.manners",
+   "en": "Thank you for your courtesy and patience.",
+   "ja": "ご丁寧なご対応とご辛抱に感謝します。",
+   "scene": "ホテルのフロントで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-redeem-1.a",
+   "senseId": "redeem.exchange",
+   "en": "Sure, you can redeem it today.",
+   "ja": "はい、本日お使いいただけます。",
+   "scene": "カフェのレジで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-redeem-1.c",
+   "senseId": "redeem.recover",
+   "en": "He redeemed himself with a great second half.",
+   "ja": "彼は後半の活躍で名誉を挽回した。",
+   "scene": "カフェのレジで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-accessible-1.a",
+   "senseId": "accessible.disabled",
+   "en": "Yes, the whole building is wheelchair accessible.",
+   "ja": "はい、建物全体が車いすで利用できます。",
+   "scene": "劇場への電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-accessible-1.c",
+   "senseId": "accessible.understand",
+   "en": "The lecture was accessible even to beginners.",
+   "ja": "その講義は初心者にもわかりやすかった。",
+   "scene": "劇場への電話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-embrace-1.a",
+   "senseId": "embrace.accept",
+   "en": "Some staff don't like it, but we need to embrace the change.",
+   "ja": "嫌がる人もいるけど、変化を受け入れないとね。",
+   "scene": "社内の打ち合わせで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-embrace-1.c",
+   "senseId": "embrace.hug",
+   "en": "She embraced her son at the airport.",
+   "ja": "彼女は空港で息子を抱きしめた。",
+   "scene": "社内の打ち合わせで。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-further-1.a",
+   "senseId": "further.additional",
+   "en": "Thank you. Does anyone have any further questions?",
+   "ja": "ありがとうございました。ほかにご質問はありますか。",
+   "scene": "社内発表の質疑応答。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-further-1.c",
+   "senseId": "further.promote",
+   "en": "We hope this project will further our goals.",
+   "ja": "このプロジェクトが目標の推進につながることを願う。",
+   "scene": "社内発表の質疑応答。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-discretion-1.a",
+   "senseId": "discretion.judgment",
+   "en": "That's at your team leader's discretion, so please ask her.",
+   "ja": "それはチームリーダーの裁量だから、彼女に聞いて。",
+   "scene": "新入社員が上司に質問する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-discretion-1.c",
+   "senseId": "discretion.care",
+   "en": "Please handle this matter with discretion.",
+   "ja": "この件は慎重に（内密に）扱ってください。",
+   "scene": "新入社員が上司に質問する。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-terminate-1.a",
+   "senseId": "terminate.end",
+   "en": "Then you'll need to terminate your lease. We need 30 days' notice.",
+   "ja": "では賃貸契約の解約が必要です。30日前の通知が必要です。",
+   "scene": "賃貸の入居者と不動産会社。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-terminate-1.c",
+   "senseId": "terminate.stop",
+   "en": "This train terminates at Tokyo Station.",
+   "ja": "この電車は東京駅止まりです。",
+   "scene": "賃貸の入居者と不動産会社。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-afford-1.a",
+   "senseId": "afford.money",
+   "en": "I'd like to, but I can't afford it right now.",
+   "ja": "買いたいけど、今は余裕がないんだ。",
+   "scene": "友人同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "d4-afford-1.c",
+   "senseId": "afford.provide",
+   "en": "The hill affords a great view of the city.",
+   "ja": "その丘からは街がよく見渡せる。",
+   "scene": "友人同士の会話。",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.a",
+   "senseId": "exclusive.only",
+   "en": "The magazine got an exclusive interview with the CEO.",
+   "ja": "その雑誌はCEOへの独占インタビューを取った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.b",
+   "senseId": "exclusive.members",
+   "en": "They live in an exclusive neighborhood near the park.",
+   "ja": "彼らは公園近くの高級住宅街に住んでいる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.c",
+   "senseId": "exclusive.of",
+   "en": "The price is 5,000 yen, exclusive of tax.",
+   "ja": "価格は税別で5,000円だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.d",
+   "senseId": "exclusive.members",
+   "en": "Members get access to an exclusive lounge.",
+   "ja": "会員は会員専用ラウンジを使える。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.e",
+   "senseId": "exclusive.only",
+   "en": "We have exclusive rights to sell the product in Japan.",
+   "ja": "当社は日本でその製品の独占販売権を持つ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.f",
+   "senseId": "exclusive.members",
+   "en": "This exclusive club accepts only 50 new members a year.",
+   "ja": "この会員制クラブは年に50人しか新会員を受け入れない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.g",
+   "senseId": "exclusive.of",
+   "en": "The room rate is exclusive of breakfast.",
+   "ja": "室料に朝食は含まれていない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.h",
+   "senseId": "exclusive.mutual",
+   "en": "The two options are not mutually exclusive.",
+   "ja": "2つの選択肢は両立しないわけではない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.i",
+   "senseId": "exclusive.only",
+   "en": "This deal is exclusive to online customers.",
+   "ja": "この特価はオンラインのお客様限定だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-exclusive-1.j",
+   "senseId": "exclusive.members",
+   "en": "She stayed at an exclusive resort.",
+   "ja": "彼女は高級リゾートに泊まった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.k",
+   "senseId": "courtesy.free",
+   "en": "A courtesy car is provided while yours is being repaired.",
+   "ja": "修理中は無料の代車をお貸しします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.l",
+   "senseId": "courtesy.free",
+   "en": "The hotel offers a courtesy bus to the station.",
+   "ja": "ホテルは駅への無料バスを出している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.m",
+   "senseId": "courtesy.of",
+   "en": "Photo courtesy of the city tourism office.",
+   "ja": "写真提供：市観光課。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.n",
+   "senseId": "courtesy.manners",
+   "en": "Please show courtesy to other passengers.",
+   "ja": "ほかの乗客への思いやりをお願いします。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.o",
+   "senseId": "courtesy.of",
+   "en": "Lunch is courtesy of the organizers.",
+   "ja": "昼食は主催者の提供です。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.p",
+   "senseId": "courtesy.manners",
+   "en": "It's common courtesy to reply to emails.",
+   "ja": "メールに返信するのは当然の礼儀だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-courtesy-1.q",
+   "senseId": "courtesy.of",
+   "en": "The flowers were courtesy of our sponsor.",
+   "ja": "花はスポンサーの厚意によるものだった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.A",
+   "senseId": "terminate.end",
+   "en": "Either party may terminate the contract with 60 days' notice.",
+   "ja": "どちらの当事者も60日前の通知で契約を終了できる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.B",
+   "senseId": "terminate.dismiss",
+   "en": "The company terminated two employees for misconduct.",
+   "ja": "会社は不正行為で2人の社員を解雇した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.C",
+   "senseId": "terminate.stop",
+   "en": "The bus terminates at the airport.",
+   "ja": "そのバスは空港が終点だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.D",
+   "senseId": "terminate.end",
+   "en": "We decided to terminate the agreement early.",
+   "ja": "合意を早期に終了することに決めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.E",
+   "senseId": "terminate.stop",
+   "en": "This train terminates at Shinjuku.",
+   "ja": "この電車は新宿止まりだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.F",
+   "senseId": "terminate.dismiss",
+   "en": "He was terminated after only three months.",
+   "ja": "彼はたった3か月で解雇された。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-terminate-1.H",
+   "senseId": "terminate.end",
+   "en": "The subscription will terminate automatically in March.",
+   "ja": "定期購読は3月に自動的に終了する。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.a",
+   "senseId": "peer.colleague",
+   "en": "Her peers voted her the best manager of the year.",
+   "ja": "同僚たちは彼女をその年の最優秀マネージャーに選んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.b",
+   "senseId": "peer.look",
+   "en": "We peered into the dark room.",
+   "ja": "私たちは暗い部屋の中をのぞき込んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.c",
+   "senseId": "peer.colleague",
+   "en": "Doctors' work is checked by their peers.",
+   "ja": "医師の仕事は同業者によって確認される。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.d",
+   "senseId": "peer.look",
+   "en": "She peered through the window to see who was there.",
+   "ja": "彼女は誰がいるのか窓越しにじっと見た。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.e",
+   "senseId": "peer.colleague",
+   "en": "Students learn a lot from their peers.",
+   "ja": "学生は仲間から多くを学ぶ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.f",
+   "senseId": "peer.look",
+   "en": "He peered at the small print on the contract.",
+   "ja": "彼は契約書の小さな文字に目を凝らした。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.g",
+   "senseId": "peer.colleague",
+   "en": "Teens often feel peer pressure.",
+   "ja": "10代はよく同調圧力を感じる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.h",
+   "senseId": "peer.look",
+   "en": "The cat peered out from under the bed.",
+   "ja": "猫がベッドの下からのぞいた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.i",
+   "senseId": "peer.colleague",
+   "en": "She is respected by her peers in the industry.",
+   "ja": "彼女は業界の同業者から尊敬されている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-peer-1.j",
+   "senseId": "peer.look",
+   "en": "I peered over his shoulder at the screen.",
+   "ja": "私は彼の肩越しに画面をのぞき込んだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.k",
+   "senseId": "embrace.accept",
+   "en": "Our company embraces new technology quickly.",
+   "ja": "当社は新技術をすぐに取り入れる。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.l",
+   "senseId": "embrace.hug",
+   "en": "The mother embraced her son at the airport.",
+   "ja": "母親は空港で息子を抱きしめた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.m",
+   "senseId": "embrace.accept",
+   "en": "Many customers have embraced online shopping.",
+   "ja": "多くの客がネット通販を受け入れている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.n",
+   "senseId": "embrace.hug",
+   "en": "The two friends embraced and said goodbye.",
+   "ja": "2人の友人は抱き合って別れを告げた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.o",
+   "senseId": "embrace.hug",
+   "en": "He embraced his daughter after the game.",
+   "ja": "彼は試合後に娘を抱きしめた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.p",
+   "senseId": "embrace.accept",
+   "en": "We should embrace change, not fear it.",
+   "ja": "変化を恐れず受け入れるべきだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-embrace-1.q",
+   "senseId": "embrace.hug",
+   "en": "The old couple embraced warmly.",
+   "ja": "老夫婦は温かく抱き合った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.a",
+   "senseId": "liability.legal",
+   "en": "The company accepted liability for the accident.",
+   "ja": "会社は事故の責任を認めた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.b",
+   "senseId": "liability.legal",
+   "en": "Without insurance, you may face legal liability.",
+   "ja": "保険がないと法的責任を負うかもしれない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.c",
+   "senseId": "liability.burden",
+   "en": "The old factory is now a liability, not an asset.",
+   "ja": "古い工場は今や財産ではなくお荷物だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.d",
+   "senseId": "liability.debt",
+   "en": "The bank reported total liabilities of $2 billion.",
+   "ja": "銀行は総額20億ドルの負債を報告した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.e",
+   "senseId": "liability.debt",
+   "en": "Our liabilities now exceed our assets.",
+   "ja": "当社の負債は今や資産を上回っている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.f",
+   "senseId": "liability.burden",
+   "en": "His poor attitude has become a liability to the team.",
+   "ja": "彼の態度の悪さはチームのお荷物になっている。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.g",
+   "senseId": "liability.legal",
+   "en": "We accept no liability for lost items.",
+   "ja": "紛失物について当方は一切責任を負いません。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.h",
+   "senseId": "liability.debt",
+   "en": "Short-term liabilities must be paid within a year.",
+   "ja": "短期負債は1年以内に支払わなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.i",
+   "senseId": "liability.burden",
+   "en": "In bad weather, the old car is a real liability.",
+   "ja": "悪天候だと、その古い車は本当に足手まといだ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-liability-1.j",
+   "senseId": "liability.legal",
+   "en": "The airline's liability for lost bags is limited.",
+   "ja": "紛失手荷物に対する航空会社の責任には上限がある。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.k",
+   "senseId": "champion.support",
+   "en": "She championed the idea of a four-day week.",
+   "ja": "彼女は週4日勤務の考えを推進した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.l",
+   "senseId": "champion.winner",
+   "en": "The champions celebrated with their fans.",
+   "ja": "優勝チームはファンと祝った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.m",
+   "senseId": "champion.supporter",
+   "en": "She is a champion of environmental responsibility.",
+   "ja": "彼女は環境責任の擁護者だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.n",
+   "senseId": "champion.support",
+   "en": "The mayor has championed the new bike lanes.",
+   "ja": "市長は新しい自転車レーンを推進してきた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.o",
+   "senseId": "champion.winner",
+   "en": "She became the national tennis champion at 19.",
+   "ja": "彼女は19歳でテニスの全国チャンピオンになった。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.p",
+   "senseId": "champion.supporter",
+   "en": "He is a champion of workers' rights.",
+   "ja": "彼は労働者の権利の擁護者だ。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-champion-1.q",
+   "senseId": "champion.winner",
+   "en": "The defending champion lost in the first round.",
+   "ja": "前回優勝者は1回戦で敗れた。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.A",
+   "senseId": "endorse.advertise",
+   "en": "The athlete was paid to endorse the shoes.",
+   "ja": "その選手はそのシューズを宣伝する報酬を受け取った。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.B",
+   "senseId": "endorse.sign",
+   "en": "You must endorse the back of the check.",
+   "ja": "小切手の裏に裏書きしなければならない。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.C",
+   "senseId": "endorse.support",
+   "en": "The committee endorsed the new safety plan.",
+   "ja": "委員会は新しい安全計画を承認した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.D",
+   "senseId": "endorse.support",
+   "en": "Most members endorsed her proposal.",
+   "ja": "ほとんどの会員が彼女の提案を支持した。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.E",
+   "senseId": "endorse.advertise",
+   "en": "Several stars endorse the new phone in TV ads.",
+   "ja": "何人ものスターがテレビ広告で新しい電話を推奨している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.F",
+   "senseId": "endorse.advertise",
+   "en": "A famous actor endorses this brand of coffee.",
+   "ja": "有名俳優がこのコーヒーのブランドを宣伝している。",
+   "scene": "",
+   "difficulty": 2
+  },
+  {
+   "id": "r4-endorse-1.H",
+   "senseId": "endorse.sign",
+   "en": "Please endorse the check before depositing it.",
+   "ja": "預け入れる前に小切手に裏書きしてください。",
+   "scene": "",
+   "difficulty": 2
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "c4-further-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "further"
+   ],
+   "senseIds": [
+    "further.additional",
+    "further.more",
+    "further.promote"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-further-1.c0",
+    "c4-further-1.c1",
+    "c4-further-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "For ___ information, please visit our website.",
+     "senseId": "further.additional",
+     "contextId": "c4-further-1.c0",
+     "ja": "詳しくは当社ウェブサイトをご覧ください。",
+     "meaning": "さらなる・追加の"
+    },
+    {
+     "text": "Our goal is to ___ cooperation between the two cities.",
+     "senseId": "further.promote",
+     "contextId": "c4-further-1.c1",
+     "ja": "目標は2都市間の協力を推し進めることだ。",
+     "meaning": "促進する"
+    },
+    {
+     "text": "We cannot discuss the matter any ___ today.",
+     "senseId": "further.more",
+     "contextId": "c4-further-1.c2",
+     "ja": "今日はこれ以上その件を話し合えない。",
+     "meaning": "それ以上"
+    }
+   ],
+   "options": [
+    "further",
+    "more",
+    "additional",
+    "promote"
+   ],
+   "answers": [
+    "further"
+   ],
+   "distractorNotes": {
+    "more": "1・3文目には入るが、to more cooperation（動詞の位置）は不可。",
+    "additional": "1文目には入るが、any additional today は不可。",
+    "promote": "2文目には入るが、For promote information は不可。"
+   },
+   "hints": [
+    "2文目は to の後の動詞です。"
+   ],
+   "explanation": "further は形容詞「さらなる」（further information / questions）、副詞「それ以上」、動詞「促進する」（further cooperation）。リスト2の例文 further clarification は形容詞です。"
+  },
+  {
+   "id": "c4-redeem-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "redeem"
+   ],
+   "senseIds": [
+    "redeem.exchange",
+    "redeem.recover"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-redeem-1.c0",
+    "c4-redeem-1.c1",
+    "c4-redeem-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "You can ___ this voucher at any of our stores.",
+     "senseId": "redeem.exchange",
+     "contextId": "c4-redeem-1.c0",
+     "ja": "このクーポンは全店舗で引き換えられます。",
+     "meaning": "引き換える"
+    },
+    {
+     "text": "He worked hard to ___ himself after the mistake.",
+     "senseId": "redeem.recover",
+     "contextId": "c4-redeem-1.c1",
+     "ja": "彼はミスの後、名誉を挽回しようと懸命に働いた。",
+     "meaning": "挽回する"
+    },
+    {
+     "text": "Customers can ___ their points for free coffee.",
+     "senseId": "redeem.exchange",
+     "contextId": "c4-redeem-1.c2",
+     "ja": "客はポイントを無料のコーヒーと交換できる。",
+     "meaning": "引き換える"
+    }
+   ],
+   "options": [
+    "redeem",
+    "exchange",
+    "use",
+    "recover"
+   ],
+   "answers": [
+    "redeem"
+   ],
+   "distractorNotes": {
+    "exchange": "1・3文目には入るが、exchange himself は不可。",
+    "use": "1文目には入るが、use himself は意味が通らない。",
+    "recover": "2文目（立ち直る）には入り得るが、recover this voucher は不可。"
+   },
+   "hints": [
+    "2文目は oneself を目的語にとる形です。"
+   ],
+   "explanation": "redeem は券・ポイントなら「引き換える」（redeem a voucher）、redeem oneself で「（失敗の）埋め合わせをする・名誉を挽回する」。"
+  },
+  {
+   "id": "c4-accessible-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "accessible"
+   ],
+   "senseIds": [
+    "accessible.disabled",
+    "accessible.reach",
+    "accessible.understand"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-accessible-1.c0",
+    "c4-accessible-1.c1",
+    "c4-accessible-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The museum is fully ___ to wheelchair users.",
+     "senseId": "accessible.disabled",
+     "contextId": "c4-accessible-1.c0",
+     "ja": "その博物館は車いすの人も完全に利用できる。",
+     "meaning": "利用しやすい"
+    },
+    {
+     "text": "The hotel is easily ___ by train from the airport.",
+     "senseId": "accessible.reach",
+     "contextId": "c4-accessible-1.c1",
+     "ja": "そのホテルは空港から電車で簡単に行ける。",
+     "meaning": "行きやすい"
+    },
+    {
+     "text": "The book explains science in an ___ way for young readers.",
+     "senseId": "accessible.understand",
+     "contextId": "c4-accessible-1.c2",
+     "ja": "その本は若い読者にわかりやすく科学を説明している。",
+     "meaning": "わかりやすい"
+    }
+   ],
+   "options": [
+    "accessible",
+    "available",
+    "convenient",
+    "simple"
+   ],
+   "answers": [
+    "accessible"
+   ],
+   "distractorNotes": {
+    "available": "1文目には入り得るが、easily available by train は不自然。",
+    "convenient": "easily convenient by train は不可。",
+    "simple": "冠詞 an に合わず、fully simple to wheelchair users も不可。"
+   },
+   "hints": [
+    "3文目の冠詞 an にも注目。"
+   ],
+   "explanation": "accessible は access（近づく・利用する）できる、が核で、場所なら「行きやすい」、設備なら「（障害のある人も）利用しやすい」、説明なら「わかりやすい」。"
+  },
+  {
+   "id": "c4-remotely-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "remotely"
+   ],
+   "senseIds": [
+    "remotely.distance",
+    "remotely.slightly"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-remotely-1.c0",
+    "c4-remotely-1.c1",
+    "c4-remotely-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "Many employees now work ___ from home.",
+     "senseId": "remotely.distance",
+     "contextId": "c4-remotely-1.c0",
+     "ja": "今では多くの社員が自宅からリモートで働いている。",
+     "meaning": "遠隔で"
+    },
+    {
+     "text": "The air conditioner can be controlled ___ using an app.",
+     "senseId": "remotely.distance",
+     "contextId": "c4-remotely-1.c1",
+     "ja": "エアコンはアプリで遠隔操作できる。",
+     "meaning": "遠隔で"
+    },
+    {
+     "text": "I'm not ___ interested in moving to Tokyo.",
+     "senseId": "remotely.slightly",
+     "contextId": "c4-remotely-1.c2",
+     "ja": "東京に引っ越すことにはまったく興味がない。",
+     "meaning": "少しも（～ない）"
+    }
+   ],
+   "options": [
+    "remotely",
+    "online",
+    "distantly",
+    "slightly"
+   ],
+   "answers": [
+    "remotely"
+   ],
+   "distractorNotes": {
+    "online": "1・2文目には入るが、not online interested は不可。",
+    "distantly": "distantly は「（親戚関係が）遠く」の意味で、1・2文目に合わない。",
+    "slightly": "3文目には入り得るが、work slightly from home は意味が通らない。"
+   },
+   "hints": [
+    "3文目は not と組んで強く否定します。"
+   ],
+   "explanation": "remotely は「遠隔で」（work remotely）のほか、not remotely ＋形容詞で「少しも～ない」。リスト2のメモ「ほとんどない」はこの用法です。"
+  },
+  {
+   "id": "c4-shallow-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "shallow"
+   ],
+   "senseIds": [
+    "shallow.depth",
+    "shallow.superficial"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-shallow-1.c0",
+    "c4-shallow-1.c1",
+    "c4-shallow-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The water is ___ here, so children can play safely.",
+     "senseId": "shallow.depth",
+     "contextId": "c4-shallow-1.c0",
+     "ja": "ここは水が浅いので、子どもが安全に遊べる。",
+     "meaning": "浅い"
+    },
+    {
+     "text": "His analysis was too ___ to be useful.",
+     "senseId": "shallow.superficial",
+     "contextId": "c4-shallow-1.c1",
+     "ja": "彼の分析は表面的すぎて役に立たなかった。",
+     "meaning": "表面的な"
+    },
+    {
+     "text": "Plant the seeds in a ___ hole.",
+     "senseId": "shallow.depth",
+     "contextId": "c4-shallow-1.c2",
+     "ja": "浅い穴に種をまきなさい。",
+     "meaning": "浅い"
+    }
+   ],
+   "options": [
+    "shallow",
+    "low",
+    "simple",
+    "thin"
+   ],
+   "answers": [
+    "shallow"
+   ],
+   "distractorNotes": {
+    "low": "1文目には入り得るが、a low hole は不自然。",
+    "simple": "1文目 The water is simple は不可。",
+    "thin": "2文目には入り得るが、The water is thin は意味が違う。"
+   },
+   "hints": [
+    "水深と考えの深さの両方に使える語です。"
+   ],
+   "explanation": "shallow は水・穴が「浅い」、考え・分析が「浅はかな・表面的な」。反対は deep です。"
+  },
+  {
+   "id": "c4-incorporate-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "incorporate"
+   ],
+   "senseIds": [
+    "incorporate.company",
+    "incorporate.include"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-incorporate-1.c0",
+    "c4-incorporate-1.c1",
+    "c4-incorporate-1.c2"
+   ],
+   "difficulty": 2,
+   "sentences": [
+    {
+     "text": "We will ___ your suggestions into the final design.",
+     "senseId": "incorporate.include",
+     "contextId": "c4-incorporate-1.c0",
+     "ja": "皆さんの提案を最終デザインに取り入れます。",
+     "meaning": "取り入れる"
+    },
+    {
+     "text": "They plan to ___ the business next year.",
+     "senseId": "incorporate.company",
+     "contextId": "c4-incorporate-1.c1",
+     "ja": "彼らは来年その事業を法人化する予定だ。",
+     "meaning": "法人化する"
+    },
+    {
+     "text": "The new phone will ___ a faster chip.",
+     "senseId": "incorporate.include",
+     "contextId": "c4-incorporate-1.c2",
+     "ja": "新しい電話はより高速なチップを組み込む。",
+     "meaning": "組み込む"
+    }
+   ],
+   "options": [
+    "incorporate",
+    "include",
+    "add",
+    "register"
+   ],
+   "answers": [
+    "incorporate"
+   ],
+   "distractorNotes": {
+    "include": "3文目には入るが、include ～ into（中へ）や include the business（法人化）は不可。",
+    "add": "1文目には入り得るが、add the business は意味が通らない。",
+    "register": "2文目には入り得るが、register your suggestions into は不可。"
+   },
+   "hints": [
+    "1文目は into と組みます。"
+   ],
+   "explanation": "incorporate は「体（corpus）の中に入れる」が核で、「（一部として）取り入れる」と「法人化する」（Inc.＝Incorporated）。リスト1のメモ「組み込む」の意味です。"
+  },
+  {
+   "id": "c4-binding-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "binding"
+   ],
+   "senseIds": [
+    "binding.book",
+    "binding.legal"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-binding-1.c0",
+    "c4-binding-1.c1",
+    "c4-binding-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "The contract is legally ___ once both sides sign it.",
+     "senseId": "binding.legal",
+     "contextId": "c4-binding-1.c0",
+     "ja": "双方が署名すれば、契約は法的拘束力を持つ。",
+     "meaning": "拘束力のある"
+    },
+    {
+     "text": "Both parties agreed that the decision would be ___.",
+     "senseId": "binding.legal",
+     "contextId": "c4-binding-1.c1",
+     "ja": "両当事者はその決定に拘束力があることに合意した。",
+     "meaning": "拘束力のある"
+    },
+    {
+     "text": "The book's ___ came apart after years of use.",
+     "senseId": "binding.book",
+     "contextId": "c4-binding-1.c2",
+     "ja": "長年使ったので本の製本がばらばらになった。",
+     "meaning": "製本"
+    }
+   ],
+   "options": [
+    "binding",
+    "valid",
+    "cover",
+    "final"
+   ],
+   "answers": [
+    "binding"
+   ],
+   "distractorNotes": {
+    "valid": "1・2文目には入るが、The book's valid は不可（形容詞）。",
+    "cover": "3文目には入るが、legally cover は不可。",
+    "final": "2文目には入るが、legally final は不自然。"
+   },
+   "hints": [
+    "3文目は名詞です。"
+   ],
+   "explanation": "binding は bind（縛る）から、契約・決定が「拘束力のある」（legally binding）、本の「製本・装丁」。"
+  },
+  {
+   "id": "c4-discretion-1",
+   "type": "common",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "discretion"
+   ],
+   "senseIds": [
+    "discretion.care",
+    "discretion.judgment"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "c4-discretion-1.c0",
+    "c4-discretion-1.c1",
+    "c4-discretion-1.c2"
+   ],
+   "difficulty": 1,
+   "sentences": [
+    {
+     "text": "Bonuses are paid at the manager's ___.",
+     "senseId": "discretion.judgment",
+     "contextId": "c4-discretion-1.c0",
+     "ja": "賞与はマネージャーの裁量で支払われる。",
+     "meaning": "裁量"
+    },
+    {
+     "text": "Please use ___ when discussing client information.",
+     "senseId": "discretion.care",
+     "contextId": "c4-discretion-1.c1",
+     "ja": "顧客情報を話すときは慎重にしてください。",
+     "meaning": "慎重さ"
+    },
+    {
+     "text": "You may leave early at your own ___.",
+     "senseId": "discretion.judgment",
+     "contextId": "c4-discretion-1.c2",
+     "ja": "自分の判断で早退してかまいません。",
+     "meaning": "（自由な）判断"
+    }
+   ],
+   "options": [
+    "discretion",
+    "decision",
+    "care",
+    "choice"
+   ],
+   "answers": [
+    "discretion"
+   ],
+   "distractorNotes": {
+    "decision": "at the manager's decision は不自然で、use decision も不可。",
+    "care": "2文目には入るが、at the manager's care（世話）は意味が違う。",
+    "choice": "at your own choice は不自然で、use choice も不可。"
+   },
+   "hints": [
+    "at one's ___ の形が2つあります。"
+   ],
+   "explanation": "discretion は「判断する力」で、at one's discretion＝～の裁量で、use discretion＝慎重に（口外せず）判断する。"
+  },
+  {
+   "id": "s4-waive-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "waive",
+    "exempt"
+   ],
+   "senseIds": [
+    "deduct.d",
+    "exempt.free",
+    "waive.fee"
+   ],
+   "directSenseIds": [
+    "exempt.free",
+    "waive.fee"
+   ],
+   "contextIds": [
+    "s4-waive-1.c0",
+    "s4-waive-1.c1",
+    "s4-waive-1.c2"
+   ],
+   "difficulty": 2,
+   "tiles": [
+    {
+     "id": "waive",
+     "text": "waive"
+    },
+    {
+     "id": "exempt",
+     "text": "exempt"
+    },
+    {
+     "id": "deduct",
+     "text": "deduct"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The bank agreed to ___ the late fee this time.",
+     "accept": [
+      "waive"
+     ],
+     "senseId": "waive.fee",
+     "contextId": "s4-waive-1.c0",
+     "ja": "銀行は今回は延滞料を免除することに同意した。",
+     "why": "料金を免除するのは waive（動詞）。"
+    },
+    {
+     "text": "Small businesses are ___ from this tax.",
+     "accept": [
+      "exempt"
+     ],
+     "senseId": "exempt.free",
+     "contextId": "s4-waive-1.c1",
+     "ja": "小規模事業者はこの税を免除されている。",
+     "why": "be exempt from ～（免除されている）。"
+    },
+    {
+     "text": "The company will ___ tax from your salary.",
+     "accept": [
+      "deduct"
+     ],
+     "senseId": "deduct.d",
+     "contextId": "s4-waive-1.c2",
+     "ja": "会社は給与から税金を差し引く。",
+     "why": "差し引くのは deduct A from B。"
+    }
+   ],
+   "hints": [
+    "2文目は are の後で、from が続きます。"
+   ],
+   "explanation": "waive a fee は（側が）「免除する」、be exempt from a fee は（受ける側が）「免除されている」。deduct は「差し引く」。"
+  },
+  {
+   "id": "s4-reimburse-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "reimburse"
+   ],
+   "senseIds": [
+    "refund.r",
+    "reimburse.pay",
+    "repay.r"
+   ],
+   "directSenseIds": [
+    "reimburse.pay"
+   ],
+   "contextIds": [
+    "s4-reimburse-1.c0",
+    "s4-reimburse-1.c1",
+    "s4-reimburse-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "reimburse",
+     "text": "reimburse"
+    },
+    {
+     "id": "refund",
+     "text": "refund"
+    },
+    {
+     "id": "repay",
+     "text": "repay"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The company will ___ you for travel expenses.",
+     "accept": [
+      "reimburse"
+     ],
+     "senseId": "reimburse.pay",
+     "contextId": "s4-reimburse-1.c0",
+     "ja": "会社は旅費を立て替え分として払い戻します。",
+     "why": "立て替えた経費の精算は reimburse A for B。"
+    },
+    {
+     "text": "The store will ___ your money if you are not satisfied.",
+     "accept": [
+      "refund"
+     ],
+     "senseId": "refund.r",
+     "contextId": "s4-reimburse-1.c1",
+     "ja": "ご満足いただけなければ返金いたします。",
+     "why": "代金を返すのは refund。"
+    },
+    {
+     "text": "I'll ___ the loan within five years.",
+     "accept": [
+      "repay"
+     ],
+     "senseId": "repay.r",
+     "contextId": "s4-reimburse-1.c2",
+     "ja": "ローンを5年以内に返済します。",
+     "why": "借金を返すのは repay。"
+    }
+   ],
+   "hints": [
+    "1文目は you for ～ の形です。"
+   ],
+   "explanation": "reimburse は「立て替えた費用を払い戻す」、refund は「（買い物の）代金を返す」、repay は「（借りた金を）返済する」。"
+  },
+  {
+   "id": "s4-exclusive-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "exclusive"
+   ],
+   "senseIds": [
+    "exclusive.only",
+    "expensive.e",
+    "inclusive.i"
+   ],
+   "directSenseIds": [
+    "exclusive.only"
+   ],
+   "contextIds": [
+    "s4-exclusive-1.c0",
+    "s4-exclusive-1.c1",
+    "s4-exclusive-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "exclusive",
+     "text": "exclusive"
+    },
+    {
+     "id": "inclusive",
+     "text": "inclusive"
+    },
+    {
+     "id": "expensive",
+     "text": "expensive"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The magazine got an ___ interview with the CEO.",
+     "accept": [
+      "exclusive"
+     ],
+     "senseId": "exclusive.only",
+     "contextId": "s4-exclusive-1.c0",
+     "ja": "その雑誌はCEOへの独占インタビューを取った。",
+     "why": "独占の・その媒体だけの、は exclusive。"
+    },
+    {
+     "text": "The price is ___ of tax.",
+     "accept": [
+      "inclusive",
+      "exclusive"
+     ],
+     "senseId": "inclusive.i",
+     "contextId": "s4-exclusive-1.c1",
+     "ja": "価格は税込みです。",
+     "why": "inclusive of tax（税込み）。exclusive of tax（税別）も文法上は可。"
+    },
+    {
+     "text": "The hotel is too ___ for us.",
+     "accept": [
+      "expensive"
+     ],
+     "senseId": "expensive.e",
+     "contextId": "s4-exclusive-1.c2",
+     "ja": "そのホテルは私たちには高すぎる。",
+     "why": "値段が高いのは expensive。"
+    }
+   ],
+   "hints": [
+    "1文目の冠詞 an に注目。"
+   ],
+   "explanation": "exclusive は「独占の・限定の」、exclusive of ～ は「～を除いて（別で）」、inclusive of ～ は「～を含めて」。"
+  },
+  {
+   "id": "s4-afford-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "afford"
+   ],
+   "senseIds": [
+    "afford.money",
+    "allow.a",
+    "offer.o"
+   ],
+   "directSenseIds": [
+    "afford.money"
+   ],
+   "contextIds": [
+    "s4-afford-1.c0",
+    "s4-afford-1.c1",
+    "s4-afford-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "afford",
+     "text": "afford"
+    },
+    {
+     "id": "allow",
+     "text": "allow"
+    },
+    {
+     "id": "offer",
+     "text": "offer"
+    }
+   ],
+   "slots": [
+    {
+     "text": "We can't ___ a new car right now.",
+     "accept": [
+      "afford"
+     ],
+     "senseId": "afford.money",
+     "contextId": "s4-afford-1.c0",
+     "ja": "今は新車を買う余裕がない。",
+     "why": "can't afford ～（～の余裕がない）。"
+    },
+    {
+     "text": "My parents won't ___ me to stay out late.",
+     "accept": [
+      "allow"
+     ],
+     "senseId": "allow.a",
+     "contextId": "s4-afford-1.c1",
+     "ja": "両親は私が夜遅くまで出歩くのを許さない。",
+     "why": "allow A to do（Aが～するのを許す）。"
+    },
+    {
+     "text": "The hotel can ___ guests a free breakfast.",
+     "accept": [
+      "offer",
+      "afford"
+     ],
+     "senseId": "offer.o",
+     "contextId": "s4-afford-1.c2",
+     "ja": "そのホテルは宿泊客に無料の朝食を提供できる。",
+     "why": "offer A B（AにBを提供する）。afford も改まった言い方で可。"
+    }
+   ],
+   "hints": [
+    "2文目は me to ～ の形です。"
+   ],
+   "explanation": "afford は can't afford で「余裕がない」。リスト2のメモ（forgive）の意味ではありません。allow は「許す」、offer は「提供する」。"
+  },
+  {
+   "id": "s4-endorse-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "endorse"
+   ],
+   "senseIds": [
+    "approve.a",
+    "endorse.advertise",
+    "sign.s"
+   ],
+   "directSenseIds": [
+    "endorse.advertise"
+   ],
+   "contextIds": [
+    "s4-endorse-1.c0",
+    "s4-endorse-1.c1",
+    "s4-endorse-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "endorse",
+     "text": "endorse"
+    },
+    {
+     "id": "approve",
+     "text": "approve"
+    },
+    {
+     "id": "sign",
+     "text": "sign"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The famous athlete agreed to ___ the sports drink in TV ads.",
+     "accept": [
+      "endorse"
+     ],
+     "senseId": "endorse.advertise",
+     "contextId": "s4-endorse-1.c0",
+     "ja": "その有名選手はテレビ広告でスポーツドリンクを推奨することに同意した。",
+     "why": "広告で推奨するのは endorse。"
+    },
+    {
+     "text": "The board must ___ the budget before spending begins.",
+     "accept": [
+      "approve",
+      "endorse"
+     ],
+     "senseId": "approve.a",
+     "contextId": "s4-endorse-1.c1",
+     "ja": "支出開始前に取締役会が予算を承認しなければならない。",
+     "why": "予算を承認するのは approve（endorse も可）。"
+    },
+    {
+     "text": "Please ___ your name on the last page.",
+     "accept": [
+      "sign"
+     ],
+     "senseId": "sign.s",
+     "contextId": "s4-endorse-1.c2",
+     "ja": "最後のページに署名してください。",
+     "why": "名前を書くのは sign。"
+    }
+   ],
+   "hints": [
+    "1文目は広告の話です。"
+   ],
+   "explanation": "endorse は「（公に）支持・承認する」「（広告で）推奨する」「（小切手に）裏書きする」。approve は「承認する」、sign は「署名する」。"
+  },
+  {
+   "id": "s4-terminate-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "terminate"
+   ],
+   "senseIds": [
+    "cancel.c",
+    "postpone.p",
+    "terminate.end"
+   ],
+   "directSenseIds": [
+    "terminate.end"
+   ],
+   "contextIds": [
+    "s4-terminate-1.c0",
+    "s4-terminate-1.c1",
+    "s4-terminate-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "terminate",
+     "text": "terminate"
+    },
+    {
+     "id": "postpone",
+     "text": "postpone"
+    },
+    {
+     "id": "cancel",
+     "text": "cancel"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The landlord can ___ the lease with 30 days' notice.",
+     "accept": [
+      "terminate",
+      "cancel"
+     ],
+     "senseId": "terminate.end",
+     "contextId": "s4-terminate-1.c0",
+     "ja": "家主は30日前の通知で賃貸契約を終了できる。",
+     "why": "契約を終了させるのは terminate。"
+    },
+    {
+     "text": "We had to ___ the meeting until next week.",
+     "accept": [
+      "postpone"
+     ],
+     "senseId": "postpone.p",
+     "contextId": "s4-terminate-1.c1",
+     "ja": "会議を来週に延期しなければならなかった。",
+     "why": "until ～ と組むのは postpone（延期）。"
+    },
+    {
+     "text": "Please ___ my order; I don't need it anymore.",
+     "accept": [
+      "cancel"
+     ],
+     "senseId": "cancel.c",
+     "contextId": "s4-terminate-1.c2",
+     "ja": "注文を取り消してください。もう必要ありません。",
+     "why": "注文の取り消しは cancel。"
+    }
+   ],
+   "hints": [
+    "2文目の until に注目。"
+   ],
+   "explanation": "terminate は契約・雇用を「（正式に）終了させる」、cancel は予定・注文を「取り消す」、postpone は「延期する」。"
+  },
+  {
+   "id": "s4-peer-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "peer"
+   ],
+   "senseIds": [
+    "client.c",
+    "colleague.c",
+    "peer.colleague"
+   ],
+   "directSenseIds": [
+    "peer.colleague"
+   ],
+   "contextIds": [
+    "s4-peer-1.c0",
+    "s4-peer-1.c1",
+    "s4-peer-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "peers",
+     "text": "peers"
+    },
+    {
+     "id": "colleagues",
+     "text": "colleagues"
+    },
+    {
+     "id": "clients",
+     "text": "clients"
+    }
+   ],
+   "slots": [
+    {
+     "text": "Teenagers often feel pressure from their ___.",
+     "accept": [
+      "peers"
+     ],
+     "senseId": "peer.colleague",
+     "contextId": "s4-peer-1.c0",
+     "ja": "10代はよく仲間からの圧力を感じる。",
+     "why": "同年代・同じ立場の仲間は peers。"
+    },
+    {
+     "text": "She discussed the problem with her ___ at work.",
+     "accept": [
+      "colleagues",
+      "peers"
+     ],
+     "senseId": "colleague.c",
+     "contextId": "s4-peer-1.c1",
+     "ja": "彼女は職場の同僚とその問題を話し合った。",
+     "why": "職場の同僚は colleagues（peers も可）。"
+    },
+    {
+     "text": "Most of our ___ are small businesses.",
+     "accept": [
+      "clients"
+     ],
+     "senseId": "client.c",
+     "contextId": "s4-peer-1.c2",
+     "ja": "当社の顧客の多くは中小企業だ。",
+     "why": "顧客は clients。"
+    }
+   ],
+   "hints": [
+    "1文目は10代の話です。"
+   ],
+   "explanation": "peer は「同等の立場の人・仲間」（peer pressure＝同調圧力）。colleague は「職場の同僚」。動詞の peer は「じっと見る」です。"
+  },
+  {
+   "id": "s4-liability-1",
+   "type": "swap",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "liability"
+   ],
+   "senseIds": [
+    "asset.a",
+    "liability.legal",
+    "responsibility.r"
+   ],
+   "directSenseIds": [
+    "liability.legal"
+   ],
+   "contextIds": [
+    "s4-liability-1.c0",
+    "s4-liability-1.c1",
+    "s4-liability-1.c2"
+   ],
+   "difficulty": 1,
+   "tiles": [
+    {
+     "id": "liability",
+     "text": "liability"
+    },
+    {
+     "id": "responsibility",
+     "text": "responsibility"
+    },
+    {
+     "id": "asset",
+     "text": "asset"
+    }
+   ],
+   "slots": [
+    {
+     "text": "The company denied ___ for the accident.",
+     "accept": [
+      "liability",
+      "responsibility"
+     ],
+     "senseId": "liability.legal",
+     "contextId": "s4-liability-1.c0",
+     "ja": "会社は事故の法的責任を否定した。",
+     "why": "法的責任は liability。"
+    },
+    {
+     "text": "Taking care of the dog is your ___.",
+     "accept": [
+      "responsibility"
+     ],
+     "senseId": "responsibility.r",
+     "contextId": "s4-liability-1.c1",
+     "ja": "犬の世話はあなたの務めだ。",
+     "why": "日常の務め・役目は responsibility。"
+    },
+    {
+     "text": "Our employees are our greatest ___.",
+     "accept": [
+      "asset"
+     ],
+     "senseId": "asset.a",
+     "contextId": "s4-liability-1.c2",
+     "ja": "社員は当社の最大の財産だ。",
+     "why": "財産・強みは asset（liability の反対）。"
+    }
+   ],
+   "hints": [
+    "3文目は greatest と組むほめ言葉です。"
+   ],
+   "explanation": "liability は「（法的）責任」「負債」「お荷物」。responsibility は日常的な「責任・務め」、asset は「財産・強み」で liability の反対語です。"
+  },
+  {
+   "id": "d4-courtesy-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "courtesy"
+   ],
+   "senseIds": [
+    "courtesy.free",
+    "courtesy.manners"
+   ],
+   "directSenseIds": [
+    "courtesy.free"
+   ],
+   "contextIds": [
+    "d4-courtesy-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "ホテルのフロントで。",
+   "lines": [
+    {
+     "speaker": "宿泊客",
+     "text": "How can I get to the airport tomorrow morning?"
+    },
+    {
+     "speaker": "スタッフ",
+     "blank": 0
+    },
+    {
+     "speaker": "宿泊客",
+     "blank": 1
+    },
+    {
+     "speaker": "スタッフ",
+     "text": "No, it's free for all guests."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "We have a courtesy shuttle that leaves every hour.",
+     "senseId": "courtesy.free",
+     "ja": "1時間ごとに無料送迎バスが出ています。",
+     "contextId": "d4-courtesy-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Great. Do I need to pay for it?",
+     "ja": "いいですね。料金はかかりますか。"
+    },
+    {
+     "id": "c",
+     "text": "Thank you for your courtesy and patience.",
+     "senseId": "courtesy.manners",
+     "ja": "ご丁寧なご対応とご辛抱に感謝します。",
+     "contextId": "d4-courtesy-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "空港への行き方の質問への答えで、最後に「無料です」と続くので、送迎バスの案内が入る。",
+   "hints": [
+    "空港への行き方の答えです。"
+   ],
+   "explanation": "courtesy は「礼儀・厚意」のほか、courtesy shuttle / bus / car で「無料の（サービス）」。リスト3の a courtesy shuttle と同じです。"
+  },
+  {
+   "id": "d4-redeem-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "redeem"
+   ],
+   "senseIds": [
+    "redeem.exchange",
+    "redeem.recover"
+   ],
+   "directSenseIds": [
+    "redeem.exchange"
+   ],
+   "contextIds": [
+    "d4-redeem-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "カフェのレジで。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "I have a coupon for a free drink."
+    },
+    {
+     "speaker": "店員",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "店員",
+     "text": "Coming right up."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Sure, you can redeem it today.",
+     "senseId": "redeem.exchange",
+     "ja": "はい、本日お使いいただけます。",
+     "contextId": "d4-redeem-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Great, then I'll have a large latte.",
+     "ja": "よかった。じゃあラテのLで。"
+    },
+    {
+     "id": "c",
+     "text": "He redeemed himself with a great second half.",
+     "senseId": "redeem.recover",
+     "ja": "彼は後半の活躍で名誉を挽回した。",
+     "contextId": "d4-redeem-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "クーポンの話への店員の返事で、客が注文を続ける。",
+   "hints": [
+    "客はクーポンを使いたいと言っています。"
+   ],
+   "explanation": "redeem はクーポン・ポイントを「引き換える・使う」。redeem oneself は「挽回する」で、レジの場面には合いません。"
+  },
+  {
+   "id": "d4-accessible-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "accessible"
+   ],
+   "senseIds": [
+    "accessible.disabled",
+    "accessible.understand"
+   ],
+   "directSenseIds": [
+    "accessible.disabled"
+   ],
+   "contextIds": [
+    "d4-accessible-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "劇場への電話。",
+   "lines": [
+    {
+     "speaker": "客",
+     "text": "My father uses a wheelchair. Can he get to his seat easily?"
+    },
+    {
+     "speaker": "係員",
+     "blank": 0
+    },
+    {
+     "speaker": "客",
+     "blank": 1
+    },
+    {
+     "speaker": "係員",
+     "text": "Yes, right next to the main entrance."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Yes, the whole building is wheelchair accessible.",
+     "senseId": "accessible.disabled",
+     "ja": "はい、建物全体が車いすで利用できます。",
+     "contextId": "d4-accessible-1.a"
+    },
+    {
+     "id": "b",
+     "text": "That's a relief. Is there an elevator?",
+     "ja": "安心しました。エレベーターはありますか。"
+    },
+    {
+     "id": "c",
+     "text": "The lecture was accessible even to beginners.",
+     "senseId": "accessible.understand",
+     "ja": "その講義は初心者にもわかりやすかった。",
+     "contextId": "d4-accessible-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "車いすで席まで行けるかの質問への答えで、客が「安心した」と続ける。",
+   "hints": [
+    "客は車いすで行けるかを聞いています。"
+   ],
+   "explanation": "accessible は設備について「（車いすなどで）利用しやすい」、説明・講義について「わかりやすい」。"
+  },
+  {
+   "id": "d4-embrace-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "embrace"
+   ],
+   "senseIds": [
+    "embrace.accept",
+    "embrace.hug"
+   ],
+   "directSenseIds": [
+    "embrace.accept"
+   ],
+   "contextIds": [
+    "d4-embrace-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "社内の打ち合わせで。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "The new software changes how we handle orders."
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. I'll book a meeting room."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Some staff don't like it, but we need to embrace the change.",
+     "senseId": "embrace.accept",
+     "ja": "嫌がる人もいるけど、変化を受け入れないとね。",
+     "contextId": "d4-embrace-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Agreed. Let's offer training sessions next week.",
+     "ja": "同感。来週研修を開こう。"
+    },
+    {
+     "id": "c",
+     "text": "She embraced her son at the airport.",
+     "senseId": "embrace.hug",
+     "ja": "彼女は空港で息子を抱きしめた。",
+     "contextId": "d4-embrace-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "新しいソフトの話題への意見で、A が「同感。研修を開こう」と応じるので、変化への姿勢を述べるセリフ。",
+   "hints": [
+    "新しいソフトへの姿勢の話です。"
+   ],
+   "explanation": "embrace は人なら「抱きしめる」、変化・考えなら「受け入れる」。embrace new technology / change はビジネスでよく使います。"
+  },
+  {
+   "id": "d4-further-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "further"
+   ],
+   "senseIds": [
+    "further.additional",
+    "further.promote"
+   ],
+   "directSenseIds": [
+    "further.additional"
+   ],
+   "contextIds": [
+    "d4-further-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "社内発表の質疑応答。",
+   "lines": [
+    {
+     "speaker": "発表者",
+     "text": "That concludes my presentation."
+    },
+    {
+     "speaker": "司会",
+     "blank": 0
+    },
+    {
+     "speaker": "参加者",
+     "blank": 1
+    },
+    {
+     "speaker": "発表者",
+     "text": "We plan to launch it in April."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Thank you. Does anyone have any further questions?",
+     "senseId": "further.additional",
+     "ja": "ありがとうございました。ほかにご質問はありますか。",
+     "contextId": "d4-further-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Yes. When will the new service start?",
+     "ja": "はい。新サービスはいつ始まりますか。"
+    },
+    {
+     "id": "c",
+     "text": "We hope this project will further our goals.",
+     "senseId": "further.promote",
+     "ja": "このプロジェクトが目標の推進につながることを願う。",
+     "contextId": "d4-further-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "発表の終わりの司会のセリフで、参加者が「はい」と質問しているので、質問を募るセリフが入る。",
+   "hints": [
+    "参加者が Yes と答えています。"
+   ],
+   "explanation": "further questions は「ほかの・さらなる質問」。動詞の further は「促進する」で、質問を募る場面には合いません。"
+  },
+  {
+   "id": "d4-discretion-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "discretion"
+   ],
+   "senseIds": [
+    "discretion.care",
+    "discretion.judgment"
+   ],
+   "directSenseIds": [
+    "discretion.judgment"
+   ],
+   "contextIds": [
+    "d4-discretion-1.a"
+   ],
+   "difficulty": 2,
+   "scene": "新入社員が上司に質問する。",
+   "lines": [
+    {
+     "speaker": "社員",
+     "text": "Can I work from home on Fridays?"
+    },
+    {
+     "speaker": "上司",
+     "blank": 0
+    },
+    {
+     "speaker": "社員",
+     "blank": 1
+    },
+    {
+     "speaker": "上司",
+     "text": "Yes, that's the best way."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "That's at your team leader's discretion, so please ask her.",
+     "senseId": "discretion.judgment",
+     "ja": "それはチームリーダーの裁量だから、彼女に聞いて。",
+     "contextId": "d4-discretion-1.a"
+    },
+    {
+     "id": "b",
+     "text": "OK. Should I send her an email?",
+     "ja": "わかりました。メールで聞けばいいですか。"
+    },
+    {
+     "id": "c",
+     "text": "Please handle this matter with discretion.",
+     "senseId": "discretion.care",
+     "ja": "この件は慎重に（内密に）扱ってください。",
+     "contextId": "d4-discretion-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "在宅勤務の可否の質問に、誰が決めるかを答え、社員が「その人にメールで？」と聞いている。",
+   "hints": [
+    "社員は誰に聞けばいいかを確認しています。"
+   ],
+   "explanation": "at one's discretion は「～の裁量で」、with discretion は「慎重に・内密に」。"
+  },
+  {
+   "id": "d4-terminate-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "terminate"
+   ],
+   "senseIds": [
+    "terminate.end",
+    "terminate.stop"
+   ],
+   "directSenseIds": [
+    "terminate.end"
+   ],
+   "contextIds": [
+    "d4-terminate-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "賃貸の入居者と不動産会社。",
+   "lines": [
+    {
+     "speaker": "入居者",
+     "text": "I have to move to Osaka for work next month."
+    },
+    {
+     "speaker": "担当者",
+     "blank": 0
+    },
+    {
+     "speaker": "入居者",
+     "blank": 1
+    },
+    {
+     "speaker": "担当者",
+     "text": "Thank you. I'll prepare the documents."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "Then you'll need to terminate your lease. We need 30 days' notice.",
+     "senseId": "terminate.end",
+     "ja": "では賃貸契約の解約が必要です。30日前の通知が必要です。",
+     "contextId": "d4-terminate-1.a"
+    },
+    {
+     "id": "b",
+     "text": "I see. I'll send the notice today.",
+     "ja": "わかりました。今日通知を送ります。"
+    },
+    {
+     "id": "c",
+     "text": "This train terminates at Tokyo Station.",
+     "senseId": "terminate.stop",
+     "ja": "この電車は東京駅止まりです。",
+     "contextId": "d4-terminate-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "転居の話への担当者の答えで、入居者が「今日通知を送る」と続ける。",
+   "hints": [
+    "入居者は通知を送ると言っています。"
+   ],
+   "explanation": "terminate a lease は「賃貸契約を終了する」。電車の terminate は「終点に着く」で、引っ越しの話には合いません。"
+  },
+  {
+   "id": "d4-afford-1",
+   "type": "dialogue",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "afford"
+   ],
+   "senseIds": [
+    "afford.money",
+    "afford.provide"
+   ],
+   "directSenseIds": [
+    "afford.money"
+   ],
+   "contextIds": [
+    "d4-afford-1.a"
+   ],
+   "difficulty": 1,
+   "scene": "友人同士の会話。",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Are you buying the new laptop?"
+    },
+    {
+     "speaker": "B",
+     "blank": 0
+    },
+    {
+     "speaker": "A",
+     "blank": 1
+    },
+    {
+     "speaker": "B",
+     "text": "Good idea. Prices usually drop then."
+    }
+   ],
+   "cards": [
+    {
+     "id": "a",
+     "text": "I'd like to, but I can't afford it right now.",
+     "senseId": "afford.money",
+     "ja": "買いたいけど、今は余裕がないんだ。",
+     "contextId": "d4-afford-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Why not wait for the summer sale?",
+     "ja": "夏のセールまで待ったら？"
+    },
+    {
+     "id": "c",
+     "text": "The hill affords a great view of the city.",
+     "senseId": "afford.provide",
+     "ja": "その丘からは街がよく見渡せる。",
+     "contextId": "d4-afford-1.c"
+    }
+   ],
+   "blanks": [
+    {
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "accept": [
+      "b"
+     ]
+    }
+   ],
+   "keyCardId": "a",
+   "clue": "買うかどうかの質問への答えで、A がセールを勧め、B が「値段が下がるから」と応じる。",
+   "hints": [
+    "A は安く買う方法を勧めています。"
+   ],
+   "explanation": "can't afford ～ は「～を買う余裕がない」。改まった文の afford は「（眺め・機会を）与える」。リスト2のメモ「forgive」は修正済みです。"
+  },
+  {
+   "id": "r4-exclusive-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "exclusive"
+   ],
+   "senseIds": [
+    "exclusive.members",
+    "exclusive.of",
+    "exclusive.only"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-exclusive-1.a",
+    "r4-exclusive-1.b",
+    "r4-exclusive-1.c",
+    "r4-exclusive-1.d",
+    "r4-exclusive-1.e",
+    "r4-exclusive-1.f",
+    "r4-exclusive-1.g",
+    "r4-exclusive-1.h",
+    "r4-exclusive-1.i",
+    "r4-exclusive-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "The magazine got an exclusive interview with the CEO.",
+     "word": "exclusive",
+     "senseId": "exclusive.only",
+     "ja": "その雑誌はCEOへの独占インタビューを取った。",
+     "contextId": "r4-exclusive-1.a"
+    },
+    {
+     "id": "b",
+     "text": "They live in an exclusive neighborhood near the park.",
+     "word": "exclusive",
+     "senseId": "exclusive.members",
+     "ja": "彼らは公園近くの高級住宅街に住んでいる。",
+     "contextId": "r4-exclusive-1.b"
+    },
+    {
+     "id": "c",
+     "text": "The price is 5,000 yen, exclusive of tax.",
+     "word": "exclusive",
+     "senseId": "exclusive.of",
+     "ja": "価格は税別で5,000円だ。",
+     "contextId": "r4-exclusive-1.c"
+    },
+    {
+     "id": "d",
+     "text": "Members get access to an exclusive lounge.",
+     "word": "exclusive",
+     "senseId": "exclusive.members",
+     "ja": "会員は会員専用ラウンジを使える。",
+     "contextId": "r4-exclusive-1.d"
+    },
+    {
+     "id": "e",
+     "text": "We have exclusive rights to sell the product in Japan.",
+     "word": "exclusive",
+     "senseId": "exclusive.only",
+     "ja": "当社は日本でその製品の独占販売権を持つ。",
+     "contextId": "r4-exclusive-1.e"
+    },
+    {
+     "id": "f",
+     "text": "This exclusive club accepts only 50 new members a year.",
+     "word": "exclusive",
+     "senseId": "exclusive.members",
+     "ja": "この会員制クラブは年に50人しか新会員を受け入れない。",
+     "contextId": "r4-exclusive-1.f"
+    },
+    {
+     "id": "g",
+     "text": "The room rate is exclusive of breakfast.",
+     "word": "exclusive",
+     "senseId": "exclusive.of",
+     "ja": "室料に朝食は含まれていない。",
+     "contextId": "r4-exclusive-1.g"
+    },
+    {
+     "id": "h",
+     "text": "The two options are not mutually exclusive.",
+     "word": "exclusive",
+     "senseId": "exclusive.mutual",
+     "ja": "2つの選択肢は両立しないわけではない。",
+     "contextId": "r4-exclusive-1.h"
+    },
+    {
+     "id": "i",
+     "text": "This deal is exclusive to online customers.",
+     "word": "exclusive",
+     "senseId": "exclusive.only",
+     "ja": "この特価はオンラインのお客様限定だ。",
+     "contextId": "r4-exclusive-1.i"
+    },
+    {
+     "id": "j",
+     "text": "She stayed at an exclusive resort.",
+     "word": "exclusive",
+     "senseId": "exclusive.members",
+     "ja": "彼女は高級リゾートに泊まった。",
+     "contextId": "r4-exclusive-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "exclusive.only",
+     "word": "exclusive",
+     "ja": "exclusive が「独占的な・限定の」",
+     "en": "exclusive = only for one"
+    },
+    {
+     "senseId": "exclusive.members",
+     "word": "exclusive",
+     "ja": "exclusive が「会員制の・高級な」",
+     "en": "exclusive = for a select few"
+    },
+    {
+     "senseId": "exclusive.of",
+     "word": "exclusive",
+     "ja": "exclusive of が「～を除いて」",
+     "en": "exclusive of = not including"
+    }
+   ],
+   "hints": [
+    "of が続くかどうかも手がかりです。"
+   ],
+   "explanation": "exclusive は「締め出す」が核で、他を締め出す＝独占の・限定の、一般の人を締め出す＝会員制の・高級な、exclusive of ～＝～を除いて。"
+  },
+  {
+   "id": "r4-courtesy-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "courtesy"
+   ],
+   "senseIds": [
+    "courtesy.free",
+    "courtesy.manners",
+    "courtesy.of"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-courtesy-1.k",
+    "r4-courtesy-1.l",
+    "r4-courtesy-1.m",
+    "r4-courtesy-1.n",
+    "r4-courtesy-1.o",
+    "r4-courtesy-1.p",
+    "r4-courtesy-1.q"
+   ],
+   "difficulty": 3,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "A courtesy car is provided while yours is being repaired.",
+     "word": "courtesy",
+     "senseId": "courtesy.free",
+     "ja": "修理中は無料の代車をお貸しします。",
+     "contextId": "r4-courtesy-1.k"
+    },
+    {
+     "id": "l",
+     "text": "The hotel offers a courtesy bus to the station.",
+     "word": "courtesy",
+     "senseId": "courtesy.free",
+     "ja": "ホテルは駅への無料バスを出している。",
+     "contextId": "r4-courtesy-1.l"
+    },
+    {
+     "id": "m",
+     "text": "Photo courtesy of the city tourism office.",
+     "word": "courtesy",
+     "senseId": "courtesy.of",
+     "ja": "写真提供：市観光課。",
+     "contextId": "r4-courtesy-1.m"
+    },
+    {
+     "id": "n",
+     "text": "Please show courtesy to other passengers.",
+     "word": "courtesy",
+     "senseId": "courtesy.manners",
+     "ja": "ほかの乗客への思いやりをお願いします。",
+     "contextId": "r4-courtesy-1.n"
+    },
+    {
+     "id": "o",
+     "text": "Lunch is courtesy of the organizers.",
+     "word": "courtesy",
+     "senseId": "courtesy.of",
+     "ja": "昼食は主催者の提供です。",
+     "contextId": "r4-courtesy-1.o"
+    },
+    {
+     "id": "p",
+     "text": "It's common courtesy to reply to emails.",
+     "word": "courtesy",
+     "senseId": "courtesy.manners",
+     "ja": "メールに返信するのは当然の礼儀だ。",
+     "contextId": "r4-courtesy-1.p"
+    },
+    {
+     "id": "q",
+     "text": "The flowers were courtesy of our sponsor.",
+     "word": "courtesy",
+     "senseId": "courtesy.of",
+     "ja": "花はスポンサーの厚意によるものだった。",
+     "contextId": "r4-courtesy-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "courtesy.manners",
+     "word": "courtesy",
+     "ja": "courtesy が「礼儀・思いやり」",
+     "en": "courtesy = polite behavior"
+    },
+    {
+     "senseId": "courtesy.free",
+     "word": "courtesy",
+     "ja": "courtesy が「無料の（サービス）」",
+     "en": "courtesy bus = a free bus"
+    },
+    {
+     "senseId": "courtesy.of",
+     "word": "courtesy",
+     "ja": "courtesy of が「～の提供・厚意で」",
+     "en": "courtesy of = provided by"
+    }
+   ],
+   "hints": [
+    "1枚目は真ん中のカードです。"
+   ],
+   "explanation": "courtesy は「礼儀」が核で、礼儀としての無料サービス（courtesy bus / car）、courtesy of ～（～の厚意で・提供）と広がります（歴史的な派生順の説明ではありません）。"
+  },
+  {
+   "id": "r4-terminate-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "terminate"
+   ],
+   "senseIds": [
+    "terminate.dismiss",
+    "terminate.end",
+    "terminate.stop"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-terminate-1.A",
+    "r4-terminate-1.B",
+    "r4-terminate-1.C",
+    "r4-terminate-1.D",
+    "r4-terminate-1.E",
+    "r4-terminate-1.F",
+    "r4-terminate-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "Either party may terminate the contract with 60 days' notice.",
+     "word": "terminate",
+     "senseId": "terminate.end",
+     "ja": "どちらの当事者も60日前の通知で契約を終了できる。",
+     "contextId": "r4-terminate-1.A"
+    },
+    {
+     "id": "B",
+     "text": "The company terminated two employees for misconduct.",
+     "word": "terminate",
+     "senseId": "terminate.dismiss",
+     "ja": "会社は不正行為で2人の社員を解雇した。",
+     "contextId": "r4-terminate-1.B"
+    },
+    {
+     "id": "C",
+     "text": "The bus terminates at the airport.",
+     "word": "terminate",
+     "senseId": "terminate.stop",
+     "ja": "そのバスは空港が終点だ。",
+     "contextId": "r4-terminate-1.C"
+    },
+    {
+     "id": "D",
+     "text": "We decided to terminate the agreement early.",
+     "word": "terminate",
+     "senseId": "terminate.end",
+     "ja": "合意を早期に終了することに決めた。",
+     "contextId": "r4-terminate-1.D"
+    },
+    {
+     "id": "E",
+     "text": "This train terminates at Shinjuku.",
+     "word": "terminate",
+     "senseId": "terminate.stop",
+     "ja": "この電車は新宿止まりだ。",
+     "contextId": "r4-terminate-1.E"
+    },
+    {
+     "id": "F",
+     "text": "He was terminated after only three months.",
+     "word": "terminate",
+     "senseId": "terminate.dismiss",
+     "ja": "彼はたった3か月で解雇された。",
+     "contextId": "r4-terminate-1.F"
+    },
+    {
+     "id": "H",
+     "text": "The subscription will terminate automatically in March.",
+     "word": "terminate",
+     "senseId": "terminate.end",
+     "ja": "定期購読は3月に自動的に終了する。",
+     "contextId": "r4-terminate-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "terminate.end",
+     "word": "terminate",
+     "ja": "terminate が「（契約などを）終了させる」",
+     "en": "terminate = end an agreement"
+    },
+    {
+     "senseId": "terminate.dismiss",
+     "word": "terminate",
+     "ja": "terminate が「解雇する」",
+     "en": "terminate = fire an employee"
+    },
+    {
+     "senseId": "terminate.stop",
+     "word": "terminate",
+     "ja": "terminate が「（電車が）終点に着く」",
+     "en": "terminate = end its route"
+    }
+   ],
+   "hints": [
+    "中央を通らないルートもあります。"
+   ],
+   "explanation": "terminate は「終わりにする」。目的語が契約なら「終了させる」、人なら「解雇する」、主語が電車・バスなら「終点に着く」。"
+  },
+  {
+   "id": "r4-peer-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "peer"
+   ],
+   "senseIds": [
+    "peer.colleague",
+    "peer.look"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-peer-1.a",
+    "r4-peer-1.b",
+    "r4-peer-1.c",
+    "r4-peer-1.d",
+    "r4-peer-1.e",
+    "r4-peer-1.f",
+    "r4-peer-1.g",
+    "r4-peer-1.h",
+    "r4-peer-1.i",
+    "r4-peer-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "Her peers voted her the best manager of the year.",
+     "word": "peer",
+     "senseId": "peer.colleague",
+     "ja": "同僚たちは彼女をその年の最優秀マネージャーに選んだ。",
+     "contextId": "r4-peer-1.a"
+    },
+    {
+     "id": "b",
+     "text": "We peered into the dark room.",
+     "word": "peer",
+     "senseId": "peer.look",
+     "ja": "私たちは暗い部屋の中をのぞき込んだ。",
+     "contextId": "r4-peer-1.b"
+    },
+    {
+     "id": "c",
+     "text": "Doctors' work is checked by their peers.",
+     "word": "peer",
+     "senseId": "peer.colleague",
+     "ja": "医師の仕事は同業者によって確認される。",
+     "contextId": "r4-peer-1.c"
+    },
+    {
+     "id": "d",
+     "text": "She peered through the window to see who was there.",
+     "word": "peer",
+     "senseId": "peer.look",
+     "ja": "彼女は誰がいるのか窓越しにじっと見た。",
+     "contextId": "r4-peer-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Students learn a lot from their peers.",
+     "word": "peer",
+     "senseId": "peer.colleague",
+     "ja": "学生は仲間から多くを学ぶ。",
+     "contextId": "r4-peer-1.e"
+    },
+    {
+     "id": "f",
+     "text": "He peered at the small print on the contract.",
+     "word": "peer",
+     "senseId": "peer.look",
+     "ja": "彼は契約書の小さな文字に目を凝らした。",
+     "contextId": "r4-peer-1.f"
+    },
+    {
+     "id": "g",
+     "text": "Teens often feel peer pressure.",
+     "word": "peer",
+     "senseId": "peer.colleague",
+     "ja": "10代はよく同調圧力を感じる。",
+     "contextId": "r4-peer-1.g"
+    },
+    {
+     "id": "h",
+     "text": "The cat peered out from under the bed.",
+     "word": "peer",
+     "senseId": "peer.look",
+     "ja": "猫がベッドの下からのぞいた。",
+     "contextId": "r4-peer-1.h"
+    },
+    {
+     "id": "i",
+     "text": "She is respected by her peers in the industry.",
+     "word": "peer",
+     "senseId": "peer.colleague",
+     "ja": "彼女は業界の同業者から尊敬されている。",
+     "contextId": "r4-peer-1.i"
+    },
+    {
+     "id": "j",
+     "text": "I peered over his shoulder at the screen.",
+     "word": "peer",
+     "senseId": "peer.look",
+     "ja": "私は彼の肩越しに画面をのぞき込んだ。",
+     "contextId": "r4-peer-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "peer.look",
+     "word": "peer",
+     "ja": "peer が「じっと見る・のぞく」",
+     "en": "peer = look closely"
+    },
+    {
+     "senseId": "peer.colleague",
+     "word": "peer",
+     "ja": "peer が「同僚・同等の立場の人」",
+     "en": "peer = a person of equal standing"
+    },
+    {
+     "senseId": "peer.look",
+     "word": "peer",
+     "ja": "peer が「じっと見る・のぞく」（2回目）",
+     "en": "peer = look closely (again)"
+    }
+   ],
+   "hints": [
+    "前置詞が続くかどうかを見ます。"
+   ],
+   "explanation": "peer は名詞で「同等の立場の人・同僚」、動詞で「（よく見えないものを）じっと見る」。peer の後に at / into / through / out が続けば動詞です。"
+  },
+  {
+   "id": "r4-embrace-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "embrace"
+   ],
+   "senseIds": [
+    "embrace.accept",
+    "embrace.hug"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-embrace-1.k",
+    "r4-embrace-1.l",
+    "r4-embrace-1.m",
+    "r4-embrace-1.n",
+    "r4-embrace-1.o",
+    "r4-embrace-1.p",
+    "r4-embrace-1.q"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "Our company embraces new technology quickly.",
+     "word": "embrace",
+     "senseId": "embrace.accept",
+     "ja": "当社は新技術をすぐに取り入れる。",
+     "contextId": "r4-embrace-1.k"
+    },
+    {
+     "id": "l",
+     "text": "The mother embraced her son at the airport.",
+     "word": "embrace",
+     "senseId": "embrace.hug",
+     "ja": "母親は空港で息子を抱きしめた。",
+     "contextId": "r4-embrace-1.l"
+    },
+    {
+     "id": "m",
+     "text": "Many customers have embraced online shopping.",
+     "word": "embrace",
+     "senseId": "embrace.accept",
+     "ja": "多くの客がネット通販を受け入れている。",
+     "contextId": "r4-embrace-1.m"
+    },
+    {
+     "id": "n",
+     "text": "The two friends embraced and said goodbye.",
+     "word": "embrace",
+     "senseId": "embrace.hug",
+     "ja": "2人の友人は抱き合って別れを告げた。",
+     "contextId": "r4-embrace-1.n"
+    },
+    {
+     "id": "o",
+     "text": "He embraced his daughter after the game.",
+     "word": "embrace",
+     "senseId": "embrace.hug",
+     "ja": "彼は試合後に娘を抱きしめた。",
+     "contextId": "r4-embrace-1.o"
+    },
+    {
+     "id": "p",
+     "text": "We should embrace change, not fear it.",
+     "word": "embrace",
+     "senseId": "embrace.accept",
+     "ja": "変化を恐れず受け入れるべきだ。",
+     "contextId": "r4-embrace-1.p"
+    },
+    {
+     "id": "q",
+     "text": "The old couple embraced warmly.",
+     "word": "embrace",
+     "senseId": "embrace.hug",
+     "ja": "老夫婦は温かく抱き合った。",
+     "contextId": "r4-embrace-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "embrace.accept",
+     "word": "embrace",
+     "ja": "embrace が「受け入れる」",
+     "en": "embrace = accept willingly"
+    },
+    {
+     "senseId": "embrace.hug",
+     "word": "embrace",
+     "ja": "embrace が「抱きしめる」",
+     "en": "embrace = hug"
+    },
+    {
+     "senseId": "embrace.accept",
+     "word": "embrace",
+     "ja": "embrace が「受け入れる」（2回目）",
+     "en": "embrace = accept willingly (again)"
+    }
+   ],
+   "hints": [
+    "目的語が人か物事かを見ます。"
+   ],
+   "explanation": "embrace は目的語が人なら「抱きしめる」（目的語なしで「抱き合う」）、技術・変化・考えなら「（喜んで）受け入れる」。"
+  },
+  {
+   "id": "r4-liability-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "liability"
+   ],
+   "senseIds": [
+    "liability.burden",
+    "liability.debt",
+    "liability.legal"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-liability-1.a",
+    "r4-liability-1.b",
+    "r4-liability-1.c",
+    "r4-liability-1.d",
+    "r4-liability-1.e",
+    "r4-liability-1.f",
+    "r4-liability-1.g",
+    "r4-liability-1.h",
+    "r4-liability-1.i",
+    "r4-liability-1.j"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 4,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     1,
+     3
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "a"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "b"
+     },
+     {
+      "r": 0,
+      "c": 3,
+      "cardId": "c"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "d"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "e"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "f"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "g"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "h"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "i"
+     },
+     {
+      "r": 2,
+      "c": 3,
+      "cardId": "j"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "a",
+     "text": "The company accepted liability for the accident.",
+     "word": "liability",
+     "senseId": "liability.legal",
+     "ja": "会社は事故の責任を認めた。",
+     "contextId": "r4-liability-1.a"
+    },
+    {
+     "id": "b",
+     "text": "Without insurance, you may face legal liability.",
+     "word": "liability",
+     "senseId": "liability.legal",
+     "ja": "保険がないと法的責任を負うかもしれない。",
+     "contextId": "r4-liability-1.b"
+    },
+    {
+     "id": "c",
+     "text": "The old factory is now a liability, not an asset.",
+     "word": "liability",
+     "senseId": "liability.burden",
+     "ja": "古い工場は今や財産ではなくお荷物だ。",
+     "contextId": "r4-liability-1.c"
+    },
+    {
+     "id": "d",
+     "text": "The bank reported total liabilities of $2 billion.",
+     "word": "liability",
+     "senseId": "liability.debt",
+     "ja": "銀行は総額20億ドルの負債を報告した。",
+     "contextId": "r4-liability-1.d"
+    },
+    {
+     "id": "e",
+     "text": "Our liabilities now exceed our assets.",
+     "word": "liability",
+     "senseId": "liability.debt",
+     "ja": "当社の負債は今や資産を上回っている。",
+     "contextId": "r4-liability-1.e"
+    },
+    {
+     "id": "f",
+     "text": "His poor attitude has become a liability to the team.",
+     "word": "liability",
+     "senseId": "liability.burden",
+     "ja": "彼の態度の悪さはチームのお荷物になっている。",
+     "contextId": "r4-liability-1.f"
+    },
+    {
+     "id": "g",
+     "text": "We accept no liability for lost items.",
+     "word": "liability",
+     "senseId": "liability.legal",
+     "ja": "紛失物について当方は一切責任を負いません。",
+     "contextId": "r4-liability-1.g"
+    },
+    {
+     "id": "h",
+     "text": "Short-term liabilities must be paid within a year.",
+     "word": "liability",
+     "senseId": "liability.debt",
+     "ja": "短期負債は1年以内に支払わなければならない。",
+     "contextId": "r4-liability-1.h"
+    },
+    {
+     "id": "i",
+     "text": "In bad weather, the old car is a real liability.",
+     "word": "liability",
+     "senseId": "liability.burden",
+     "ja": "悪天候だと、その古い車は本当に足手まといだ。",
+     "contextId": "r4-liability-1.i"
+    },
+    {
+     "id": "j",
+     "text": "The airline's liability for lost bags is limited.",
+     "word": "liability",
+     "senseId": "liability.legal",
+     "ja": "紛失手荷物に対する航空会社の責任には上限がある。",
+     "contextId": "r4-liability-1.j"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "liability.legal",
+     "word": "liability",
+     "ja": "liability が「（法的）責任」",
+     "en": "liability = legal responsibility"
+    },
+    {
+     "senseId": "liability.debt",
+     "word": "liability",
+     "ja": "liabilities が「負債」",
+     "en": "liabilities = debts"
+    },
+    {
+     "senseId": "liability.burden",
+     "word": "liability",
+     "ja": "liability が「お荷物・不利になるもの」",
+     "en": "a liability = a disadvantage"
+    }
+   ],
+   "hints": [
+    "複数形かどうか、a が付くかどうかも手がかりです。"
+   ],
+   "explanation": "liability は「（法的）責任」、複数形 liabilities で「負債」（assets の反対）、a liability で「お荷物・足手まとい」。リスト1のメモ「責任」に加えて、残り2つも覚えておきましょう。"
+  },
+  {
+   "id": "r4-champion-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "champion"
+   ],
+   "senseIds": [
+    "champion.support",
+    "champion.supporter",
+    "champion.winner"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-champion-1.k",
+    "r4-champion-1.l",
+    "r4-champion-1.m",
+    "r4-champion-1.n",
+    "r4-champion-1.o",
+    "r4-champion-1.p",
+    "r4-champion-1.q"
+   ],
+   "difficulty": 3,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     1,
+     0
+    ],
+    "goal": [
+     1,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 0,
+      "cardId": "k"
+     },
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "l"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "m"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "n"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "o"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "p"
+     },
+     {
+      "r": 2,
+      "c": 2,
+      "cardId": "q"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "k",
+     "text": "She championed the idea of a four-day week.",
+     "word": "champion",
+     "senseId": "champion.support",
+     "ja": "彼女は週4日勤務の考えを推進した。",
+     "contextId": "r4-champion-1.k"
+    },
+    {
+     "id": "l",
+     "text": "The champions celebrated with their fans.",
+     "word": "champion",
+     "senseId": "champion.winner",
+     "ja": "優勝チームはファンと祝った。",
+     "contextId": "r4-champion-1.l"
+    },
+    {
+     "id": "m",
+     "text": "She is a champion of environmental responsibility.",
+     "word": "champion",
+     "senseId": "champion.supporter",
+     "ja": "彼女は環境責任の擁護者だ。",
+     "contextId": "r4-champion-1.m"
+    },
+    {
+     "id": "n",
+     "text": "The mayor has championed the new bike lanes.",
+     "word": "champion",
+     "senseId": "champion.support",
+     "ja": "市長は新しい自転車レーンを推進してきた。",
+     "contextId": "r4-champion-1.n"
+    },
+    {
+     "id": "o",
+     "text": "She became the national tennis champion at 19.",
+     "word": "champion",
+     "senseId": "champion.winner",
+     "ja": "彼女は19歳でテニスの全国チャンピオンになった。",
+     "contextId": "r4-champion-1.o"
+    },
+    {
+     "id": "p",
+     "text": "He is a champion of workers' rights.",
+     "word": "champion",
+     "senseId": "champion.supporter",
+     "ja": "彼は労働者の権利の擁護者だ。",
+     "contextId": "r4-champion-1.p"
+    },
+    {
+     "id": "q",
+     "text": "The defending champion lost in the first round.",
+     "word": "champion",
+     "senseId": "champion.winner",
+     "ja": "前回優勝者は1回戦で敗れた。",
+     "contextId": "r4-champion-1.q"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "champion.winner",
+     "word": "champion",
+     "ja": "champion が「優勝者」",
+     "en": "champion = winner"
+    },
+    {
+     "senseId": "champion.supporter",
+     "word": "champion",
+     "ja": "champion が「擁護者（名詞）」",
+     "en": "a champion of = a strong supporter"
+    },
+    {
+     "senseId": "champion.support",
+     "word": "champion",
+     "ja": "champion が「擁護する・推進する（動詞）」",
+     "en": "champion = support strongly"
+    }
+   ],
+   "hints": [
+    "名詞か動詞かを見ます。"
+   ],
+   "explanation": "champion は「優勝者」のほか、a champion of ～ で「～の擁護者」、動詞で「擁護する・推進する」。リスト2の例文 a champion of environmental responsibility は擁護者です。"
+  },
+  {
+   "id": "r4-endorse-1",
+   "type": "route",
+   "version": 1,
+   "status": "approved",
+   "review": {
+    "reviewer": "開発担当AI（Claude）",
+    "method": "AIによる確認: 英文の自然さ / 語義と用法IDの一致 / 空欄の語形 / 誤答が少なくとも1文で成立しないこと / 許容別解 / 場面の曖昧さ",
+    "humanReviewed": false,
+    "sources": [],
+    "date": "2026-11-19"
+   },
+   "targetWords": [
+    "endorse"
+   ],
+   "senseIds": [
+    "endorse.advertise",
+    "endorse.sign",
+    "endorse.support"
+   ],
+   "directSenseIds": [],
+   "contextIds": [
+    "r4-endorse-1.A",
+    "r4-endorse-1.B",
+    "r4-endorse-1.C",
+    "r4-endorse-1.D",
+    "r4-endorse-1.E",
+    "r4-endorse-1.F",
+    "r4-endorse-1.H"
+   ],
+   "difficulty": 2,
+   "board": {
+    "rows": 3,
+    "cols": 3,
+    "start": [
+     0,
+     0
+    ],
+    "goal": [
+     2,
+     2
+    ],
+    "cells": [
+     {
+      "r": 0,
+      "c": 1,
+      "cardId": "A"
+     },
+     {
+      "r": 0,
+      "c": 2,
+      "cardId": "B"
+     },
+     {
+      "r": 1,
+      "c": 0,
+      "cardId": "C"
+     },
+     {
+      "r": 1,
+      "c": 1,
+      "cardId": "D"
+     },
+     {
+      "r": 1,
+      "c": 2,
+      "cardId": "E"
+     },
+     {
+      "r": 2,
+      "c": 0,
+      "cardId": "F"
+     },
+     {
+      "r": 2,
+      "c": 1,
+      "cardId": "H"
+     }
+    ]
+   },
+   "cards": [
+    {
+     "id": "A",
+     "text": "The athlete was paid to endorse the shoes.",
+     "word": "endorse",
+     "senseId": "endorse.advertise",
+     "ja": "その選手はそのシューズを宣伝する報酬を受け取った。",
+     "contextId": "r4-endorse-1.A"
+    },
+    {
+     "id": "B",
+     "text": "You must endorse the back of the check.",
+     "word": "endorse",
+     "senseId": "endorse.sign",
+     "ja": "小切手の裏に裏書きしなければならない。",
+     "contextId": "r4-endorse-1.B"
+    },
+    {
+     "id": "C",
+     "text": "The committee endorsed the new safety plan.",
+     "word": "endorse",
+     "senseId": "endorse.support",
+     "ja": "委員会は新しい安全計画を承認した。",
+     "contextId": "r4-endorse-1.C"
+    },
+    {
+     "id": "D",
+     "text": "Most members endorsed her proposal.",
+     "word": "endorse",
+     "senseId": "endorse.support",
+     "ja": "ほとんどの会員が彼女の提案を支持した。",
+     "contextId": "r4-endorse-1.D"
+    },
+    {
+     "id": "E",
+     "text": "Several stars endorse the new phone in TV ads.",
+     "word": "endorse",
+     "senseId": "endorse.advertise",
+     "ja": "何人ものスターがテレビ広告で新しい電話を推奨している。",
+     "contextId": "r4-endorse-1.E"
+    },
+    {
+     "id": "F",
+     "text": "A famous actor endorses this brand of coffee.",
+     "word": "endorse",
+     "senseId": "endorse.advertise",
+     "ja": "有名俳優がこのコーヒーのブランドを宣伝している。",
+     "contextId": "r4-endorse-1.F"
+    },
+    {
+     "id": "H",
+     "text": "Please endorse the check before depositing it.",
+     "word": "endorse",
+     "senseId": "endorse.sign",
+     "ja": "預け入れる前に小切手に裏書きしてください。",
+     "contextId": "r4-endorse-1.H"
+    }
+   ],
+   "conditions": [
+    {
+     "senseId": "endorse.support",
+     "word": "endorse",
+     "ja": "endorse が「支持する・承認する」",
+     "en": "endorse = officially support"
+    },
+    {
+     "senseId": "endorse.advertise",
+     "word": "endorse",
+     "ja": "endorse が「（広告で）推奨する」",
+     "en": "endorse = promote a product"
+    },
+    {
+     "senseId": "endorse.sign",
+     "word": "endorse",
+     "ja": "endorse が「（小切手に）裏書きする」",
+     "en": "endorse = sign the back of a check"
+    }
+   ],
+   "hints": [
+    "中央を通らないルートもあります。"
+   ],
+   "explanation": "endorse は、計画・提案なら「支持・承認する」、有名人が商品を「（広告で）推奨する」、小切手なら「裏書きする」。リスト3の endorse a product は広告の意味です。"
+  }
+ ]
+}

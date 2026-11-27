@@ -1,0 +1,746 @@
+// 英単語シャッフルパズル：画面と状態管理
+import { h, modal, confirmBox, toast, readFileText, download, fmtDate } from './ui/dom.js';
+import { RULES, initState, renderBoard, nextHint, answerOf, minSwaps, solutionView, wrongDiffView } from './ui/puzzles.js';
+import { judge } from './core/judge.js';
+import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord } from './core/packs.js';
+import { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } from './core/progress.js';
+import { buildRound } from './core/select.js';
+import { newSeed } from './core/rng.js';
+import { parseInput, planImport, applyImport, WORD_LIMIT } from './core/importer.js';
+import { makeBackup, validateBackup, DATA_KEYS } from './core/backup.js';
+import * as db from './core/storage.js';
+import { renderDrama, dramaHomeCard } from './ui/drama.js';
+
+const DEFAULT_SETTINGS = { fontScale: 1, reduceMotion: false, level: 'basic', reduceDrag: false };
+const S = { words: [], packs: [], progress: {}, attempts: [], session: null, settings: { ...DEFAULT_SETTINGS }, reports: {}, archive: {}, scoreLog: [], dramaRun: null, dramaHistory: null };
+let index = buildIndex([]);
+let view = { name: 'home' };
+const app = document.getElementById('app');
+
+// ---------- 保存 ----------
+async function save(...keys) {
+  const obj = {};
+  for (const k of keys) obj[k] = S[k];
+  await db.putMany(obj);
+}
+function reindex() { index = buildIndex(S.packs); }
+
+async function boot() {
+  const got = await db.getMany(DATA_KEYS);
+  for (const k of DATA_KEYS) if (got[k] !== undefined && got[k] !== null) S[k] = got[k];
+  S.settings = { ...DEFAULT_SETTINGS, ...S.settings };
+  await ensureBundledPacks();
+  reindex();
+  applySettings();
+  if (!SINGLE && 'serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+  setupBackButton();
+  setupPwaUpdate();
+  render();
+}
+
+// GitHub Pages で公開した単一HTML版：オフライン用キャッシュ（sw.js）を登録し、新しい版が見つかったら
+// 「新しいバージョンがあります」のバーを出す。［更新］で切り替えて再読み込み（進行は保存済み）。
+// ファイルから開いた場合・claude.ai の試遊版では登録しない／できない。
+function setupPwaUpdate() {
+  if (!SINGLE || !('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol) || !document.querySelector('link[rel="manifest"]')) return;
+  const sw = navigator.serviceWorker;
+  let reloading = false;
+  const bar = (w) => {
+    if (document.getElementById('upd')) return;
+    const d = h('div', { id: 'upd', role: 'status' },
+      h('span', null, '新しいバージョンがあります'),
+      h('button', { onclick: () => { reloading = true; w.postMessage('skip'); } }, '更新'),
+      h('button', { class: 'x', 'aria-label': 'あとで', onclick: () => d.remove() }, '×'));
+    document.body.appendChild(d);
+  };
+  sw.addEventListener('controllerchange', () => { if (reloading) { leaving = true; location.reload(); } });
+  sw.register('sw.js').then((reg) => {
+    const watch = (w) => {
+      if (!w) return;
+      const f = () => { if (w.state === 'installed' && sw.controller) bar(w); };
+      w.addEventListener('statechange', f);
+      f();
+    };
+    if (reg.waiting && sw.controller) bar(reg.waiting);
+    watch(reg.installing);
+    reg.addEventListener('updatefound', () => watch(reg.installing));
+    // 起動中も、画面に戻ったときと1時間ごとに新しい版を確認する
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+    setInterval(() => reg.update().catch(() => {}), 3600 * 1000);
+  }).catch(() => {});
+}
+
+// 単一HTML版（tools/build_single.py で作成）では、データと画像がファイル内に埋め込まれている
+const SINGLE = typeof window !== 'undefined' && !!window.__EITANGO_SINGLE__;
+
+// スマホの「戻る」：アプリ内で前の画面へ。ホームでは終了を確認する（進行は自動保存済み）
+let leaving = false;
+function setupBackButton() {
+  try { history.pushState({ eitango: 1 }, ''); } catch (e) { return; }
+  addEventListener('popstate', async () => {
+    if (leaving) return;
+    const root = document.getElementById('modal-root');
+    if (root && root.children.length) { root.replaceChildren(); try { history.pushState({ eitango: 1 }, ''); } catch (e) {} return; }
+    if (view.name !== 'home') {
+      const back = { word: 'words', import: 'words' }[view.name] || 'home';
+      try { history.pushState({ eitango: 1 }, ''); } catch (e) {}
+      if (view.name === 'play' && S.session && !S.session.finished) { await save('session'); toast('中断しました。ホームの「続きから」で再開できます'); }
+      go(back, back === 'words' ? { q: view.q, filter: view.filter } : {});
+      return;
+    }
+    try { history.pushState({ eitango: 1 }, ''); } catch (e) {}
+    const ok = await confirmBox(['アプリを終了しますか？', '進行状況は自動保存されています。'], '終了する');
+    if (ok) { leaving = true; try { history.go(-2); } catch (e) {} try { window.close(); } catch (e) {} }
+  });
+}
+
+// 同梱パック：初回取得時に端末内DBへ保存（以後はオフラインでもDBから遊べる）
+async function ensureBundledPacks() {
+  try {
+    const res = await fetch('data/index.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const idx = await res.json();
+    for (const f of idx.packs) {
+      const pr = await fetch('data/' + f, { cache: 'no-cache' });
+      if (!pr.ok) continue;
+      const pack = await pr.json();
+      const cur = S.packs.find((p) => p.packId === pack.packId);
+      if (!cur || (pack.packVersion || 0) > (cur.packVersion || 0)) installPack(pack, 'bundled');
+    }
+    await save('packs', 'archive');
+  } catch (e) {
+    // オフライン：保存済みパックで続行
+  }
+}
+
+function installPack(pack, origin) {
+  const v = validatePack(pack);
+  if (!v.ok) return v;
+  const cur = S.packs.find((p) => p.packId === pack.packId);
+  if (cur) {
+    // 旧版の問題を保管（履歴は当時の版を参照できる）
+    for (const old of cur.puzzles) {
+      const nu = pack.puzzles.find((x) => x.id === old.id);
+      if (!nu || nu.version !== old.version) S.archive[`${old.id}@${old.version}`] = old;
+    }
+    S.packs = S.packs.map((p) => (p.packId === pack.packId ? { ...pack, origin, installedAt: Date.now(), disabled: cur.disabled } : p));
+  } else S.packs = [...S.packs, { ...pack, origin, installedAt: Date.now() }];
+  return v;
+}
+
+function applySettings() {
+  document.documentElement.style.setProperty('--fs', S.settings.fontScale);
+  document.body.classList.toggle('reduce', !!S.settings.reduceMotion);
+}
+
+// ---------- 集計 ----------
+function summary() {
+  const st = wordStatuses(index, S.words, S.reports);
+  const el = eligiblePuzzles(index, S.words, S.reports);
+  const counts = { total: S.words.length, ready: 0, pending: 0, reviewing: 0, suspended: 0 };
+  for (const w of S.words) counts[st[w.id].status]++;
+  const byType = {};
+  for (const t of TYPES) byType[t] = el.filter((p) => p.type === t).length;
+  let senseCount = 0, due = 0;
+  const now = Date.now();
+  for (const w of S.words) {
+    const ss = sensesForWord(w, index).filter((s) => !s.helper);
+    senseCount += ss.length;
+    for (const s of ss) if (isDue(S.progress[progKey(w.id, s.id)], now)) due++;
+  }
+  const allApproved = index.puzzles.filter((p) => p.status === 'approved').length;
+  const drafts = index.puzzles.filter((p) => p.status === 'draft').length;
+  return { st, el, counts, byType, senseCount, due, allApproved, drafts };
+}
+
+// ---------- 共通レイアウト ----------
+function layout(title, body, { nav = true, headerRight = null } = {}) {
+  const tabs = [['home', 'ホーム'], ['words', '単語帳'], ['data', 'データ']];
+  app.replaceChildren(...[
+    h('header', { class: 'top' }, h('h1', null, title), headerRight),
+    h('main', null, body),
+    nav ? h('nav', { class: 'bottom', 'aria-label': 'メイン' }, h('div', { class: 'inner' }, tabs.map(([k, l]) =>
+      h('button', { 'aria-current': view.name === k || (k === 'words' && ['word', 'import'].includes(view.name)) ? 'page' : null, onclick: () => go(k) }, l)))) : null,
+  ].filter(Boolean));
+  window.scrollTo(0, view.keepScroll ? window.scrollY : 0);
+}
+function go(name, extra = {}) { view = { name, ...extra }; render(); }
+function actionBar(buttons) {
+  app.appendChild(h('div', { class: 'actions' + (buttons.length === 1 ? ' one' : ' two') }, h('div', { class: 'inner' }, buttons)));
+}
+function dramaCtx() {
+  return {
+    S, view, save, go, toast, layout, actions: actionBar, rerender: () => { view.keepScroll = false; render(); },
+    index, startPreview: (packId) => startRound(8, { packId }), importList: importBundledList,
+  };
+}
+
+function render() {
+  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, words: renderWords, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
+  fn();
+}
+
+// ---------- ホーム ----------
+function renderHome() {
+  const sm = summary();
+  const sess = S.session && !S.session.finished ? S.session : null;
+  const body = [];
+  if (!db.persistent) body.push(h('div', { class: 'notice warn' }, 'この環境では端末内保存が使えないため、閉じると記録が消えます。'));
+  if (sess) {
+    body.push(h('div', { class: 'card' }, h('h2', null, '中断中のラウンド'),
+      h('p', null, `${sess.pos + 1}/${sess.ids.length} 問目から再開できます（得点 ${sess.score}）。`),
+      h('button', { class: 'primary big', onclick: () => go('play') }, '続きから')));
+  }
+  body.push(h('div', { class: 'card' },
+    h('button', { class: 'primary big', onclick: () => startRound(8), disabled: !sm.el.length }, 'シャッフルで遊ぶ（8問）'),
+    h('div', { style: { height: '.5rem' } }),
+    h('button', { class: 'big', onclick: () => startRound(4), disabled: !sm.el.length }, '短く遊ぶ（4問）'),
+    sess ? h('p', { class: 'muted small' }, '新しく始めると中断中のラウンドは終了扱いになります。') : null,
+    !S.words.length ? h('p', { class: 'notice' }, 'まだ単語が登録されていません。単語帳 → 取り込み から登録してください。') : (!sm.el.length ? h('p', { class: 'notice' }, '出題可能な問題がありません。登録語に対応する承認済み問題パックが必要です。') : null)));
+  body.push(dramaHomeCard(dramaCtx()));
+  body.push(h('div', { class: 'card' }, h('h2', null, '単語の状況'),
+    h('div', { class: 'stats' },
+      stat('登録語数', sm.counts.total), stat('出題可能語数', sm.counts.ready),
+      stat('問題作成待ち', sm.counts.pending), stat('問題確認中', sm.counts.reviewing),
+      stat('用法数（出題可能語）', sm.senseCount), stat('復習期限の用法', sm.due)),
+    h('h3', null, '形式別の出題可能な問題'),
+    h('table', { class: 'mini' }, TYPES.map((t) => h('tr', null, h('td', null, TYPE_LABEL[t]), h('td', null, `${sm.byType[t]} 問`), h('td', null, sm.byType[t] < 2 ? h('span', { class: 'badge pending' }, '不足') : '')))),
+    sm.drafts ? h('p', { class: 'muted small' }, `未確認（出題対象外）の問題：${sm.drafts} 問`) : null));
+  layout('英単語シャッフルパズル', body);
+}
+const stat = (label, n) => h('div', { class: 'stat' }, h('span', { class: 'small muted' }, label), h('b', null, String(n)));
+
+async function startRound(size, opts = {}) {
+  if (S.session && !S.session.finished) {
+    const ok = await confirmBox('中断中のラウンドを終了して新しく始めますか？（ここまでの記録は保存済みです）', '新しく始める');
+    if (!ok) return;
+    S.session.finished = true;
+  }
+  const seed = opts.seed ?? newSeed();
+  const eligible = eligiblePuzzles(index, S.words, S.reports).filter((p) => !opts.packId || p.packId === opts.packId);
+  const round = buildRound({ eligible, size, progress: S.progress, now: Date.now(), seed, words: S.words });
+  if (!round.ids.length) { toast(opts.packId ? '予習問題の単語が単語帳にありません。先に単語を追加してください' : '出題できる問題がありません'); return; }
+  S.session = {
+    id: 's' + Date.now().toString(36), seed, size, ids: round.ids, notices: round.notices, pos: 0, states: {}, results: {},
+    score: 0, applied: [], startedAt: Date.now(), finished: false, packId: opts.packId || null, versions: Object.fromEntries(round.ids.map((id) => [id, index.puzzles.find((p) => p.id === id).version])),
+  };
+  await save('session');
+  go('play');
+}
+
+// ---------- プレイ ----------
+function currentPuzzle() {
+  const s = S.session;
+  const id = s.ids[s.pos];
+  const p = index.puzzles.find((x) => x.id === id) || S.archive[`${id}@${s.versions[id]}`];
+  return p;
+}
+
+function renderPlay() {
+  const sess = S.session;
+  if (!sess || sess.finished) return go('home');
+  const p = currentPuzzle();
+  if (!p) {
+    // 問題が削除された：飛ばす
+    sess.pos++;
+    if (sess.pos >= sess.ids.length) return finishRound();
+    return renderPlay();
+  }
+  if (!sess.states[p.id]) { sess.states[p.id] = initState(p, sess.seed, S.settings); save('session'); }
+  const st = sess.states[p.id];
+  const update = (patch) => {
+    Object.assign(st, patch);
+    save('session');
+    view.keepScroll = true;
+    renderPlay();
+    view.keepScroll = false;
+  };
+  const ctx = { update, settings: S.settings, reduceDrag: S.settings.reduceDrag };
+  const body = [];
+  if (sess.pos === 0 && sess.notices.length && !st.judgeCount && !st.done) {
+    body.push(h('div', { class: 'notice' }, h('b', null, 'ラウンドの調整：'), h('ul', null, sess.notices.map((n) => h('li', null, n)))));
+  }
+  body.push(h('div', { class: 'ptop' }, h('span', { class: 'progress' }, `${sess.pos + 1} / ${sess.ids.length}`), h('span', { class: 'ptype' }, TYPE_LABEL[p.type]), h('span', { class: 'muted small' }, `得点 ${sess.score}`)));
+  body.push(h('p', { class: 'rule' }, RULES[p.type]));
+  body.push(renderBoard(p, st, ctx));
+  for (const t of st.hintsShown) body.push(h('div', { class: 'hintbox' }, '💡 ', t));
+  if (st.feedback) body.push(h('div', { class: 'feedback ' + (st.feedback.ok ? 'ok' : 'ng'), role: 'alert' }, st.feedback.ok ? '○ ' : '✕ ', st.feedback.text));
+  if (st.done) body.push(explanationView(p, st));
+  const header = h('button', { onclick: suspendRound, 'aria-label': 'ラウンドを中断してホームへ' }, '中断');
+  layout('パズル', body, { nav: false, headerRight: header });
+  app.appendChild(st.done
+    ? h('div', { class: 'actions two' }, h('div', { class: 'inner' },
+        h('button', { onclick: () => reportPuzzle(p) }, '問題を報告'),
+        h('button', { class: 'primary', onclick: nextPuzzle }, sess.pos + 1 >= sess.ids.length ? '結果を見る' : '次の問題へ')))
+    : h('div', { class: 'actions' }, h('div', { class: 'inner' },
+        h('button', { onclick: () => useHint(p, st, update) }, 'ヒント'),
+        h('button', { onclick: () => undo(p, st, update), disabled: !canUndo(p, st) }, '戻す'),
+        h('button', { onclick: () => skip(p, st) }, st.wrongJudges ? '答え' : 'スキップ'),
+        h('button', { class: 'primary', onclick: () => doJudge(p, st, update), disabled: !canJudge(p, st) }, '判定'))));
+}
+
+function canUndo(p, s) {
+  if (p.type === 'route') return s.path.length > 0;
+  if (p.type === 'common') return !!s.selected;
+  if (p.type === 'swap') return s.moves > 0;
+  if (p.type === 'dialogue') return s.placement.some((x) => x);
+  return false;
+}
+function undo(p, s, update) {
+  if (p.type === 'route') return update({ path: s.path.slice(0, -1), feedback: null });
+  if (p.type === 'common') return update({ selected: null, feedback: null });
+  if (p.type === 'swap') return update({ placement: s.initial.slice(), selected: null, feedback: null });
+  if (p.type === 'dialogue') return update({ placement: s.placement.map(() => null), selected: null, feedback: null });
+}
+function canJudge(p, s) {
+  if (p.type === 'common') return !!s.selected;
+  if (p.type === 'route') return s.path.length === p.conditions.length;
+  if (p.type === 'dialogue') return s.placement.every((x) => x);
+  return true;
+}
+function useHint(p, s, update) {
+  const hint = nextHint(p, s, S.settings);
+  if (hint.none) return toast(hint.text);
+  update({ hintsUsed: s.hintsUsed + 1, hintsShown: [...s.hintsShown, hint.text], ...(hint.patch || {}) });
+}
+
+const ROUTE_REASON = {
+  condition_mismatch: (st) => `${st + 1}枚目のカードが条件${st + 1}に合っていません。`,
+  not_reach_goal: () => '最後のカードから G に進めません。',
+  too_short: () => 'カードの枚数が足りません。',
+  too_long: () => 'カードが多すぎます。',
+  not_adjacent: () => '隣り合っていないカードがあります。',
+  revisit: () => '同じカードは2回通れません。',
+};
+
+async function doJudge(p, s, update) {
+  const r = judge(p, s);
+  if (r.incomplete) return toast('まだすべて配置されていません');
+  const ans = answerOf(p, s);
+  const patch = { judgeCount: s.judgeCount + 1, lastAnswer: ans };
+  if (s.firstAnswer == null) patch.firstAnswer = ans;
+  if (r.correct) {
+    Object.assign(s, patch);
+    await finalize(p, s, false);
+    return;
+  }
+  patch.wrongJudges = s.wrongJudges + 1;
+  patch.lastWrong = p.type === 'common' ? s.selected : p.type === 'route' ? null : s.placement.slice();
+  let text = 'まだ成立していません。';
+  if (p.type === 'common') text = `「${s.selected}」は3文すべてには入りません。`;
+  if (p.type === 'swap' || p.type === 'dialogue') text = `${r.wrongCount}か所が合っていません。`;
+  if (p.type === 'route') { text = (ROUTE_REASON[r.reason] || (() => '条件を満たしていません。'))(r.step); patch.lastWrongReason = text; }
+  patch.feedback = { ok: false, text: text + ' もう一度どうぞ。' };
+  update(patch);
+}
+
+async function skip(p, s) {
+  const ok = await confirmBox(s.wrongJudges ? '答えと解説を表示しますか？' : 'この問題をスキップして答えを見ますか？', '表示する');
+  if (!ok) return;
+  s.skipped = true;
+  await finalize(p, s, true);
+}
+
+// 1問の確定：得点、習得記録、試行記録
+async function finalize(p, s, skipped) {
+  const sess = S.session;
+  const solved = !skipped;
+  const outcome = classify({ skipped, wrongJudges: s.wrongJudges, hintsUsed: s.hintsUsed, solved });
+  let pts = 0;
+  const parts = [];
+  if (solved) {
+    pts += 100; parts.push('クリア100');
+    if (!s.hintsUsed) { pts += 50; parts.push('ヒントなし50'); }
+    if (s.wrongJudges === 0) { pts += 50; parts.push('初回判定成功50'); }
+    if (p.type === 'swap' && s.moves <= minSwaps(p, s.initial)) { pts += 20; parts.push('最短手数20'); }
+  }
+  sess.score += pts;
+  // 習得記録の対象：登録語に属する用法のみ（補助語は記録しない）
+  const entries = [];
+  for (const sid of p.senseIds) {
+    const sense = index.senses[sid];
+    if (!sense || sense.helper) continue;
+    const w = matchWord(sense.word, S.words, !!index.caseSensitive[sense.word]);
+    if (!w) continue;
+    entries.push({ wordId: w.id, senseId: sid, direct: (p.directSenseIds || []).includes(sid) });
+  }
+  const applied = new Set(sess.applied);
+  const now = Date.now();
+  const res = applyOutcome(S.progress, { entries, outcome, contextIds: p.contextIds || [], now, sessionId: sess.id, puzzleId: p.id, puzzleType: p.type, appliedInSession: applied });
+  S.progress = res.progress;
+  sess.applied = [...applied];
+  S.attempts.push({
+    puzzleId: p.id, version: p.version, sessionId: sess.id, type: p.type, firstAnswer: s.firstAnswer, lastAnswer: s.lastAnswer ?? answerOf(p, s),
+    hintsUsed: s.hintsUsed, judgeCount: s.judgeCount, wrongJudges: s.wrongJudges, skipped, outcome, contextIds: p.contextIds || [],
+    startedAt: s.startedAt, at: now, durationMs: now - s.startedAt, points: pts,
+  });
+  if (S.attempts.length > 5000) S.attempts = S.attempts.slice(-5000);
+  sess.results[p.id] = { outcome, pts, parts, changes: res.changes };
+  s.done = true; s.outcome = outcome;
+  s.feedback = solved ? { ok: true, text: `正解！ +${pts}点（${parts.join('・')}）` } : null;
+  await save('session', 'progress', 'attempts');
+  view.keepScroll = false;
+  renderPlay();
+  setTimeout(() => document.querySelector('.explain')?.scrollIntoView({ behavior: S.settings.reduceMotion ? 'auto' : 'smooth', block: 'start' }), 30);
+}
+
+const OUTCOME_LABEL = { clean: 'ヒントなし正解', hint: 'ヒントあり正解', wrong: '誤答あり', skip: 'スキップ' };
+const EFFECT_LABEL = { advance: '復習段階UP', same_day: '同日のため段階据え置き', same_context: '同じ例文のため据え置き', demote: '段階を1つ戻し翌日に復習', tomorrow: '段階据え置き・翌日に復習', retry_in_round: '同ラウンド内のため記録のみ', aux: '補助記録（複数用法の問題）' };
+
+function explanationView(p, s) {
+  const att = S.session.results[p.id];
+  const cls = s.outcome === 'skip' ? 'skipped' : s.outcome === 'wrong' ? 'wrong' : '';
+  const flag = s.misjudge;
+  return h('section', { class: 'explain ' + cls, 'aria-label': '解説' },
+    h('h3', null, s.outcome === 'skip' ? '答えと解説' : '解説', ' ', h('span', { class: 'badge' }, OUTCOME_LABEL[s.outcome])),
+    solutionView(p),
+    h('p', null, p.explanation),
+    wrongDiffView(p, s),
+    att && att.changes.length ? h('details', null, h('summary', { class: 'small' }, '学習記録への反映'), h('ul', { class: 'small' }, att.changes.map((c) => h('li', null, `${index.senses[c.senseId]?.word} ／ ${index.senses[c.senseId]?.gloss}：${EFFECT_LABEL[c.effect] || c.effect}`)))) : null,
+    s.wrongJudges ? h('div', { class: 'row small' }, '間違いの理由（任意）：',
+      ['意味を取り違えた', '操作を間違えた'].map((l) => h('button', { class: flag === l ? 'chosen' : '', onclick: () => {
+        s.misjudge = l;
+        const a = [...S.attempts].reverse().find((x) => x.puzzleId === p.id && x.sessionId === S.session.id);
+        if (a) a.selfReport = l;
+        save('session', 'attempts'); view.keepScroll = true; renderPlay(); view.keepScroll = false;
+      } }, l))) : null);
+}
+
+async function reportPuzzle(p) {
+  const reasons = ['英文が不自然', '答えが複数ありそう', '解説・意味が誤り', '難しすぎる/易しすぎる', 'その他'];
+  let picked = reasons[0];
+  const sel = h('select', { onchange: (e) => (picked = e.target.value) }, reasons.map((r) => h('option', null, r)));
+  const ok = await modal(h('div', null, h('h2', null, '問題を報告'), h('p', { class: 'small' }, '報告した問題は出題を停止します（データ管理から再開できます）。'), sel), [
+    { label: 'キャンセル', value: false }, { label: '報告して停止', value: true, class: 'danger' }]);
+  if (!ok) return;
+  S.reports[p.id] = { suspended: true, reason: picked, at: Date.now(), version: p.version };
+  await save('reports');
+  toast('この問題の出題を停止しました');
+}
+
+async function nextPuzzle() {
+  const sess = S.session;
+  sess.pos++;
+  if (sess.pos >= sess.ids.length) return finishRound();
+  renderPlay(); // 盤面状態を作ってから保存（renderPlay 内で保存される）
+}
+async function suspendRound() {
+  await save('session');
+  toast('中断しました。ホームの「続きから」で再開できます');
+  go('home');
+}
+async function finishRound() {
+  const sess = S.session;
+  sess.finished = true;
+  sess.finishedAt = Date.now();
+  S.scoreLog.push({ sessionId: sess.id, seed: sess.seed, score: sess.score, n: sess.ids.length, at: sess.finishedAt });
+  await save('session', 'scoreLog');
+  go('results');
+}
+
+// ---------- 結果 ----------
+function renderResults() {
+  const sess = S.session;
+  if (!sess) return go('home');
+  const rows = sess.ids.map((id) => {
+    const p = index.puzzles.find((x) => x.id === id) || S.archive[`${id}@${sess.versions[id]}`];
+    return { p, r: sess.results[id] };
+  }).filter((x) => x.p);
+  const touched = {};
+  for (const { r } of rows) for (const c of r?.changes || []) {
+    touched[c.key] = touched[c.key] || { senseId: c.senseId, effects: [] };
+    touched[c.key].effects.push(c);
+  }
+  const retry = rows.filter(({ r }) => r && r.outcome !== 'clean');
+  const body = [
+    h('div', { class: 'card' }, h('h2', null, `得点 ${sess.score}`), h('p', { class: 'muted small' }, `${rows.length} 問 ／ シード ${sess.seed}（不具合時の再現用）`),
+      h('table', { class: 'mini' }, rows.map(({ p, r }) => h('tr', null, h('td', null, TYPE_LABEL[p.type]), h('td', null, p.targetWords.join(', ')), h('td', null, r ? OUTCOME_LABEL[r.outcome] : '未回答'), h('td', null, r ? `${r.pts}点` : ''))))),
+    h('div', { class: 'card' }, h('h2', null, '今回触れた意味'),
+      Object.keys(touched).length ? h('ul', { class: 'plain' }, Object.entries(touched).map(([k, t]) => {
+        const sense = index.senses[t.senseId];
+        const rec = S.progress[k];
+        const direct = t.effects.some((e) => e.direct);
+        return h('li', null, h('b', null, sense?.word), ' ', sense?.gloss, h('div', { class: 'small muted' },
+          direct ? `復習段階：${STAGE_LABEL[rec?.stage || 0]}　次回 ${fmtDate(rec?.due)}` : '補助記録のみ（段階は変わりません）',
+          '　', t.effects.map((e) => EFFECT_LABEL[e.effect]).join(' / ')));
+      })) : h('p', { class: 'muted' }, '登録語の用法はありませんでした。')),
+    retry.length ? h('div', { class: 'card' }, h('h2', null, '再挑戦候補'), h('p', { class: 'small muted' }, 'ヒント・誤答・スキップのあった問題の単語です。同じラウンド内の再挑戦では復習段階は進みません。'),
+      h('p', null, [...new Set(retry.flatMap(({ p }) => p.targetWords))].join(', '))) : null,
+    h('button', { class: 'primary big', onclick: () => startRound(sess.size) }, 'もう一度遊ぶ'),
+    h('div', { style: { height: '.5rem' } }),
+    h('button', { class: 'big', onclick: () => go('home') }, 'ホームへ'),
+  ];
+  layout('結果', body);
+}
+
+// ---------- 単語帳 ----------
+function renderWords() {
+  const st = wordStatuses(index, S.words, S.reports);
+  const q = (view.q || '').toLowerCase();
+  const filter = view.filter || 'all';
+  const list = S.words.filter((w) => (!q || w.text.toLowerCase().includes(q) || (w.note || '').toLowerCase().includes(q)) && (filter === 'all' || st[w.id].status === filter));
+  const search = h('input', { type: 'search', placeholder: '検索（英語・メモ）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
+  const chips = [['all', 'すべて'], ['ready', '出題可能'], ['reviewing', '確認中'], ['pending', '作成待ち'], ['suspended', '停止中']];
+  const body = [
+    h('div', { class: 'row' }, h('button', { class: 'primary', onclick: () => go('import') }, '取り込み'), h('span', { class: 'muted small grow' }, `${S.words.length} / ${WORD_LIMIT} 語`)),
+    h('div', { style: { margin: '.6rem 0' } }, search),
+    h('div', { class: 'row', role: 'group', 'aria-label': '絞り込み' }, chips.map(([k, l]) => h('button', { class: filter === k ? 'chosen' : '', onclick: () => go('words', { q: view.q, filter: k }) }, l))),
+    h('ul', { class: 'plain' }, list.slice(0, 400).map((w) => h('li', null, h('button', { style: { width: '100%', textAlign: 'left', border: 0, background: 'none' }, onclick: () => go('word', { id: w.id, q: view.q, filter }) },
+      h('div', { class: 'row' }, h('b', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st[w.id].status }, WORD_STATUS_LABEL[st[w.id].status])),
+      w.note ? h('div', { class: 'muted small' }, w.note.slice(0, 60)) : null)))),
+    list.length > 400 ? h('p', { class: 'muted small' }, '先頭400件を表示しています。検索で絞り込んでください。') : null,
+  ];
+  layout('単語帳', body);
+}
+
+function renderWordDetail() {
+  const w = S.words.find((x) => x.id === view.id);
+  if (!w) return go('words');
+  const st = wordStatuses(index, S.words, S.reports)[w.id];
+  const senses = sensesForWord(w, index).filter((s) => !s.helper);
+  const note = h('textarea', { 'aria-label': 'メモ' }, w.note || '');
+  note.value = w.note || '';
+  const pri = h('select', { 'aria-label': '優先度' }, [1, 2, 3].map((n) => h('option', { value: n, selected: w.priority === n }, `優先度 ${n}${n === 3 ? '（高）' : n === 1 ? '（低）' : ''}`)));
+  const body = [
+    h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
+      h('p', { class: 'small muted' }, `承認済み問題 ${st.approved} 問（${Object.entries(st.byType).map(([t, n]) => `${TYPE_LABEL[t]}${n}`).join('・') || 'なし'}）／ 未確認 ${st.draft} 問`),
+      st.status === 'pending' ? h('p', { class: 'notice small' }, 'この単語の問題はまだ作られていません。問題パックを追加すると出題されます。') : null,
+      h('h3', null, 'メモ'), note,
+      h('h3', null, '優先度'), pri,
+      (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
+      (w.tags || []).length ? h('p', { class: 'small' }, 'タグ：', w.tags.join('、')) : null,
+      h('p', { class: 'small muted' }, `取込元：${w.source?.name || w.source?.type || '—'} ${w.source?.line ? `${w.source.line}行目` : ''}`),
+      h('div', { class: 'row' }, h('button', { class: 'primary', onclick: async () => { w.note = note.value; w.priority = Number(pri.value); w.updatedAt = Date.now(); await save('words'); toast('保存しました'); } }, '保存'))),
+    h('div', { class: 'card' }, h('h2', null, '用法別の状態'),
+      senses.length ? h('table', { class: 'mini' }, h('tr', null, h('th', null, '用法'), h('th', null, '段階'), h('th', null, '次回'), h('th', null, '記録')),
+        senses.map((s) => {
+          const r = S.progress[progKey(w.id, s.id)];
+          return h('tr', null, h('td', null, s.gloss), h('td', null, STAGE_LABEL[r?.stage || 0]), h('td', null, fmtDate(r?.due)),
+            h('td', { class: 'small' }, r ? `直接 ○${r.direct.clean}/ヒ${r.direct.hint}/✕${r.direct.wrong}/飛${r.direct.skip}　補助 ○${r.aux.success}/✕${r.aux.fail}` : '—'));
+        })) : h('p', { class: 'muted' }, '用法データはまだありません（問題パック制作時に整理します）。')),
+    h('div', { class: 'card' },
+      h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !!w.suspended, onchange: async (e) => { w.suspended = e.target.checked; await save('words'); renderWordDetail(); } }), h('span', null, 'この単語を出題停止にする')),
+      h('button', { class: 'danger', onclick: async () => {
+        if (!(await confirmBox([`「${w.text}」を削除しますか？`, '学習記録は残り、同じ表記で再登録すると引き継がれます。'], '削除', true))) return;
+        S.words = S.words.filter((x) => x.id !== w.id); await save('words'); go('words', { q: view.q, filter: view.filter });
+      } }, 'この単語を削除')),
+  ];
+  layout('単語の詳細', body, { headerRight: h('button', { onclick: () => go('words', { q: view.q, filter: view.filter }) }, '戻る') });
+}
+
+// ---------- 取り込み ----------
+function renderImport() {
+  const v = view;
+  const ta = h('textarea', { placeholder: '1行1単語。例：\nsharp\nrun：経営する用法が苦手\n\nCSV（word,note,example,priority,tags）や、番号付き＋👉例文の形式も可', 'aria-label': '貼り付け' });
+  if (v.text && !v.plan) ta.value = v.text;
+  const file = h('input', { type: 'file', accept: '.txt,.csv,text/plain,text/csv', 'aria-label': 'ファイルを選択', onchange: async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    const text = await readFileText(f);
+    preparePlan(text, { type: f.name.toLowerCase().endsWith('.csv') ? 'csv' : 'txt', name: f.name });
+  } });
+  const body = [];
+  if (!v.plan) {
+    body.push(h('div', { class: 'card' }, h('h2', null, '貼り付け'), ta, h('div', { class: 'row', style: { marginTop: '.5rem' } },
+      h('button', { class: 'primary', onclick: () => preparePlan(ta.value, { type: 'paste', name: '貼り付け' }) }, '確認する'))));
+    body.push(h('div', { class: 'card' }, h('h2', null, 'ファイル（TXT / CSV, UTF-8）'), file));
+    body.push(h('div', { class: 'card' }, h('h2', null, '同梱のリスト'), h('p', { class: 'small muted' }, '開発時に受け取ったリストです。'),
+      h('div', { class: 'row' }, (v.bundled || []).map((l) => h('button', { onclick: async () => {
+        try { const t = await (await fetch('data/' + l.file)).text(); preparePlan(t, { type: l.file.endsWith('.csv') ? 'csv' : 'txt', name: l.label }, l.noteMode); } catch (e) { toast('読み込めませんでした'); }
+      } }, l.label)))));
+    if (!v.bundled) fetch('data/index.json').then((r) => r.json()).then((j) => { if (view.name === 'import' && !view.plan) { view.bundled = j.lists || []; renderImport(); } }).catch(() => {});
+    if (v.report) body.unshift(importReportView(v.report));
+  } else body.push(planView(v.plan, v.parsed, v.source));
+  layout('単語の取り込み', body, { headerRight: h('button', { onclick: () => go('words') }, '戻る') });
+}
+
+// 同梱リストを取り込み画面（確認つき）で開く
+async function importBundledList(file, label) {
+  try {
+    const t = await (await fetch('data/' + file)).text();
+    view = { name: 'import' };
+    preparePlan(t, { type: file.endsWith('.csv') ? 'csv' : 'txt', name: label });
+  } catch (e) { toast('読み込めませんでした'); }
+}
+
+function preparePlan(text, source, noteMode = 'append') {
+  if (!text.trim()) return toast('内容が空です');
+  const parsed = parseInput(text, source.type);
+  const choices = {};
+  for (const l of parsed.links) if (l.reason !== 'exact') choices[l.line] = l.defaultOn;
+  const plan = planImport(parsed, S.words, choices, { noteMode });
+  go('import', { plan, parsed, source, choices, noteMode, bundled: view.bundled });
+}
+
+function planView(plan, parsed, source) {
+  const v = view;
+  const sec = (title, items, fmt) => items.length ? h('details', { open: items.length <= 12 }, h('summary', null, `${title}（${items.length}）`), h('ul', { class: 'small' }, items.map((x) => h('li', null, fmt(x))))) : null;
+  const linkBox = plan.links.length ? h('div', { class: 'card' }, h('h3', null, `メモ行の対応付け（${plan.links.length}）`),
+    h('p', { class: 'small muted' }, '後ろにまとめて書かれたメモの見出しが、番号付きの単語と少し違う表記です。チェックを外すと別の語として登録します。原表記はメモ内に残します。'),
+    plan.links.map((l) => h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: v.choices[l.line] !== false, onchange: (e) => {
+      v.choices[l.line] = e.target.checked;
+      v.plan = planImport(parsed, S.words, v.choices, { noteMode: v.noteMode }); view.keepScroll = true; renderImport(); view.keepScroll = false;
+    } }), h('span', null, `${l.line}行目「${l.head}」→「${l.targetWord}」（${l.reason}）`)))) : null;
+  const mode = h('select', { onchange: (e) => { v.noteMode = e.target.value; v.plan = planImport(parsed, S.words, v.choices, { noteMode: v.noteMode }); view.keepScroll = true; renderImport(); view.keepScroll = false; } }, [['append', '既存メモに追記（既定）'], ['keep', '既存メモを残す（空欄のみ補完）'], ['overwrite', '新しいメモで上書き']].map(([k, l]) => h('option', { value: k, selected: v.noteMode === k }, l)));
+  return h('div', null,
+    h('div', { class: 'card' }, h('h2', null, '取り込みの確認（まだ保存していません）'),
+      h('p', { class: 'small muted' }, `形式：${{ csv: 'CSV', lines: '1行1単語', free: '自由形式（番号・例文つき）' }[plan.format]} ／ 取込元：${source.name}`),
+      h('div', { class: 'stats' }, stat('読み取った項目', plan.total), stat('新規追加', plan.add.length), stat('更新（既存語）', plan.update.length), stat('変更なし', plan.unchanged.length), stat('ファイル内の完全重複', plan.exactDup.length), stat('エラー行', plan.errors.length)),
+      plan.overLimit ? h('p', { class: 'notice warn' }, `登録上限 ${WORD_LIMIT} 語を超えるため保存できません。行数を減らしてください。`) : null),
+    linkBox,
+    h('div', { class: 'card' },
+      sec('新規追加', plan.add, (x) => [h('b', null, x.text), x.note ? `：${x.note}` : '', x.examples.length ? `（例文${x.examples.length}）` : '']),
+      sec('更新', plan.update, (x) => [h('b', null, x.text), `：${x.note}`]),
+      sec('表記の修正（改名）', plan.rename, (x) => [h('b', null, x.from), ' → ', h('b', null, x.text)]),
+      sec('ファイル内の完全重複（1つにまとめ、メモと例文は結合）', plan.exactDup, (x) => `${x.text}（${x.firstLine}行目と${x.line}行目）`),
+      sec('大文字小文字違いの候補（自動統合しません）', plan.caseCandidates, (x) => `${x.text} ⇔ ${x.others.join(', ')}`),
+      sec('活用形・派生形の候補（別の語として登録します）', plan.inflectionCandidates, (x) => `${x.text} ← ${x.bases.join(', ')}`),
+      sec('表記の確認候補（原表記のまま登録）', plan.spellingCandidates, (x) => `${x.line}行目 ${x.text}：${x.message}`),
+      sec('注意', plan.warnings, (x) => `${x.line ?? ''}行目 ${x.message}`),
+      sec('エラー行（登録しません）', plan.errors, (x) => `${x.line ?? ''}行目 ${x.word ? `「${x.word}」` : ''}${x.message}`)),
+    plan.update.length || plan.rename.length ? h('div', { class: 'card' }, h('h3', null, '既存語のメモの扱い'), mode, plan.update.some((u) => u.noteFrom) ? h('p', { class: 'small' }, 'メモ修正用のファイルです。旧メモの部分だけを置き換え、ほかの追記は残します（上の選択に関係なく適用）。') : null, h('p', { class: 'small muted' }, '再取り込みしても学習履歴は消えません。')) : null,
+    h('div', { class: 'row' },
+      h('button', { onclick: () => go('import', { bundled: v.bundled }) }, 'やめる'),
+      h('button', { class: 'primary grow', disabled: plan.overLimit || (!plan.add.length && !plan.update.length && !plan.rename.length), onclick: async () => {
+        const before = S.words.length;
+        S.words = applyImport(plan, S.words, { noteMode: v.noteMode, source: { type: source.type, name: source.name } });
+        await save('words');
+        const st = wordStatuses(index, S.words, S.reports);
+        const added = plan.add.map((a) => a.text);
+        const addedW = S.words.filter((w) => added.includes(w.text));
+        const report = { source: source.name, added: plan.add.length, updated: plan.update.length, total: S.words.length, before,
+          ready: addedW.filter((w) => st[w.id].status === 'ready').length, pending: addedW.filter((w) => st[w.id].status === 'pending').length,
+          reviewing: addedW.filter((w) => st[w.id].status === 'reviewing').length, errors: plan.errors.length };
+        go('import', { report, bundled: v.bundled });
+      } }, `登録する（追加 ${plan.add.length}・更新 ${plan.update.length}${plan.rename.length ? `・表記修正 ${plan.rename.length}` : ''}）`)));
+}
+
+function importReportView(r) {
+  return h('div', { class: 'card notice' }, h('h2', null, '取込報告'),
+    h('p', null, `${r.source}：追加 ${r.added} 語、更新 ${r.updated} 語、エラー ${r.errors} 行。登録語数 ${r.before} → ${r.total}。`),
+    h('p', null, `追加した語のうち 出題可能 ${r.ready} ／ 問題確認中 ${r.reviewing} ／ 問題作成待ち ${r.pending}`),
+    h('p', { class: 'small muted' }, '問題作成待ちの語は、対応する問題パックを追加するまで出題されません。'));
+}
+
+// ---------- データ管理 ----------
+function renderData() {
+  const sm = summary();
+  const restoreInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': 'バックアップファイル', onchange: (e) => restoreFrom(e.target.files[0]) });
+  const packInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': '問題パックファイル', onchange: (e) => importPackFile(e.target.files[0]) });
+  const stopped = Object.entries(S.reports).filter(([, r]) => r.suspended);
+  const body = [
+    h('div', { class: 'card' }, h('h2', null, 'バックアップ'), h('p', { class: 'small muted' }, '単語・問題パック・学習記録・途中盤面をJSONで書き出します。ブラウザのデータ消去に備えて定期的に保存してください。'),
+      h('div', { class: 'row' }, h('button', { class: 'primary', onclick: exportBackup }, '書き出す'), h('button', { onclick: showBackupText }, 'テキストで表示'))),
+    h('div', { class: 'card' }, h('h2', null, '復元'), h('p', { class: 'small muted' }, '復元前に件数と互換性を確認します。読めないファイルの場合は現在のデータをそのまま残します。'), restoreInput),
+    h('div', { class: 'card' }, h('h2', null, '問題パック'),
+      h('table', { class: 'mini' }, S.packs.map((p) => {
+        const by = {}; p.puzzles.forEach((q) => (by[q.status] = (by[q.status] || 0) + 1));
+        return h('tr', null, h('td', null, h('b', null, p.title || p.packId), h('div', { class: 'small muted' }, `${p.packId} v${p.packVersion}・${p.origin === 'bundled' ? '同梱' : '取込'}`)),
+          h('td', { class: 'small' }, Object.entries(by).map(([k, n]) => `${STATUS_LABEL[k] || k}${n}`).join(' / ')),
+          h('td', null, h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !p.disabled, onchange: async (e) => { p.disabled = !e.target.checked; await save('packs'); reindex(); renderData(); } }), '使う')));
+      })),
+      h('p', { class: 'small muted' }, `承認済み ${sm.allApproved} 問・未確認 ${sm.drafts} 問（未確認は出題しません）`),
+      h('h3', null, 'パックを追加（JSON）'), packInput),
+    stopped.length ? h('div', { class: 'card' }, h('h2', null, '報告で停止中の問題'), h('ul', { class: 'plain' }, stopped.map(([id, r]) => h('li', { class: 'row' }, h('span', { class: 'grow small' }, `${id}：${r.reason}`), h('button', { onclick: async () => { delete S.reports[id]; await save('reports'); renderData(); } }, '再開'))))) : null,
+    h('div', { class: 'card' }, h('h2', null, '設定'),
+      h('h3', null, '文字の大きさ'), h('div', { class: 'row' }, [[1, '標準'], [1.15, '大'], [1.3, '特大']].map(([v, l]) => h('button', { class: S.settings.fontScale === v ? 'chosen' : '', onclick: () => setSetting('fontScale', v) }, l))),
+      h('h3', null, '難易度'), h('div', { class: 'row' }, [['basic', '初級（全文表示・日本語条件）'], ['advanced', '上級（1文から・英語条件）']].map(([v, l]) => h('button', { class: S.settings.level === v ? 'chosen' : '', onclick: () => setSetting('level', v) }, l))),
+      h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: S.settings.reduceMotion, onchange: (e) => setSetting('reduceMotion', e.target.checked) }), '動きを減らす'),
+      h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: S.settings.reduceDrag, onchange: (e) => setSetting('reduceDrag', e.target.checked) }), 'ドラッグ操作を無効にする（タップのみ）')),
+    h('div', { class: 'card' }, h('h2', null, 'オフライン'), h('p', { id: 'offline-status', class: 'small' }, offlineText())),
+    h('div', { class: 'card' }, h('h2', null, '全削除'), h('p', { class: 'small muted' }, 'この端末の単語・記録・パックをすべて消します。先にバックアップしてください。'), h('button', { class: 'danger', onclick: wipeAll }, 'すべて削除')),
+  ];
+  layout('データ管理', body);
+  if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener('message', (e) => {
+      if (e.data?.type === 'sw-status') { const el = document.getElementById('offline-status'); if (el) el.textContent = offlineText(e.data); }
+    }, { once: true });
+    navigator.serviceWorker.controller.postMessage('status');
+  }
+}
+function offlineText(sw) {
+  if (SINGLE) {
+    const pwa = navigator.serviceWorker && navigator.serviceWorker.controller ? 'この端末にアプリをキャッシュ済みです（通信なしで起動できます）。' : '';
+    const where = { idb: '端末内データベース（IndexedDB）', ls: 'ブラウザの保存領域（localStorage）', memory: 'メモリのみ（閉じると消えます）' }[db.backendName()] || '端末内';
+    return `${navigator.onLine ? 'オンライン' : 'オフライン'}。${pwa}単一HTML版です。アプリ本体・問題パック・単語リスト・画像はこのファイル1つに入っているので、通信なしで動きます。記録の保存先：${where}。ファイルを差し替えたり開き方を変えたりすると保存先が変わることがあるので、先にバックアップを書き出してください。`;
+  }
+  const net = navigator.onLine ? 'オンライン' : 'オフライン';
+  const packs = `保存済みパック ${S.packs.length} 件（問題 ${index.puzzles.length} 問）は端末内にあり、通信なしで遊べます。`;
+  if (sw) return `${net}。アプリ本体のオフライン準備：${sw.cached >= sw.expected ? '完了' : `${sw.cached}/${sw.expected}`}（${sw.version}）。${packs}`;
+  if (!('serviceWorker' in navigator)) return `${net}。この環境ではアプリ本体のオフライン保存（サービスワーカー）が使えません。${packs}`;
+  return `${net}。アプリ本体のオフライン準備を確認中…（初回読み込み直後は再読み込みで有効になります）。${packs} 未取得のパックはありません。追加パックはファイルで取り込みます。`;
+}
+async function setSetting(k, v) { S.settings[k] = v; applySettings(); await save('settings'); renderData(); }
+
+function backupText() { return JSON.stringify(makeBackup(S), null, 1); }
+function exportBackup() {
+  const name = `eitango-backup-${dayStr(Date.now())}.json`;
+  if (!download(name, backupText())) showBackupText();
+  else toast('書き出しました（ダウンロードされない場合は「テキストで表示」）');
+}
+async function showBackupText() {
+  const txt = backupText();
+  const ta = h('textarea', { readonly: true, style: { minHeight: '14rem', fontSize: '.7rem' } }); ta.value = txt;
+  await modal(h('div', null, h('h2', null, 'バックアップJSON'), h('p', { class: 'small' }, '全選択してコピーし、メモ帳などに保存してください。'), ta), [
+    { label: 'コピー', value: () => { navigator.clipboard?.writeText(txt).then(() => toast('コピーしました')).catch(() => { ta.select(); }); return true; }, class: 'primary' },
+    { label: '閉じる', value: true }]);
+}
+async function restoreFrom(file) {
+  if (!file) return;
+  let obj;
+  try { obj = JSON.parse(await readFileText(file)); } catch (e) { return modal(h('p', null, 'JSONとして読めませんでした。現在のデータはそのままです。'), [{ label: 'OK', value: true }]); }
+  const v = validateBackup(obj);
+  if (!v.ok) return modal(h('div', null, h('p', null, '復元できません。現在のデータはそのままです。'), h('ul', null, v.errors.map((e) => h('li', null, e)))), [{ label: 'OK', value: true }]);
+  const c = v.counts;
+  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・パック ${c.packs}（問題 ${c.puzzles}）・学習記録 ${c.progress}・試行 ${c.attempts}`, '現在のデータをこの内容で置き換えますか？'], '復元する', true);
+  if (!ok) return;
+  const next = {};
+  for (const k of DATA_KEYS) next[k] = obj.data[k] ?? (k === 'words' || k === 'packs' || k === 'attempts' || k === 'scoreLog' ? [] : ['session', 'dramaRun', 'dramaHistory'].includes(k) ? null : {});
+  try {
+    await db.putMany(next, { replaceAll: true });
+  } catch (e) {
+    return modal(h('p', null, '書き込みに失敗しました。現在のデータはそのままです。'), [{ label: 'OK', value: true }]);
+  }
+  Object.assign(S, next);
+  S.settings = { ...DEFAULT_SETTINGS, ...S.settings };
+  reindex(); applySettings();
+  toast('復元しました');
+  go('home');
+}
+async function importPackFile(file) {
+  if (!file) return;
+  let pack;
+  try { pack = JSON.parse(await readFileText(file)); } catch (e) { return modal(h('p', null, 'JSONとして読めませんでした。'), [{ label: 'OK', value: true }]); }
+  const v = validatePack(pack);
+  const by = v.report.byType || {};
+  const content = h('div', null, h('h2', null, v.ok ? '問題パックの確認' : '取り込めません'),
+    h('p', null, `${pack.title || pack.packId}：問題 ${v.report.puzzles} 問（${Object.entries(by).map(([t, n]) => `${TYPE_LABEL[t] || t}${n}`).join('・')}）`),
+    h('p', { class: 'small' }, `確認状態：${Object.entries(v.report.byStatus || {}).map(([k, n]) => `${STATUS_LABEL[k] || k}${n}`).join('・')}。承認済みだけが出題されます。`),
+    v.errors.length ? h('ul', { class: 'small' }, v.errors.slice(0, 20).map((e) => h('li', null, e))) : null,
+    v.warnings.length ? h('details', null, h('summary', { class: 'small' }, `注意 ${v.warnings.length}`), h('ul', { class: 'small' }, v.warnings.map((e) => h('li', null, e)))) : null);
+  const ok = await modal(content, v.ok ? [{ label: 'キャンセル', value: false }, { label: '追加する', value: true, class: 'primary' }] : [{ label: '閉じる', value: false }]);
+  if (!ok) return;
+  installPack(pack, 'imported');
+  await save('packs', 'archive');
+  reindex();
+  toast('問題パックを追加しました');
+  renderData();
+}
+async function wipeAll() {
+  const inp = h('input', { type: 'text', placeholder: '削除 と入力', 'aria-label': '確認入力' });
+  const ok = await modal(h('div', null, h('h2', null, 'すべて削除'), h('p', null, '元に戻せません。確認のため「削除」と入力してください。'), inp), [
+    { label: 'キャンセル', value: false }, { label: '削除する', value: () => inp.value.trim() === '削除', class: 'danger' }]);
+  if (!ok) return;
+  await db.clearAll();
+  Object.assign(S, { words: [], packs: [], progress: {}, attempts: [], session: null, settings: { ...DEFAULT_SETTINGS }, reports: {}, archive: {}, scoreLog: [], dramaRun: null, dramaHistory: null });
+  await ensureBundledPacks(); reindex(); applySettings();
+  toast('削除しました'); go('home');
+}
+
+window.addEventListener('online', () => view.name === 'data' && renderData());
+window.addEventListener('offline', () => view.name === 'data' && renderData());
+// テスト・不具合調査用（UIからは使わない）
+window.__eitango = { S, get index() { return index; }, startRound };
+boot();
