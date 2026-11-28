@@ -40,7 +40,7 @@ export function modal(content, buttons) {
     const close = (v) => { root.replaceChildren(); resolve(v); };
     const box = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true' },
       content,
-      h('div', { class: 'row' }, buttons.map((b) => h('button', { class: b.class || '', onclick: () => close(typeof b.value === 'function' ? b.value() : b.value) }, b.label))));
+      h('div', { class: 'row' }, buttons.map((b) => h('button', { class: b.class || '', onclick: () => (b.stay ? b.value() : close(typeof b.value === 'function' ? b.value() : b.value)) }, b.label))));
     root.replaceChildren(h('div', { class: 'modal-back', onclick: (e) => { if (e.target === e.currentTarget) close(null); } }, box));
     const first = box.querySelector('button.primary, button.danger') || box.querySelector('button');
     first && first.focus();

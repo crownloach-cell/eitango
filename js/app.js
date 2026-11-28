@@ -7,7 +7,7 @@ import { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } from './c
 import { buildRound } from './core/select.js';
 import { newSeed } from './core/rng.js';
 import { parseInput, planImport, applyImport, WORD_LIMIT } from './core/importer.js';
-import { makeBackup, validateBackup, DATA_KEYS } from './core/backup.js';
+import { makeBackup, validateBackup, diagnoseText, DATA_KEYS } from './core/backup.js';
 import * as db from './core/storage.js';
 import { renderDrama, dramaHomeCard } from './ui/drama.js';
 
@@ -627,13 +627,14 @@ function importReportView(r) {
 // ---------- データ管理 ----------
 function renderData() {
   const sm = summary();
-  const restoreInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': 'バックアップファイル', onchange: (e) => restoreFrom(e.target.files[0]) });
+  const restoreInput = h('input', { type: 'file', accept: '.json,.txt,application/json,text/plain', 'aria-label': 'バックアップファイル', onchange: (e) => restoreFrom(e.target.files[0]) });
   const packInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': '問題パックファイル', onchange: (e) => importPackFile(e.target.files[0]) });
   const stopped = Object.entries(S.reports).filter(([, r]) => r.suspended);
   const body = [
     h('div', { class: 'card' }, h('h2', null, 'バックアップ'), h('p', { class: 'small muted' }, '単語・問題パック・学習記録・途中盤面をJSONで書き出します。ブラウザのデータ消去に備えて定期的に保存してください。'),
       h('div', { class: 'row' }, h('button', { class: 'primary', onclick: exportBackup }, '書き出す'), h('button', { onclick: showBackupText }, 'テキストで表示'))),
-    h('div', { class: 'card' }, h('h2', null, '復元'), h('p', { class: 'small muted' }, '復元前に件数と互換性を確認します。読めないファイルの場合は現在のデータをそのまま残します。'), restoreInput),
+    h('div', { class: 'card' }, h('h2', null, '復元'), h('p', { class: 'small muted' }, '復元前に件数と互換性を確認します。読めないファイルの場合は現在のデータをそのまま残します。'), restoreInput,
+      h('div', { class: 'row' }, h('button', { onclick: pasteRestore }, 'テキストを貼り付けて復元'))),
     h('div', { class: 'card' }, h('h2', null, '問題パック'),
       h('table', { class: 'mini' }, S.packs.map((p) => {
         const by = {}; p.puzzles.forEach((q) => (by[q.status] = (by[q.status] || 0) + 1));
@@ -674,7 +675,7 @@ function offlineText(sw) {
 }
 async function setSetting(k, v) { S.settings[k] = v; applySettings(); await save('settings'); renderData(); }
 
-function backupText() { return JSON.stringify(makeBackup(S), null, 1); }
+function backupText() { return JSON.stringify(makeBackup(S)); }
 function exportBackup() {
   const name = `eitango-backup-${dayStr(Date.now())}.json`;
   if (!download(name, backupText())) showBackupText();
@@ -683,21 +684,50 @@ function exportBackup() {
 async function showBackupText() {
   const txt = backupText();
   const ta = h('textarea', { readonly: true, style: { minHeight: '14rem', fontSize: '.7rem' } }); ta.value = txt;
-  await modal(h('div', null, h('h2', null, 'バックアップJSON'), h('p', { class: 'small' }, '全選択してコピーし、メモ帳などに保存してください。'), ta), [
-    { label: 'コピー', value: () => { navigator.clipboard?.writeText(txt).then(() => toast('コピーしました')).catch(() => { ta.select(); }); return true; }, class: 'primary' },
-    { label: '閉じる', value: true }]);
+  const c = makeBackup(S).counts;
+  const btns = [
+    { label: 'コピー', value: () => {
+      const fallback = () => { ta.focus(); ta.select(); try { document.execCommand('copy'); toast('コピーしました'); } catch (e) { toast('自動コピーできません。長押しで全選択してコピーしてください'); } };
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(txt).then(() => toast(`コピーしました（${txt.length.toLocaleString()}文字）`)).catch(fallback); else fallback();
+      }, stay: true, class: 'primary' }];
+  if (navigator.share) btns.push({ label: '共有', value: () => { navigator.share({ title: 'eitango バックアップ', text: txt }).catch(() => {}); }, stay: true });
+  btns.push({ label: '閉じる', value: true });
+  await modal(h('div', null, h('h2', null, 'バックアップJSON'),
+    h('p', { class: 'small' }, `全部で ${txt.length.toLocaleString()} 文字（単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}）。同梱の問題パックは新しいアプリにも入っているので含めていません。`),
+    h('p', { class: 'small' }, '「コピー」して、新しいアプリの［データ］→［テキストを貼り付けて復元］に貼り付けてください。メモ帳などに保存する場合は、最後が } で終わっているか確認してください。'), ta), btns);
+}
+async function pasteRestore() {
+  const ta = h('textarea', { style: { minHeight: '12rem', fontSize: '.7rem' }, placeholder: 'ここにバックアップのテキストを貼り付け', 'aria-label': 'バックアップテキスト' });
+  const text = await modal(h('div', null, h('h2', null, 'テキストから復元'), ta), [
+    { label: 'キャンセル', value: false }, { label: '確認へ進む', value: () => ta.value, class: 'primary' }]);
+  if (text) await restoreFromText(text);
 }
 async function restoreFrom(file) {
   if (!file) return;
-  let obj;
-  try { obj = JSON.parse(await readFileText(file)); } catch (e) { return modal(h('p', null, 'JSONとして読めませんでした。現在のデータはそのままです。'), [{ label: 'OK', value: true }]); }
+  await restoreFromText(await readFileText(file));
+}
+async function restoreFromText(text) {
+  const r = diagnoseText(text);
+  if (!r.ok) {
+    const msg = r.cut ? [`テキストが途中で切れています（${r.length.toLocaleString()}文字で終わっています）。`, '書き出し元で「テキストで表示」→「コピー」をやり直してください。最後は } で終わります。']
+      : r.looksOurs ? ['バックアップの形が崩れていて読めませんでした。', r.message] : ['このアプリのバックアップとして読めませんでした。'];
+    return modal(h('div', null, msg.map((m) => h('p', null, m)), h('p', { class: 'small muted' }, '現在のデータはそのままです。')), [{ label: 'OK', value: true }]);
+  }
+  const obj = r.obj;
   const v = validateBackup(obj);
   if (!v.ok) return modal(h('div', null, h('p', null, '復元できません。現在のデータはそのままです。'), h('ul', null, v.errors.map((e) => h('li', null, e)))), [{ label: 'OK', value: true }]);
   const c = v.counts;
-  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・パック ${c.packs}（問題 ${c.puzzles}）・学習記録 ${c.progress}・試行 ${c.attempts}`, '現在のデータをこの内容で置き換えますか？'], '復元する', true);
+  const bundled = Array.isArray(obj.bundledPacks) ? obj.bundledPacks : [];
+  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}・取込パック ${c.packs}`, '同梱の問題パックはこのアプリのものを使います。', '現在のデータをこの内容で置き換えますか？'], '復元する', true);
   if (!ok) return;
   const next = {};
   for (const k of DATA_KEYS) next[k] = obj.data[k] ?? (k === 'words' || k === 'packs' || k === 'attempts' || k === 'scoreLog' ? [] : ['session', 'dramaRun', 'dramaHistory'].includes(k) ? null : {});
+  // 同梱パックは現在のもの（新しい版）を残し、バックアップ側の「使う/使わない」だけ反映
+  const given = new Set(next.packs.map((p) => p.packId));
+  const flags = Object.fromEntries(bundled.map((b) => [b.packId, !!b.disabled]));
+  const keepBundled = S.packs.filter((p) => p.origin === 'bundled' && !given.has(p.packId)).map((p) => (p.packId in flags ? { ...p, disabled: flags[p.packId] } : p));
+  next.packs = [...keepBundled, ...next.packs];
+  next.archive = { ...S.archive, ...(next.archive || {}) };
   try {
     await db.putMany(next, { replaceAll: true });
   } catch (e) {
@@ -705,6 +735,7 @@ async function restoreFrom(file) {
   }
   Object.assign(S, next);
   S.settings = { ...DEFAULT_SETTINGS, ...S.settings };
+  await ensureBundledPacks();
   reindex(); applySettings();
   toast('復元しました');
   go('home');

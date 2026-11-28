@@ -461,3 +461,17 @@ test('壊れた問題パックは拒否（解なしルート・空欄なし）',
   assert.equal(v.ok, false);
   assert.ok(v.errors.some((e) => e.includes('解が存在しません')));
 });
+
+import { makeBackup as mb2, validateBackup as vb2, diagnoseText as dt2 } from '../js/core/backup.js';
+test('backup: 同梱パックを省き、単語と記録を先に置く／途中切れを検出', () => {
+  const S = { words: [{ id: 'w1', text: 'stall' }], packs: [{ packId: 'a', origin: 'bundled', packVersion: 3, puzzles: [{ id: 'x' }] }, { packId: 'b', origin: 'imported', packVersion: 1, puzzles: [] }], progress: { k: {} }, attempts: [], session: { ids: ['p1'], versions: { p1: 2 } }, archive: { 'p1@2': {}, 'p9@1': {} } };
+  const b = mb2(S); const t = JSON.stringify(b);
+  assert.deepEqual(b.data.packs.map((p) => p.packId), ['b']);
+  assert.deepEqual(b.bundledPacks.map((p) => p.packId), ['a']);
+  assert.deepEqual(Object.keys(b.data.archive), ['p1@2']);
+  assert.ok(t.indexOf('"words"') < t.indexOf('"packs"'));
+  assert.equal(vb2(JSON.parse(t)).ok, true);
+  const noPacks = JSON.parse(t); delete noPacks.data.packs; delete noPacks.counts;
+  assert.equal(vb2(noPacks).ok, true);
+  const d = dt2(t.slice(0, 40)); assert.equal(d.ok, false); assert.equal(d.cut, true);
+});

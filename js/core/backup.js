@@ -3,11 +3,39 @@ export const BACKUP_SCHEMA = 1;
 export const APP_ID = 'eitango-shuffle';
 export const DATA_KEYS = ['words', 'packs', 'progress', 'attempts', 'session', 'settings', 'reports', 'archive', 'scoreLog', 'dramaRun', 'dramaHistory'];
 
-export function makeBackup(data, now = Date.now()) {
-  const out = { app: APP_ID, schemaVersion: BACKUP_SCHEMA, exportedAt: new Date(now).toISOString(), data: {} };
-  for (const k of DATA_KEYS) out.data[k] = data[k] ?? null;
-  out.counts = countsOf(out.data);
+// 書き出し順：小さく大事なもの（単語・学習記録）を先に、パックは最後。
+// 同梱パック（origin=bundled）はアプリ側に入っているので書き出さず、ID と版だけ残す。
+// archive は途中盤面が参照する旧版の問題だけ残す。→ テキストのコピーでも切れにくい大きさになる。
+export const EXPORT_ORDER = ['words', 'progress', 'attempts', 'session', 'settings', 'reports', 'scoreLog', 'dramaRun', 'dramaHistory', 'archive', 'packs'];
+
+export function makeBackup(data, now = Date.now(), { full = false } = {}) {
+  const out = { app: APP_ID, schemaVersion: BACKUP_SCHEMA, exportedAt: new Date(now).toISOString() };
+  const packs = Array.isArray(data.packs) ? data.packs : [];
+  const keepPacks = full ? packs : packs.filter((p) => p.origin !== 'bundled');
+  const bundled = full ? [] : packs.filter((p) => p.origin === 'bundled').map((p) => ({ packId: p.packId, packVersion: p.packVersion, disabled: !!p.disabled }));
+  let archive = data.archive ?? null;
+  if (!full && archive && typeof archive === 'object') {
+    const need = new Set();
+    const ses = data.session;
+    if (ses && Array.isArray(ses.ids) && ses.versions) for (const id of ses.ids) need.add(`${id}@${ses.versions[id]}`);
+    archive = Object.fromEntries(Object.entries(archive).filter(([k]) => need.has(k)));
+  }
+  const d = {};
+  for (const k of EXPORT_ORDER) d[k] = k === 'packs' ? keepPacks : k === 'archive' ? archive : (data[k] ?? null);
+  if (bundled.length) out.bundledPacks = bundled;
+  out.counts = countsOf(d);
+  out.data = d;
   return out;
+}
+
+// 貼り付けテキストが読めないときの説明（途中で切れているかどうか）
+export function diagnoseText(text) {
+  const t = String(text || '').trim();
+  try { return { ok: true, obj: JSON.parse(t) }; } catch (e) {
+    const looksOurs = t.startsWith('{') && t.includes('"eitango-shuffle"');
+    const cut = looksOurs && !/}\s*$/.test(t);
+    return { ok: false, length: t.length, looksOurs, cut, message: e.message };
+  }
 }
 
 export function countsOf(d) {
@@ -32,7 +60,7 @@ export function validateBackup(obj) {
   else {
     if (!Array.isArray(d.words)) errors.push('words が配列ではありません');
     else if (d.words.some((w) => !w || typeof w.id !== 'string' || typeof w.text !== 'string')) errors.push('words に不正なレコードがあります');
-    if (!Array.isArray(d.packs)) errors.push('packs が配列ではありません');
+    if (d.packs != null && !Array.isArray(d.packs)) errors.push('packs が配列ではありません');
     if (d.progress != null && typeof d.progress !== 'object') errors.push('progress が不正です');
     if (d.attempts != null && !Array.isArray(d.attempts)) errors.push('attempts が不正です');
   }

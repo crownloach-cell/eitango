@@ -225,7 +225,7 @@ with sync_playwright() as pw:
         btn(page, "書き出す").click()
     path = OUT / "backup.json"; dl.value.save_as(str(path))
     bk = json.loads(path.read_text())
-    check("バックアップに schemaVersion と全レコード", bk["schemaVersion"] == 1 and len(bk["data"]["words"]) == 286 and bk["data"]["session"] is not None)
+    check("バックアップに schemaVersion と全レコード", bk["schemaVersion"] == 1 and len(bk["data"]["words"]) == 286 and bk["data"]["session"] is not None and "bundledPacks" in bk)
     snapshot = page.evaluate("JSON.stringify({w: window.__eitango.S.words, p: window.__eitango.S.progress, a: window.__eitango.S.attempts.length, s: window.__eitango.S.session})")
     # 不正ファイル
     bad = OUT / "bad.json"; bad.write_text('{"app":"eitango-shuffle","schemaVersion":1,"data":{"words":"x"}}')
@@ -234,7 +234,7 @@ with sync_playwright() as pw:
     check("不正ファイルの復元で現状維持", page.evaluate("window.__eitango.S.words.length") == 286)
     notjson = OUT / "notjson.json"; notjson.write_text("{broken")
     page.locator('input[aria-label="バックアップファイル"]').set_input_files(str(notjson))
-    page.wait_for_selector("text=JSONとして読めませんでした"); btn(page, "OK").click()
+    page.wait_for_selector("text=このアプリのバックアップとして読めませんでした"); btn(page, "OK").click()
     # 全削除
     btn(page, "すべて削除").click(); page.fill('input[aria-label="確認入力"]', "削除"); btn(page, "削除する").click()
     page.wait_for_selector("text=まだ単語が登録されていません")
@@ -247,6 +247,29 @@ with sync_playwright() as pw:
     page.reload(); page.wait_for_selector("text=続きから")
     snap2 = page.evaluate("JSON.stringify({w: window.__eitango.S.words, p: window.__eitango.S.progress, a: window.__eitango.S.attempts.length, s: window.__eitango.S.session})")
     check("復元後（再読み込み後）データ一致", snapshot == snap2)
+
+    # --- テキスト表示 → 貼り付け復元（同梱パックは含めない・途中切れは拒否） ---
+    btn(page, "データ").click()
+    npacks = page.evaluate("window.__eitango.S.packs.length")
+    btn(page, "テキストで表示").click(); page.wait_for_selector("text=バックアップJSON")
+    txt = page.locator(".modal textarea").input_value()
+    tb = json.loads(txt)
+    check("テキスト書出：同梱パックを含まず小さい", tb["data"]["packs"] == [] and len(tb.get("bundledPacks", [])) == npacks and len(txt) < 200000 and len(tb["data"]["words"]) == 286)
+    btn(page, "コピー").click(); page.wait_for_timeout(200)
+    check("コピー後もモーダルが開いたまま", page.locator("text=バックアップJSON").count() == 1)
+    btn(page, "閉じる").click()
+    btn(page, "テキストを貼り付けて復元").click(); page.fill('textarea[aria-label="バックアップテキスト"]', txt[:5000]); btn(page, "確認へ進む").click()
+    page.wait_for_selector("text=テキストが途中で切れています"); btn(page, "OK").click()
+    check("途中切れテキストで現状維持", page.evaluate("window.__eitango.S.words.length") == 286)
+    btn(page, "すべて削除").click(); page.fill('input[aria-label="確認入力"]', "削除"); btn(page, "削除する").click()
+    page.wait_for_selector("text=まだ単語が登録されていません")
+    btn(page, "データ").click()
+    btn(page, "テキストを貼り付けて復元").click(); page.fill('textarea[aria-label="バックアップテキスト"]', txt); btn(page, "確認へ進む").click()
+    page.wait_for_selector("text=現在のデータをこの内容で置き換えますか"); btn(page, "復元する").click()
+    page.wait_for_selector("text=続きから")
+    page.reload(); page.wait_for_selector("text=続きから")
+    snap3 = page.evaluate("JSON.stringify({w: window.__eitango.S.words, p: window.__eitango.S.progress, a: window.__eitango.S.attempts.length, s: window.__eitango.S.session})")
+    check("貼り付け復元後：データ一致・パックも揃う", snapshot == snap3 and page.evaluate("window.__eitango.S.packs.length") == npacks)
 
     # --- 問題パック取込（不正パックは拒否） ---
     btn(page, "データ").click()
