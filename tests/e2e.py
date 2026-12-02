@@ -222,7 +222,7 @@ with sync_playwright() as pw:
     # --- バックアップ書出し → 全削除 → 復元 ---
     btn(page, "データ").click()
     with page.expect_download() as dl:
-        btn(page, "書き出す").click()
+        btn(page, "バックアップを書き出す").click()
     path = OUT / "backup.json"; dl.value.save_as(str(path))
     bk = json.loads(path.read_text())
     check("バックアップに schemaVersion と全レコード", bk["schemaVersion"] == 1 and len(bk["data"]["words"]) == 286 and bk["data"]["session"] is not None and "bundledPacks" in bk)
@@ -274,6 +274,7 @@ with sync_playwright() as pw:
     # --- 問題パック取込（不正パックは拒否） ---
     btn(page, "データ").click()
     badpack = OUT / "badpack.json"; badpack.write_text(json.dumps({"schemaVersion": 1, "packId": "x", "senses": [], "contexts": [], "puzzles": [{"id": "q", "type": "route", "version": 1, "status": "approved", "targetWords": ["yield"], "explanation": "x", "review": {"reviewer": "x"}, "board": {"rows": 2, "cols": 2, "start": [0, 0], "goal": [1, 1], "cells": []}, "cards": [], "conditions": [{"senseId": "a"}, {"senseId": "b"}]}]}))
+    page.get_by_text("問題ファイルの詳細", exact=True).click()
     page.locator('input[aria-label="問題パックファイル"]').set_input_files(str(badpack))
     page.wait_for_selector("text=取り込めません")
     check("不正な問題パックを拒否", page.locator("text=解が存在しません").count() >= 1)

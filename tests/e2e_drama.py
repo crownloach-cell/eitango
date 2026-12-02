@@ -125,7 +125,7 @@ with sync_playwright() as pw:
     bk = page.evaluate("""() => { return JSON.stringify(window.__eitango.S.dramaHistory); }""")
     btn(page, "ホームへ").click(); btn(page, "データ").click()
     with page.expect_download() as dl:
-        btn(page, "書き出す").click()
+        btn(page, "バックアップを書き出す").click()
     p = OUT / "backup.json"; dl.value.save_as(str(p))
     data = json.loads(p.read_text())["data"]
     check("バックアップに会話ドラマの履歴を含む", json.dumps(data["dramaHistory"], sort_keys=True) == json.dumps(json.loads(bk), sort_keys=True))
