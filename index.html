@@ -2530,6 +2530,7 @@ function needsGeminiAnswer(text) {
 
 function suggestedGeminiAnswer(text) {
   if (/^I got the hang\s*\(knack\)\s*of it[.!]?$/i.test(text.trim())) return 'get the hang of';
+  if (/^I swear it['’]ll turn up[.!]?$/i.test(text.trim())) return 'turn up';
   return needsGeminiAnswer(text) ? '' : text;
 }
 
@@ -2624,6 +2625,7 @@ function forgetGeminiToken() {
   return true;
 }
 let geminiBusy = false;
+let geminiWorking = false;
 
 const DEFAULT_SETTINGS = { fontScale: 1, reduceMotion: false, level: 'basic', reduceDrag: false };
 const S = { words: [], packs: [], progress: {}, attempts: [], session: null, settings: { ...DEFAULT_SETTINGS }, reports: {}, archive: {}, scoreLog: [], dramaRun: null, dramaHistory: null };
@@ -2772,6 +2774,14 @@ function summary() {
 
 // ---------- 共通レイアウト ----------
 function layout(title, body, { nav = true, headerRight = null } = {}) {
+  if (geminiWorking) {
+    title = 'Geminiで作問中';
+    body = [h('div', { class: 'card', role: 'status', 'aria-live': 'polite', tabindex: -1, id: 'gemini-progress' },
+      h('progress', { 'aria-label': 'Geminiからの回答を待っています' }),
+      h('p', null, '例文と選択肢を作っています。完了すると下書きを確認できます。'))];
+    nav = false;
+    headerRight = null;
+  }
   const tabs = [['home', 'ホーム'], ['words', '単語帳'], ['data', 'データ']];
   app.replaceChildren(...[
     h('header', { class: 'top' }, h('h1', null, title), headerRight),
@@ -3101,40 +3111,47 @@ async function generateGemini(words) {
   geminiBusy = true;
   let remember = false;
   try {
-    const consent = `Geminiに単語と登録済みのメモを送信します：${words.map((w) => w.text).join('、')}`;
+    const consent = `登録済みの英語と意味をGeminiに送って下書きを作ります：${words.map((w) => w.text).join('、')}`;
     geminiToken ||= savedGeminiToken();
-    const answerInput = words.length === 1 && needsGeminiAnswer(words[0].text)
-      ? h('input', { type: 'text', maxLength: 80, value: suggestedGeminiAnswer(words[0].text) }) : null;
     const token = geminiToken ? null : h('input', { type: 'password', autocomplete: 'off', 'aria-label': '作問アクセスコード' });
     const keep = h('input', { type: 'checkbox' });
     if (!(await modal(h('div', null, h('p', null, consent),
-      answerInput ? h('label', null, '空欄に入れる単語・表現', answerInput) : null,
-      answerInput ? h('p', { class: 'small muted' }, '例文の中で覚えたい表現を入力してください。元の登録内容はそのまま残ります。') : null,
       token ? h('label', null, '作問アクセスコード', token) : null,
       token ? h('label', { class: 'chk' }, keep, 'この端末にアクセスコードを保存する') : null), [
       { label: 'キャンセル', value: false },
       { label: '下書きを作る', value: true, class: 'primary' },
     ]))) return;
-    const answer = answerInput?.value.trim().replace(/\s+/g, ' ');
-    if (answerInput && (!answer || answer.length > 80 || /[()[\]{}.!?]/.test(answer))) {
-      throw new Error('空欄に入れる単語や表現を80文字以内で入力してください。');
-    }
     if (token) {
       if (!token.value.trim()) throw new Error('作問アクセスコードを入力してください。');
       geminiToken = token.value.trim();
       remember = keep.checked;
     }
     const tokenUsed = geminiToken;
-    const payload = words.map((w) => ({
-      word: answer || w.text,
-      note: (answer && answer !== w.text ? `Original example: ${w.text}\n${w.note || ''}` : w.note || '').slice(0, 500),
-    }));
-    toast('Geminiで作問中…');
-    const res = await fetch(GEMINI_DRAFTS_URL, {
+    const expression = words.length === 1 && needsGeminiAnswer(words[0].text);
+    let automatic = expression;
+    let payload = words.map((w) => ({ word: w.text, note: (w.note || '').slice(0, 500) }));
+    const requestDraft = (url, data) => fetch(url, {
       redirect: 'error', credentials: 'omit',
       method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${tokenUsed}` },
-      body: JSON.stringify(payload), signal: AbortSignal.timeout(45000),
+      body: JSON.stringify(data), signal: AbortSignal.timeout(45000),
     });
+    geminiWorking = true;
+    render();
+    document.getElementById('gemini-progress')?.focus();
+    const expressionUrl = new URL(GEMINI_DRAFTS_URL);
+    expressionUrl.searchParams.set('mode', 'expression');
+    if (expression) {
+      const probe = await fetch(expressionUrl.href, {
+        redirect: 'error', credentials: 'omit', cache: 'no-store', signal: AbortSignal.timeout(8000),
+      });
+      if (probe.status !== 204) {
+        const answer = suggestedGeminiAnswer(words[0].text);
+        if (!answer) throw new Error('この英文から作問するには、作問サーバーの更新が必要です。');
+        automatic = false;
+        payload = [{ word: answer, note: `元の英文：${words[0].text}\n登録済みの意味：${payload[0].note}`.slice(0, 500) }];
+      }
+    }
+    const res = await requestDraft(automatic ? expressionUrl.href : GEMINI_DRAFTS_URL, payload);
     if (res.status === 401) {
       forgetGeminiToken();
       throw new Error('作問アクセスコードが無効です。もう一度入力してください。');
@@ -3156,7 +3173,12 @@ async function generateGemini(words) {
     const errors = [];
     words.forEach((w, i) => {
       try {
-        drafts.push(makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed, payload[i].word));
+        const answer = automatic && typeof result[i]?.word === 'string' ? result[i].word.trim() : payload[i].word;
+        if (automatic && (answer.length > 80 || !/^[a-z][a-z0-9'’ -]*$/i.test(answer)
+          || answer.toLowerCase() === w.text.trim().replace(/[.!?]+$/, '').toLowerCase())) {
+          throw new Error('元の英文から空欄にする英語表現を選べませんでした。');
+        }
+        drafts.push(makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed, answer));
       } catch (e) {
         errors.push(e.message);
       }
@@ -3165,7 +3187,8 @@ async function generateGemini(words) {
       await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
     }
     if (errors.length) {
-      await confirmBox([`${drafts.length}問の下書きを保存しました。次の単語はもう一度作問してください。`, ...errors], '閉じる');
+      await modal(h('div', null, h('p', null, drafts.length ? `${drafts.length}問の下書きを保存しました。` : '下書きを作成できませんでした。'),
+        errors.map((message) => h('p', null, message))), [{ label: '閉じる', value: true, class: 'primary' }]);
     } else {
       toast(`下書き ${drafts.length} 問を保存しました。`);
     }
@@ -3174,7 +3197,11 @@ async function generateGemini(words) {
     toast(e.message || '作問できませんでした。');
   } finally {
     geminiBusy = false;
-    if (view.name === 'word' || view.name === 'words') render();
+    if (geminiWorking) {
+      geminiWorking = false;
+      render();
+      document.getElementById('gemini-review')?.focus();
+    }
   }
 }
 
@@ -3202,7 +3229,7 @@ function renderGeminiDraft(pack) {
       if (view.name === 'word') render();
     }
   }
-  return h('div', { class: 'card' }, h('h3', null, 'Geminiの下書き'),
+  return h('div', { class: 'card' },
     h('ul', null, pack.contexts.map((c) => h('li', null, c.en, ' ／ ', c.ja))),
     h('p', null, '選択肢：', puzzle.options.join(' ・ ')),
     h('p', null, '正解：', puzzle.answers[0], ' ／ ', puzzle.explanation),
@@ -3216,7 +3243,7 @@ function renderWords() {
   const q = (view.q || '').toLowerCase();
   const filter = view.filter || 'all';
   const list = S.words.filter((w) => (!q || w.text.toLowerCase().includes(q) || (w.note || '').toLowerCase().includes(q)) && (filter === 'all' || st[w.id].status === filter));
-  const search = h('input', { type: 'search', placeholder: '検索（英語・メモ）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
+  const search = h('input', { type: 'search', placeholder: '検索（英語・意味）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
   const chips = [['all', 'すべて'], ['ready', '出題可能'], ['reviewing', '確認中'], ['pending', '作成待ち'], ['suspended', '停止中']];
   const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending' && !geminiDrafts(w).length).slice(0, 5);
   const body = [
@@ -3237,21 +3264,47 @@ function renderWordDetail() {
   if (!w) return go('words');
   const st = wordStatuses(index, S.words, S.reports)[w.id];
   const senses = sensesForWord(w, index).filter((s) => !s.helper);
-  const note = h('textarea', { 'aria-label': 'メモ' }, w.note || '');
+  const drafts = geminiDrafts(w);
+  const note = h('textarea', { 'aria-label': '意味' }, w.note || '');
   note.value = w.note || '';
   const pri = h('select', { 'aria-label': '優先度' }, [1, 2, 3].map((n) => h('option', { value: n, selected: w.priority === n }, `優先度 ${n}${n === 3 ? '（高）' : n === 1 ? '（低）' : ''}`)));
+  const update = h('button', { disabled: true, hidden: true, onclick: async () => {
+    const revised = { ...w, note: note.value, priority: Number(pri.value), updatedAt: Date.now() };
+    update.disabled = true;
+    try {
+      await db.putMany({ words: S.words.map((entry) => entry === w ? revised : entry) });
+      Object.assign(w, revised);
+      renderWordDetail();
+      toast('単語の情報を更新しました。');
+    } catch {
+      update.disabled = false;
+      toast('更新できませんでした。');
+    }
+  } }, '更新');
+  const edit = h('div', { hidden: true }, h('label', null, '意味', note), h('label', null, '優先度', pri), update);
+  const toggleEdit = h('button', { onclick: () => {
+    edit.hidden = !edit.hidden;
+    toggleEdit.textContent = edit.hidden ? '編集' : '編集を閉じる';
+    authorButton.disabled = !edit.hidden;
+    if (!edit.hidden) note.focus();
+  } }, '編集');
+  const authorButton = h('button', { class: 'primary big', style: { width: '100%' },
+    onclick: () => generateGemini([w]) }, 'Geminiで下書きを作る');
+  function checkDirty() {
+    update.hidden = note.value === (w.note || '') && Number(pri.value) === w.priority;
+    update.disabled = update.hidden;
+  }
+  note.addEventListener('input', checkDirty);
+  pri.addEventListener('change', checkDirty);
   const body = [
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
-      h('p', { class: 'small muted' }, `承認済み問題 ${st.approved} 問（${Object.entries(st.byType).map(([t, n]) => `${TYPE_LABEL[t]}${n}`).join('・') || 'なし'}）／ 未確認 ${st.draft} 問`),
-      st.status === 'pending' ? h('p', { class: 'notice small' }, 'この単語の問題はまだ作られていません。Geminiで下書きを作り、確認後に出題に追加できます。') : null,
-      h('h3', null, 'メモ'), note,
-      h('h3', null, '優先度'), pri,
+      w.note ? h('p', null, w.note) : null,
+      drafts.length ? null : authorButton),
+    drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, 'Geminiの下書き'), drafts.map(renderGeminiDraft)) : null,
+    h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, '単語の情報'), toggleEdit), edit,
       (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
       (w.tags || []).length ? h('p', { class: 'small' }, 'タグ：', w.tags.join('、')) : null,
-      h('p', { class: 'small muted' }, `取込元：${w.source?.name || w.source?.type || '—'} ${w.source?.line ? `${w.source.line}行目` : ''}`),
-      h('div', { class: 'row' }, h('button', { class: 'primary', onclick: async () => { w.note = note.value; w.priority = Number(pri.value); w.updatedAt = Date.now(); await save('words'); toast('保存しました'); } }, '保存'))),
-    h('button', { onclick: () => generateGemini([w]) }, 'Geminiで下書きを作る'),
-    ...geminiDrafts(w).map(renderGeminiDraft),
+      h('p', { class: 'small muted' }, `取込元：${w.source?.name || w.source?.type || '—'} ${w.source?.line ? `${w.source.line}行目` : ''}`)),
     h('div', { class: 'card' }, h('h2', null, '用法別の状態'),
       senses.length ? h('table', { class: 'mini' }, h('tr', null, h('th', null, '用法'), h('th', null, '段階'), h('th', null, '次回'), h('th', null, '記録')),
         senses.map((s) => {
