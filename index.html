@@ -2862,7 +2862,7 @@ function layout(title, body, { nav = true, headerRight = null } = {}) {
     h('header', { class: 'top' }, h('h1', null, title), headerRight),
     h('main', null, body),
     nav ? h('nav', { class: 'bottom', 'aria-label': 'メイン' }, h('div', { class: 'inner' }, tabs.map(([k, l]) =>
-      h('button', { 'aria-current': view.name === k || (k === 'words' && ['word', 'import'].includes(view.name)) ? 'page' : null, onclick: () => go(k) }, l)))) : null,
+      h('button', { 'aria-current': view.name === k || (k === 'words' && ['word', 'import', 'drafts'].includes(view.name)) ? 'page' : null, onclick: () => go(k) }, l)))) : null,
   ].filter(Boolean));
   window.scrollTo(0, view.keepScroll ? window.scrollY : 0);
 }
@@ -2878,7 +2878,7 @@ function dramaCtx() {
 }
 
 function render() {
-  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, words: renderWords, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
+  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, words: renderWords, drafts: renderDraftList, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
   fn();
 }
 
@@ -3180,10 +3180,20 @@ function renderResults() {
 }
 
 // ---------- 単語帳 ----------
-function wordDrafts(word) {
+function reviewableDrafts() {
+  const registered = new Set(S.words.map((w) => w.text));
   return S.packs.flatMap((collection) => collection.origin === 'bundled' || collection.disabled ? [] :
     collection.puzzles.filter((q) => q.type === 'common' && q.status === 'draft' && !q.pausedInLibrary
-      && q.targetWords.includes(word.text)).map((puzzle) => ({ collection, puzzle })));
+      && q.targetWords.some((word) => registered.has(word))).map((puzzle) => ({ collection, puzzle })));
+}
+
+function wordDrafts(word) {
+  return reviewableDrafts().filter(({ puzzle }) => puzzle.targetWords.includes(word.text));
+}
+
+function visibleDrafts() {
+  const ids = view.draftIds ? new Set(view.draftIds) : null;
+  return reviewableDrafts().filter(({ puzzle }) => !ids || ids.has(puzzle.id));
 }
 
 async function generateGemini(words) {
@@ -3265,6 +3275,10 @@ async function generateGemini(words) {
     });
     if (drafts.length) {
       await storeProblemLibrary(mergeProblemLibrary(S.packs, drafts, S.archive));
+      if (words.length > 1) {
+        geminiWorking = false;
+        go('drafts', { draftIds: drafts.flatMap((pack) => pack.puzzles.map((q) => q.id)) });
+      }
     }
     if (errors.length) {
       geminiWorking = false;
@@ -3293,37 +3307,69 @@ async function storeProblemLibrary({ packs, archive = S.archive }) {
   reindex();
 }
 
-function renderGeminiDraft({ collection, puzzle }) {
-  const contexts = (puzzle.contextIds || []).map((id) => collection.contexts.find((c) => c.id === id)).filter(Boolean);
-  async function decide(approved) {
-    const current = S.packs.find((p) => p === collection);
-    if (!current || geminiBusy) return;
-    geminiBusy = true;
-    const draftView = view;
-    try {
-      const reviewed = { ...puzzle, status: approved ? 'approved' : 'rejected', review: { reviewer: '単語帳ユーザー' } };
-      if (!validatePack({ ...collection, puzzles: [reviewed] }).ok) throw new Error('問題を承認できませんでした。');
-      const updated = { ...collection, puzzles: collection.puzzles.map((q) => q === puzzle ? reviewed : q) };
-      await storeProblemLibrary({ packs: S.packs.map((p) => p === collection ? updated : p) });
-      if (approved) {
-        if (view === draftView) go('words');
-        toast('問題を出題に追加しました。');
+async function reviewDrafts(entries, approved) {
+  if (geminiBusy || !entries.length) return;
+  geminiBusy = true;
+  const currentView = view;
+  try {
+    const changes = new Map();
+    for (const { collection, puzzle } of entries) {
+      if (!S.packs.includes(collection) || !collection.puzzles.includes(puzzle) || puzzle.status !== 'draft') {
+        throw new Error('下書きが更新されました。もう一度確認してください。');
       }
-    } catch (e) {
-      toast(e.message);
-    } finally {
-      geminiBusy = false;
-      if (view.name === 'word') render();
+      if (!changes.has(collection)) changes.set(collection, new Map());
+      changes.get(collection).set(puzzle, {
+        ...puzzle, status: approved ? 'approved' : 'rejected', review: { reviewer: '単語帳ユーザー' },
+      });
     }
+    for (const [collection, reviewed] of changes) {
+      if (!validatePack({ ...collection, puzzles: [...reviewed.values()] }).ok) {
+        throw new Error('追加できない下書きが含まれています。個別に確認してください。');
+      }
+    }
+    const packs = S.packs.map((collection) => {
+      const reviewed = changes.get(collection);
+      return reviewed ? { ...collection, puzzles: collection.puzzles.map((q) => reviewed.get(q) || q) } : collection;
+    });
+    await storeProblemLibrary({ packs });
+    if (view === currentView) {
+      if (approved && (view.name === 'word' || !visibleDrafts().length)) go('words');
+      else render();
+    }
+    if (approved) toast(`${entries.length}問を出題に追加しました。`);
+    else toast('下書きを見送りました。');
+  } catch (e) {
+    toast(e.message || '下書きの更新に失敗しました。');
+  } finally {
+    geminiBusy = false;
   }
+}
+
+function renderGeminiDraft(entry, showTitle = false) {
+  const { collection, puzzle } = entry;
+  const contexts = (puzzle.contextIds || []).map((id) => collection.contexts.find((c) => c.id === id)).filter(Boolean);
   return h('div', { class: 'card' },
+    showTitle ? h('h2', null, puzzle.targetWords.join('、')) : null,
     h('ul', null, contexts.length ? contexts.map((c) => h('li', null, c.en, ' ／ ', c.ja))
       : puzzle.sentences.map((sentence) => h('li', null, sentence.text))),
     h('p', null, '選択肢：', puzzle.options.join(' ・ ')),
     h('p', null, '正解：', puzzle.answers[0], ' ／ ', puzzle.explanation),
     h('div', { class: 'row' },
-      h('button', { class: 'primary', onclick: () => decide(true) }, '出題に追加'),
-      h('button', { onclick: () => decide(false) }, '見送る')));
+      h('button', { class: 'primary', onclick: () => reviewDrafts([entry], true) }, '出題に追加'),
+      h('button', { onclick: () => reviewDrafts([entry], false) }, '見送る')));
+}
+
+function renderDraftList() {
+  const drafts = visibleDrafts();
+  layout('下書きの確認', [
+    drafts.length ? h('p', null, view.draftIds ? `今回作成した下書き ${drafts.length} 問` : `未確認の下書き ${drafts.length} 問`)
+      : h('p', null, '確認待ちの下書きはありません。'),
+    ...drafts.map((entry) => renderGeminiDraft(entry, true)),
+  ], { nav: !drafts.length, headerRight: h('button', { onclick: () => go('words') }, '単語帳へ') });
+  if (drafts.length > 1) {
+    actionBar([h('button', { class: 'primary', onclick: () => reviewDrafts(drafts, true) },
+      `表示中の${drafts.length}問をまとめて出題に追加`)]);
+  }
 }
 
 function renderWords() {
@@ -3333,8 +3379,10 @@ function renderWords() {
   const list = S.words.filter((w) => (!q || w.text.toLowerCase().includes(q) || (w.note || '').toLowerCase().includes(q)) && (filter === 'all' || st[w.id].status === filter));
   const search = h('input', { type: 'search', placeholder: '検索（英語・意味）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
   const chips = [['all', 'すべて'], ['ready', '出題可能'], ['reviewing', '確認中'], ['pending', '作成待ち'], ['suspended', '停止中']];
-  const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending' && !wordDrafts(w).length).slice(0, 5);
+  const totalDrafts = reviewableDrafts().length;
+  const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending').slice(0, 5);
   const body = [
+    totalDrafts ? h('button', { class: 'primary big', onclick: () => go('drafts') }, `下書きを確認（${totalDrafts}問）`) : null,
     pending.length ? h('button', { onclick: () => generateGemini(pending) }, `作問待ちの先頭${pending.length}語をGeminiで作問`) : null,
     h('div', { class: 'row' }, h('button', { class: 'primary', onclick: () => go('import') }, '単語を追加'), h('span', { class: 'muted small grow' }, `${S.words.length} / ${WORD_LIMIT} 語`)),
     h('div', { style: { margin: '.6rem 0' } }, search),
@@ -3388,7 +3436,7 @@ function renderWordDetail() {
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
       w.note ? h('p', null, w.note) : null,
       drafts.length ? null : authorButton),
-    drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, '問題の下書き'), drafts.map(renderGeminiDraft)) : null,
+    drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, '問題の下書き'), drafts.map((entry) => renderGeminiDraft(entry))) : null,
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, '単語の情報'), toggleEdit), edit,
       (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
       (w.tags || []).length ? h('p', { class: 'small' }, 'タグ：', w.tags.join('、')) : null,
