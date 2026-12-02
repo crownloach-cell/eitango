@@ -36,13 +36,13 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     single = OUT / "_single.html"
     subprocess.run([sys.executable, str(ROOT / "tools/build_single.py"), str(single)], check=True)
-    html = single.read_text()
+    html = single.read_text(encoding="utf-8")
     single.unlink()
     head = ('<link rel="manifest" href="manifest.webmanifest">\n'
             '<link rel="apple-touch-icon" href="icon-192.png">\n')
     assert '<meta name="theme-color"' in html
     html = html.replace('<meta name="theme-color" content="#1f3a5f">', '<meta name="theme-color" content="#1f3a5f">\n' + head, 1)
-    (OUT / "index.html").write_text(html)
+    (OUT / "index.html").write_text(html, encoding="utf-8")
     icon(192).save(OUT / "icon-192.png")
     icon(512).save(OUT / "icon-512.png")
     icon(512, maskable=True).save(OUT / "icon-maskable-512.png")
@@ -55,7 +55,7 @@ def main():
             {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
         ],
     }
-    (OUT / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
+    (OUT / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
     assets = ["index.html", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"]
     h = hashlib.sha256()
     for a in assets:
@@ -72,8 +72,8 @@ self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise
 self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;
  e.respondWith(caches.match(e.request,{{ignoreSearch:true}}).then(r=>r||(e.request.mode==='navigate'?caches.match('index.html'):fetch(e.request))))}});
 """
-    (OUT / "sw.js").write_text(sw)
-    (OUT / ".nojekyll").write_text("")
+    (OUT / "sw.js").write_text(sw, encoding="utf-8")
+    (OUT / ".nojekyll").write_text("", encoding="utf-8")
     (OUT / "README.md").write_text(f"""# {NAME}
 
 覚えたい英単語を、4形式のパズルと会話ショートドラマで学ぶアプリです。オフラインで遊べます。
@@ -83,7 +83,7 @@ self.addEventListener('fetch',e=>{{if(e.request.method!=='GET')return;
 - 新しい版を公開すると、アプリの画面下に「新しいバージョンがあります」が出ます。［更新］で切り替わります。
 
 このブランチ（gh-pages）は公開用のビルド結果です。ソースは main ブランチにあり、更新はここに上書きされます。
-""")
+""", encoding="utf-8")
     print(f"{OUT}  version eitango-{ver}  index.html {len(html.encode()) / 1024:.0f} KB")
 
 

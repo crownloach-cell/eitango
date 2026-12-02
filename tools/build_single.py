@@ -69,7 +69,7 @@ def collect(entry, embed_urls):
         if p in seen:
             return
         seen.add(p)
-        src = (ROOT / p).read_text()
+        src = (ROOT / p).read_text(encoding="utf-8")
         deps, code = transform(p, src, embed_urls)
         mods[p] = code
         for d in deps:
@@ -88,10 +88,10 @@ def data_uri(path):
 def main():
     embed_urls = {"img/maya-sheet.webp": data_uri(ROOT / "img/maya-sheet.webp")}
     modules, order = collect(ENTRY, embed_urls)
-    idx = json.loads((ROOT / "data/index.json").read_text())
+    idx = json.loads((ROOT / "data/index.json").read_text(encoding="utf-8"))
     files = ["index.json"] + idx["packs"] + [l["file"] for l in idx["lists"]]
-    embed = {f"data/{f}": (ROOT / "data" / f).read_text() for f in files}
-    css = (ROOT / "css/app.css").read_text()
+    embed = {f"data/{f}": (ROOT / "data" / f).read_text(encoding="utf-8") for f in files}
+    css = (ROOT / "css/app.css").read_text(encoding="utf-8")
     icon = data_uri(ROOT / "icons/icon-192.png")
 
     loader = """
@@ -116,7 +116,7 @@ function __req(p) { if (!(p in __cache)) { if (!__defs[p]) throw new Error('modu
             raise SystemExit(f"{name} に </script が含まれています")
     embed_js = embed_js.replace("</", "<\\/")
 
-    html = (ROOT / "index.html").read_text()
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
     html = html.replace('<link rel="manifest" href="manifest.webmanifest">\n', "")
     html = html.replace('<link rel="icon" href="icons/icon-192.png">', f'<link rel="icon" href="{icon}">')
     html = html.replace('<link rel="apple-touch-icon" href="icons/icon-192.png">\n', "")
@@ -125,7 +125,7 @@ function __req(p) { if (!(p in __cache)) { if (!__defs[p]) throw new Error('modu
                         f"<script>\n{embed_js}\n</script>\n<script>\n{loader}\n{bundle}\n</script>")
     assert "src=" not in re.sub(r'<link rel="icon"[^>]*>', "", html.split("<script>")[0]), "外部ファイル参照が残っています"
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(html)
+    OUT.write_text(html, encoding="utf-8")
     print(f"{OUT}  {len(html.encode()) / 1024:.0f} KB  modules={len(order)}  data={len(embed)}")
 
 
