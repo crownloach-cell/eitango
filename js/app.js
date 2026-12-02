@@ -597,6 +597,8 @@ async function generateGemini(words) {
       await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
     }
     if (errors.length) {
+      geminiWorking = false;
+      render();
       await modal(h('div', null, h('p', null, drafts.length ? `${drafts.length}問の下書きを保存しました。` : '下書きを作成できませんでした。'),
         errors.map((message) => h('p', null, message))), [{ label: '閉じる', value: true, class: 'primary' }]);
     } else {
