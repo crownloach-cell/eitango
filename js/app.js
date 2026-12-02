@@ -544,20 +544,33 @@ async function generateGemini(words) {
     if (!res.ok) throw new Error(`作問サーバーが応答しました（HTTP ${res.status}）`);
     const result = await res.json();
     if (!Array.isArray(result) || result.length !== words.length) throw new Error('作問の回答件数が一致しません。');
-    const drafts = words.map((w, i) => makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed));
     if (geminiToken !== tokenUsed || words.some((w) => !S.words.some((x) => x.id === w.id && x.text === w.text))) {
       throw new Error('作問中に対象の単語帳が変更されました。');
     }
-    await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
     if (remember && geminiToken === tokenUsed) {
       try {
         localStorage.setItem(GEMINI_ACCESS_KEY, tokenUsed);
       } catch {
-        toast('下書きを保存しました。このブラウザではアクセスコードを保存できません。');
-        return;
+        toast('このブラウザではアクセスコードを保存できません。');
       }
     }
-    toast(`下書き ${drafts.length} 問を保存しました。`);
+    const drafts = [];
+    const errors = [];
+    words.forEach((w, i) => {
+      try {
+        drafts.push(makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed));
+      } catch (e) {
+        errors.push(e.message);
+      }
+    });
+    if (drafts.length) {
+      await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
+    }
+    if (errors.length) {
+      await confirmBox([`${drafts.length}問の下書きを保存しました。次の単語はもう一度作問してください。`, ...errors], '閉じる');
+    } else {
+      toast(`下書き ${drafts.length} 問を保存しました。`);
+    }
   } catch (e) {
     if (remember) geminiToken = '';
     toast(e.message || '作問できませんでした。');
