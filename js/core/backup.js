@@ -12,7 +12,11 @@ export function makeBackup(data, now = Date.now(), { full = false } = {}) {
   const out = { app: APP_ID, schemaVersion: BACKUP_SCHEMA, exportedAt: new Date(now).toISOString() };
   const packs = Array.isArray(data.packs) ? data.packs : [];
   const keepPacks = full ? packs : packs.filter((p) => p.origin !== 'bundled');
-  const bundled = full ? [] : packs.filter((p) => p.origin === 'bundled').map((p) => ({ packId: p.packId, packVersion: p.packVersion, disabled: !!p.disabled }));
+  const bundled = full ? [] : packs.filter((p) => p.origin === 'bundled').map((p) => {
+    const paused = p.puzzles.filter((q) => q.pausedInLibrary).map((q) => q.id);
+    return { packId: p.packId, packVersion: p.packVersion, disabled: !!p.disabled,
+      ...(paused.length ? { pausedPuzzleIds: paused } : {}) };
+  });
   let archive = data.archive ?? null;
   if (!full && archive && typeof archive === 'object') {
     const need = new Set();
