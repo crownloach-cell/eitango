@@ -1,5 +1,5 @@
 // 英単語シャッフルパズルのオフライン用キャッシュ（tools/build_pages.py が生成。版＝公開ファイルのハッシュ）
-const CACHE='eitango-92c6207c5880',ASSETS=["./", "index.html", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"];
+const CACHE='eitango-743dfbf7e448',ASSETS=["./", "index.html", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"];
 // ブラウザのHTTPキャッシュを通さずに取得し、新しい版に古いページが混ざらないようにする
 // 初回インストールはすぐ有効。更新は画面の［更新］（ページからのメッセージ 'skip'）まで待つ
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})))).then(()=>{if(!self.registration.active)return self.skipWaiting()}))});
