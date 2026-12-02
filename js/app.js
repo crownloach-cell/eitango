@@ -233,7 +233,7 @@ function renderHome() {
     h('div', { style: { height: '.5rem' } }),
     h('button', { class: 'big', onclick: () => startRound(4), disabled: !sm.el.length }, '短く遊ぶ（4問）'),
     sess ? h('p', { class: 'muted small' }, '新しく始めると中断中のラウンドは終了扱いになります。') : null,
-    !S.words.length ? h('p', { class: 'notice' }, 'まだ単語が登録されていません。単語帳 → 取り込み から登録してください。') : (!sm.el.length ? h('p', { class: 'notice' }, '出題可能な問題がありません。登録語に対応する承認済み問題パックが必要です。') : null)));
+    !S.words.length ? h('p', { class: 'notice' }, 'まだ単語が登録されていません。単語帳 → 取り込み から登録してください。') : (!sm.el.length ? h('p', { class: 'notice' }, '出題可能な問題がありません。単語帳で下書きを作り、確認して出題に追加してください。') : null)));
   body.push(dramaHomeCard(dramaCtx()));
   body.push(h('div', { class: 'card' }, h('h2', null, '単語の状況'),
     h('div', { class: 'stats' },
@@ -721,7 +721,7 @@ function renderWordDetail() {
           const r = S.progress[progKey(w.id, s.id)];
           return h('tr', null, h('td', null, s.gloss), h('td', null, STAGE_LABEL[r?.stage || 0]), h('td', null, fmtDate(r?.due)),
             h('td', { class: 'small' }, r ? `直接 ○${r.direct.clean}/ヒ${r.direct.hint}/✕${r.direct.wrong}/飛${r.direct.skip}　補助 ○${r.aux.success}/✕${r.aux.fail}` : '—'));
-        })) : h('p', { class: 'muted' }, '用法データはまだありません（問題パック制作時に整理します）。')),
+        })) : h('p', { class: 'muted' }, '用法データはまだありません。')),
     h('div', { class: 'card' },
       h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !!w.suspended, onchange: async (e) => { w.suspended = e.target.checked; await save('words'); renderWordDetail(); } }), h('span', null, 'この単語を出題停止にする')),
       h('button', { class: 'danger', onclick: async () => {
@@ -822,7 +822,7 @@ function importReportView(r) {
   return h('div', { class: 'card notice' }, h('h2', null, '取込報告'),
     h('p', null, `${r.source}：追加 ${r.added} 語、更新 ${r.updated} 語、エラー ${r.errors} 行。登録語数 ${r.before} → ${r.total}。`),
     h('p', null, `追加した語のうち 出題可能 ${r.ready} ／ 問題確認中 ${r.reviewing} ／ 問題作成待ち ${r.pending}`),
-    h('p', { class: 'small muted' }, '問題作成待ちの語は、対応する問題パックを追加するまで出題されません。'));
+    h('p', { class: 'small muted' }, '問題作成待ちの語は、単語帳から作問できます。'));
 }
 
 // ---------- データ管理 ----------
@@ -832,19 +832,26 @@ function renderData() {
   const packInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': '問題パックファイル', onchange: (e) => importPackFile(e.target.files[0]) });
   const stopped = Object.entries(S.reports).filter(([, r]) => r.suspended);
   const body = [
-    h('div', { class: 'card' }, h('h2', null, 'バックアップ'), h('p', { class: 'small muted' }, '単語・問題パック・学習記録・途中盤面をJSONで書き出します。ブラウザのデータ消去に備えて定期的に保存してください。'),
-      h('div', { class: 'row' }, h('button', { class: 'primary', onclick: exportBackup }, '書き出す'), h('button', { onclick: showBackupText }, 'テキストで表示'))),
-    h('div', { class: 'card' }, h('h2', null, '復元'), h('p', { class: 'small muted' }, '復元前に件数と互換性を確認します。読めないファイルの場合は現在のデータをそのまま残します。'), restoreInput,
-      h('div', { class: 'row' }, h('button', { onclick: pasteRestore }, 'テキストを貼り付けて復元'))),
-    h('div', { class: 'card' }, h('h2', null, '問題パック'),
-      h('table', { class: 'mini' }, S.packs.map((p) => {
-        const by = {}; p.puzzles.forEach((q) => (by[q.status] = (by[q.status] || 0) + 1));
-        return h('tr', null, h('td', null, h('b', null, p.title || p.packId), h('div', { class: 'small muted' }, `${p.packId} v${p.packVersion}・${p.origin === 'bundled' ? '同梱' : '取込'}`)),
-          h('td', { class: 'small' }, Object.entries(by).map(([k, n]) => `${STATUS_LABEL[k] || k}${n}`).join(' / ')),
-          h('td', null, h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !p.disabled, onchange: async (e) => { p.disabled = !e.target.checked; await save('packs'); reindex(); renderData(); } }), '使う')));
-      })),
-      h('p', { class: 'small muted' }, `承認済み ${sm.allApproved} 問・未確認 ${sm.drafts} 問（未確認は出題しません）`),
-      h('h3', null, 'パックを追加（JSON）'), packInput),
+    h('div', { class: 'card' }, h('h2', null, 'バックアップと復元'),
+      h('p', { class: 'small muted' }, '登録した単語、作成した問題と下書き、学習記録、途中のゲームをまとめて保存できます。'),
+      h('div', { class: 'row' }, h('button', { class: 'primary', onclick: exportBackup }, 'バックアップを書き出す'),
+        h('button', { onclick: showBackupText }, 'テキストで表示')),
+      h('h3', null, 'バックアップを復元'),
+      restoreInput, h('div', { class: 'row' }, h('button', { onclick: pasteRestore }, 'テキストを貼り付けて復元')),
+      h('details', { open: !!view.showProblemFiles, ontoggle: (e) => { view.showProblemFiles = e.currentTarget.open; } },
+        h('summary', null, '問題ファイルの詳細'),
+        h('p', { class: 'small muted' }, '以前の問題パックを取り込んだり、問題のセットごとに出題を切り替えたりできます。'),
+        h('h3', null, '問題ファイルを追加（JSON）'), packInput,
+        h('p', { class: 'small muted' }, `承認済み ${sm.allApproved} 問・未確認 ${sm.drafts} 問`),
+        h('table', { class: 'mini' }, S.packs.map((p) => {
+          const by = {}; p.puzzles.forEach((q) => (by[q.status] = (by[q.status] || 0) + 1));
+          const source = p.origin === 'bundled' ? '同梱' : p.origin === 'gemini' ? 'Geminiで作成' : 'ファイルから取込';
+          return h('tr', null, h('td', null, h('b', null, p.title || p.packId), h('div', { class: 'small muted' }, source)),
+            h('td', { class: 'small' }, Object.entries(by).map(([k, n]) => `${STATUS_LABEL[k] || k}${n}`).join(' / ')),
+            h('td', null, h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !p.disabled, onchange: async (e) => {
+              p.disabled = !e.target.checked; await save('packs'); reindex(); renderData();
+            } }), '使う')));
+        })))),
     stopped.length ? h('div', { class: 'card' }, h('h2', null, '報告で停止中の問題'), h('ul', { class: 'plain' }, stopped.map(([id, r]) => h('li', { class: 'row' }, h('span', { class: 'grow small' }, `${id}：${r.reason}`), h('button', { onclick: async () => { delete S.reports[id]; await save('reports'); renderData(); } }, '再開'))))) : null,
     h('div', { class: 'card' }, h('h2', null, '設定'),
       h('h3', null, '文字の大きさ'), h('div', { class: 'row' }, [[1, '標準'], [1.15, '大'], [1.3, '特大']].map(([v, l]) => h('button', { class: S.settings.fontScale === v ? 'chosen' : '', onclick: () => setSetting('fontScale', v) }, l))),
@@ -856,7 +863,7 @@ function renderData() {
       h('button', { onclick: () => {
         toast(forgetGeminiToken() ? '作問アクセスコードの保存を解除しました。' : '保存領域を操作できませんでした。');
       } }, '作問アクセスコードの保存を解除')),
-    h('div', { class: 'card' }, h('h2', null, '全削除'), h('p', { class: 'small muted' }, 'この端末の単語・記録・パックをすべて消します。先にバックアップしてください。'), h('button', { class: 'danger', onclick: wipeAll }, 'すべて削除')),
+    h('div', { class: 'card' }, h('h2', null, '全削除'), h('p', { class: 'small muted' }, 'この端末の単語・問題・学習記録をすべて消します。先にバックアップしてください。'), h('button', { class: 'danger', onclick: wipeAll }, 'すべて削除')),
   ];
   layout('データ管理', body);
   if (navigator.serviceWorker && navigator.serviceWorker.controller) {
@@ -870,13 +877,13 @@ function offlineText(sw) {
   if (SINGLE) {
     const pwa = navigator.serviceWorker && navigator.serviceWorker.controller ? 'この端末にアプリをキャッシュ済みです（通信なしで起動できます）。' : '';
     const where = { idb: '端末内データベース（IndexedDB）', ls: 'ブラウザの保存領域（localStorage）', memory: 'メモリのみ（閉じると消えます）' }[db.backendName()] || '端末内';
-    return `${navigator.onLine ? 'オンライン' : 'オフライン'}。${pwa}単一HTML版です。アプリ本体・問題パック・単語リスト・画像はこのファイル1つに入っているので、通信なしで動きます。記録の保存先：${where}。ファイルを差し替えたり開き方を変えたりすると保存先が変わることがあるので、先にバックアップを書き出してください。`;
+    return `${navigator.onLine ? 'オンライン' : 'オフライン'}。${pwa}単一HTML版です。アプリ本体・同梱の問題・単語リスト・画像はこのファイル1つに入っているので、通信なしで動きます。記録の保存先：${where}。ファイルを差し替えたり開き方を変えたりすると保存先が変わることがあるので、先にバックアップを書き出してください。`;
   }
   const net = navigator.onLine ? 'オンライン' : 'オフライン';
-  const packs = `保存済みパック ${S.packs.length} 件（問題 ${index.puzzles.length} 問）は端末内にあり、通信なしで遊べます。`;
+  const packs = `保存済みの問題 ${index.puzzles.length} 問は端末内にあり、通信なしで遊べます。`;
   if (sw) return `${net}。アプリ本体のオフライン準備：${sw.cached >= sw.expected ? '完了' : `${sw.cached}/${sw.expected}`}（${sw.version}）。${packs}`;
   if (!('serviceWorker' in navigator)) return `${net}。この環境ではアプリ本体のオフライン保存（サービスワーカー）が使えません。${packs}`;
-  return `${net}。アプリ本体のオフライン準備を確認中…（初回読み込み直後は再読み込みで有効になります）。${packs} 未取得のパックはありません。追加パックはファイルで取り込みます。`;
+  return `${net}。アプリ本体のオフライン準備を確認中…（初回読み込み直後は再読み込みで有効になります）。${packs}`;
 }
 async function setSetting(k, v) { S.settings[k] = v; applySettings(); await save('settings'); renderData(); }
 
@@ -898,7 +905,7 @@ async function showBackupText() {
   if (navigator.share) btns.push({ label: '共有', value: () => { navigator.share({ title: 'eitango バックアップ', text: txt }).catch(() => {}); }, stay: true });
   btns.push({ label: '閉じる', value: true });
   await modal(h('div', null, h('h2', null, 'バックアップJSON'),
-    h('p', { class: 'small' }, `全部で ${txt.length.toLocaleString()} 文字（単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}）。同梱の問題パックは新しいアプリにも入っているので含めていません。`),
+    h('p', { class: 'small' }, `全部で ${txt.length.toLocaleString()} 文字（単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}）。アプリに同梱の問題は含めていません。作成した問題と下書きは含まれます。`),
     h('p', { class: 'small' }, '「コピー」して、新しいアプリの［データ］→［テキストを貼り付けて復元］に貼り付けてください。メモ帳などに保存する場合は、最後が } で終わっているか確認してください。'), ta), btns);
 }
 async function pasteRestore() {
@@ -923,7 +930,7 @@ async function restoreFromText(text) {
   if (!v.ok) return modal(h('div', null, h('p', null, '復元できません。現在のデータはそのままです。'), h('ul', null, v.errors.map((e) => h('li', null, e)))), [{ label: 'OK', value: true }]);
   const c = v.counts;
   const bundled = Array.isArray(obj.bundledPacks) ? obj.bundledPacks : [];
-  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}・取込パック ${c.packs}`, '同梱の問題パックはこのアプリのものを使います。', '現在のデータをこの内容で置き換えますか？'], '復元する', true);
+  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}・追加の問題セット ${c.packs}`, '同梱の問題パックはこのアプリのものを使います。', '現在のデータをこの内容で置き換えますか？'], '復元する', true);
   if (!ok) return;
   const next = {};
   for (const k of DATA_KEYS) next[k] = obj.data[k] ?? (k === 'words' || k === 'packs' || k === 'attempts' || k === 'scoreLog' ? [] : ['session', 'dramaRun', 'dramaHistory'].includes(k) ? null : {});
