@@ -167,6 +167,51 @@ export function matchWord(packWordText, words, caseSensitive = false) {
   return cands.length === 1 ? cands[0] : null;
 }
 
+const PERSONAL_LIBRARY_ID = 'eitango-personal-library';
+
+// Keep the v1 backup envelope while storing all personal questions in one collection.
+export function mergeProblemLibrary(packs, additions = [], archive = {}) {
+  const personal = [...packs.filter((p) => p.origin !== 'bundled'), ...additions];
+  if (!additions.length && (personal.length === 0 ||
+      (personal.length === 1 && personal[0].origin === 'library' && personal[0].packId === PERSONAL_LIBRARY_ID))) {
+    return { packs, archive };
+  }
+  const library = { schemaVersion: 1, packVersion: 1, packId: PERSONAL_LIBRARY_ID, origin: 'library',
+    title: '追加した問題', words: [], senses: [], contexts: [], puzzles: [] };
+  const nextArchive = { ...archive };
+  const puzzles = new Map();
+  const words = new Map();
+  const senses = new Map();
+  const contexts = new Map();
+  for (const pack of personal) {
+    for (const word of pack.words || []) {
+      const previous = words.get(word.text);
+      words.set(word.text, { ...previous, ...word, caseSensitive: !!(previous?.caseSensitive || word.caseSensitive) });
+    }
+    for (const sense of pack.senses || []) senses.set(sense.id, sense);
+    for (const context of pack.contexts || []) contexts.set(context.id, context);
+    for (const puzzle of pack.puzzles || []) {
+      const incoming = pack.disabled ? { ...puzzle, pausedInLibrary: true } : puzzle;
+      const current = puzzles.get(puzzle.id);
+      if (!current) {
+        puzzles.set(puzzle.id, incoming);
+      } else if (incoming.version > current.version) {
+        nextArchive[`${current.id}@${current.version}`] = current;
+        puzzles.set(puzzle.id, current.pausedInLibrary ? { ...incoming, pausedInLibrary: true } : incoming);
+      } else if (incoming.version < current.version) {
+        nextArchive[`${incoming.id}@${incoming.version}`] = incoming;
+      } else if (current.pausedInLibrary && !incoming.pausedInLibrary) {
+        puzzles.set(puzzle.id, incoming);
+      }
+    }
+  }
+  library.words = [...words.values()];
+  library.senses = [...senses.values()];
+  library.contexts = [...contexts.values()];
+  library.puzzles = [...puzzles.values()];
+  return { packs: [...packs.filter((p) => p.origin === 'bundled'), library], archive: nextArchive };
+}
+
 // 全パックから索引を作る
 export function buildIndex(packs) {
   const puzzles = [];
@@ -174,11 +219,10 @@ export function buildIndex(packs) {
   const contexts = {};
   const caseSensitive = {};
   for (const pack of packs) {
-    if (pack.disabled) continue;
     for (const s of pack.senses) senses[s.id] = s;
     for (const c of pack.contexts) contexts[c.id] = c;
     for (const w of pack.words || []) if (w.caseSensitive) caseSensitive[w.text] = true;
-    for (const p of pack.puzzles) puzzles.push({ ...p, packId: pack.packId });
+    for (const p of pack.puzzles) puzzles.push({ ...p, packId: pack.packId, pausedInLibrary: !!(pack.disabled || p.pausedInLibrary) });
   }
   return { puzzles, senses, contexts, caseSensitive };
 }
@@ -197,7 +241,7 @@ export function puzzleWordIds(p, words, index) {
 export function eligiblePuzzles(index, words, reports = {}) {
   const out = [];
   for (const p of index.puzzles) {
-    if (!PLAYABLE_STATUS.includes(p.status)) continue;
+    if (!PLAYABLE_STATUS.includes(p.status) || p.pausedInLibrary) continue;
     if (reports[p.id] && reports[p.id].suspended) continue;
     const ids = puzzleWordIds(p, words, index);
     if (ids.length === 0) continue;
@@ -213,6 +257,7 @@ export function wordStatuses(index, words, reports = {}) {
   const st = {};
   for (const w of words) st[w.id] = { status: 'pending', approved: 0, draft: 0, byType: {} };
   for (const p of index.puzzles) {
+    if (p.pausedInLibrary) continue;
     for (const id of puzzleWordIds(p, words, index)) {
       const s = st[id];
       if (!s) continue;

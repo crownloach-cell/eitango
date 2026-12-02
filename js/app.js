@@ -2,7 +2,7 @@
 import { h, modal, confirmBox, toast, readFileText, download, fmtDate } from './ui/dom.js';
 import { RULES, initState, renderBoard, nextHint, answerOf, minSwaps, solutionView, wrongDiffView } from './ui/puzzles.js';
 import { judge } from './core/judge.js';
-import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord } from './core/packs.js';
+import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord, mergeProblemLibrary } from './core/packs.js';
 import { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } from './core/progress.js';
 import { buildRound } from './core/select.js';
 import { newSeed } from './core/rng.js';
@@ -55,6 +55,15 @@ async function boot() {
   const got = await db.getMany(DATA_KEYS);
   for (const k of DATA_KEYS) if (got[k] !== undefined && got[k] !== null) S[k] = got[k];
   S.settings = { ...DEFAULT_SETTINGS, ...S.settings };
+  try {
+    const merged = mergeProblemLibrary(S.packs, [], S.archive);
+    if (merged.packs !== S.packs) {
+      await db.putMany(merged);
+      Object.assign(S, merged);
+    }
+  } catch {
+    toast('問題の統合ができなかったため、保存済みのデータで起動しました。');
+  }
   await ensureBundledPacks();
   reindex();
   applySettings();
@@ -152,7 +161,9 @@ function installPack(pack, origin) {
       const nu = pack.puzzles.find((x) => x.id === old.id);
       if (!nu || nu.version !== old.version) S.archive[`${old.id}@${old.version}`] = old;
     }
-    S.packs = S.packs.map((p) => (p.packId === pack.packId ? { ...pack, origin, installedAt: Date.now(), disabled: cur.disabled } : p));
+    const paused = new Set(cur.puzzles.filter((q) => q.pausedInLibrary).map((q) => q.id));
+    const puzzles = pack.puzzles.map((q) => paused.has(q.id) ? { ...q, pausedInLibrary: true } : q);
+    S.packs = S.packs.map((p) => (p.packId === pack.packId ? { ...pack, puzzles, origin, installedAt: Date.now(), disabled: cur.disabled } : p));
   } else S.packs = [...S.packs, { ...pack, origin, installedAt: Date.now() }];
   return v;
 }
@@ -177,8 +188,8 @@ function summary() {
     senseCount += ss.length;
     for (const s of ss) if (isDue(S.progress[progKey(w.id, s.id)], now)) due++;
   }
-  const allApproved = index.puzzles.filter((p) => p.status === 'approved').length;
-  const drafts = index.puzzles.filter((p) => p.status === 'draft').length;
+  const allApproved = index.puzzles.filter((p) => p.status === 'approved' && !p.pausedInLibrary).length;
+  const drafts = index.puzzles.filter((p) => p.status === 'draft' && !p.pausedInLibrary).length;
   return { st, el, counts, byType, senseCount, due, allApproved, drafts };
 }
 
@@ -266,11 +277,15 @@ async function startRound(size, opts = {}) {
 }
 
 // ---------- プレイ ----------
+function sessionPuzzle(session, id) {
+  const version = session.versions?.[id];
+  const current = index.puzzles.find((p) => p.id === id);
+  if (version == null || current?.version === version) return current;
+  return S.archive[`${id}@${version}`] || current;
+}
+
 function currentPuzzle() {
-  const s = S.session;
-  const id = s.ids[s.pos];
-  const p = index.puzzles.find((x) => x.id === id) || S.archive[`${id}@${s.versions[id]}`];
-  return p;
+  return sessionPuzzle(S.session, S.session.ids[S.session.pos]);
 }
 
 function renderPlay() {
@@ -480,7 +495,7 @@ function renderResults() {
   const sess = S.session;
   if (!sess) return go('home');
   const rows = sess.ids.map((id) => {
-    const p = index.puzzles.find((x) => x.id === id) || S.archive[`${id}@${sess.versions[id]}`];
+    const p = sessionPuzzle(sess, id);
     return { p, r: sess.results[id] };
   }).filter((x) => x.p);
   const touched = {};
@@ -511,9 +526,10 @@ function renderResults() {
 }
 
 // ---------- 単語帳 ----------
-function geminiDrafts(word) {
-  return S.packs.filter((p) => p.origin === 'gemini' && p.puzzles.some((q) =>
-    q.status === 'draft' && q.targetWords.includes(word.text)));
+function wordDrafts(word) {
+  return S.packs.flatMap((collection) => collection.origin === 'bundled' || collection.disabled ? [] :
+    collection.puzzles.filter((q) => q.type === 'common' && q.status === 'draft' && !q.pausedInLibrary
+      && q.targetWords.includes(word.text)).map((puzzle) => ({ collection, puzzle })));
 }
 
 async function generateGemini(words) {
@@ -594,7 +610,7 @@ async function generateGemini(words) {
       }
     });
     if (drafts.length) {
-      await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
+      await storeProblemLibrary(mergeProblemLibrary(S.packs, drafts, S.archive));
     }
     if (errors.length) {
       geminiWorking = false;
@@ -617,24 +633,24 @@ async function generateGemini(words) {
   }
 }
 
-async function storeGeminiPacks(packs) {
-  await db.putMany({ packs });
-  S.packs = packs;
+async function storeProblemLibrary({ packs, archive = S.archive }) {
+  await db.putMany({ packs, archive });
+  Object.assign(S, { packs, archive });
   reindex();
 }
 
-function renderGeminiDraft(pack) {
-  const puzzle = pack.puzzles[0];
+function renderGeminiDraft({ collection, puzzle }) {
+  const contexts = (puzzle.contextIds || []).map((id) => collection.contexts.find((c) => c.id === id)).filter(Boolean);
   async function decide(approved) {
-    const current = S.packs.find((p) => p.packId === pack.packId);
-    if (current !== pack || geminiBusy) return;
+    const current = S.packs.find((p) => p === collection);
+    if (!current || geminiBusy) return;
     geminiBusy = true;
     const draftView = view;
     try {
-      const updated = { ...pack, puzzles: [{ ...puzzle, status: approved ? 'approved' : 'rejected',
-        review: { reviewer: '単語帳ユーザー' } }] };
-      if (!validatePack(updated).ok) throw new Error('問題を承認できませんでした。');
-      await storeGeminiPacks(S.packs.map((p) => p === pack ? updated : p));
+      const reviewed = { ...puzzle, status: approved ? 'approved' : 'rejected', review: { reviewer: '単語帳ユーザー' } };
+      if (!validatePack({ ...collection, puzzles: [reviewed] }).ok) throw new Error('問題を承認できませんでした。');
+      const updated = { ...collection, puzzles: collection.puzzles.map((q) => q === puzzle ? reviewed : q) };
+      await storeProblemLibrary({ packs: S.packs.map((p) => p === collection ? updated : p) });
       if (approved) {
         if (view === draftView) go('words');
         toast('問題を出題に追加しました。');
@@ -647,7 +663,8 @@ function renderGeminiDraft(pack) {
     }
   }
   return h('div', { class: 'card' },
-    h('ul', null, pack.contexts.map((c) => h('li', null, c.en, ' ／ ', c.ja))),
+    h('ul', null, contexts.length ? contexts.map((c) => h('li', null, c.en, ' ／ ', c.ja))
+      : puzzle.sentences.map((sentence) => h('li', null, sentence.text))),
     h('p', null, '選択肢：', puzzle.options.join(' ・ ')),
     h('p', null, '正解：', puzzle.answers[0], ' ／ ', puzzle.explanation),
     h('div', { class: 'row' },
@@ -662,7 +679,7 @@ function renderWords() {
   const list = S.words.filter((w) => (!q || w.text.toLowerCase().includes(q) || (w.note || '').toLowerCase().includes(q)) && (filter === 'all' || st[w.id].status === filter));
   const search = h('input', { type: 'search', placeholder: '検索（英語・意味）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
   const chips = [['all', 'すべて'], ['ready', '出題可能'], ['reviewing', '確認中'], ['pending', '作成待ち'], ['suspended', '停止中']];
-  const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending' && !geminiDrafts(w).length).slice(0, 5);
+  const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending' && !wordDrafts(w).length).slice(0, 5);
   const body = [
     pending.length ? h('button', { onclick: () => generateGemini(pending) }, `作問待ちの先頭${pending.length}語をGeminiで作問`) : null,
     h('div', { class: 'row' }, h('button', { class: 'primary', onclick: () => go('import') }, '単語を追加'), h('span', { class: 'muted small grow' }, `${S.words.length} / ${WORD_LIMIT} 語`)),
@@ -681,7 +698,7 @@ function renderWordDetail() {
   if (!w) return go('words');
   const st = wordStatuses(index, S.words, S.reports)[w.id];
   const senses = sensesForWord(w, index).filter((s) => !s.helper);
-  const drafts = geminiDrafts(w);
+  const drafts = wordDrafts(w);
   const note = h('textarea', { 'aria-label': '意味' }, w.note || '');
   note.value = w.note || '';
   const pri = h('select', { 'aria-label': '優先度' }, [1, 2, 3].map((n) => h('option', { value: n, selected: w.priority === n }, `優先度 ${n}${n === 3 ? '（高）' : n === 1 ? '（低）' : ''}`)));
@@ -717,7 +734,7 @@ function renderWordDetail() {
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
       w.note ? h('p', null, w.note) : null,
       drafts.length ? null : authorButton),
-    drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, 'Geminiの下書き'), drafts.map(renderGeminiDraft)) : null,
+    drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, '問題の下書き'), drafts.map(renderGeminiDraft)) : null,
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, '単語の情報'), toggleEdit), edit,
       (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
       (w.tags || []).length ? h('p', { class: 'small' }, 'タグ：', w.tags.join('、')) : null,
@@ -834,7 +851,6 @@ function importReportView(r) {
 
 // ---------- データ管理 ----------
 function renderData() {
-  const sm = summary();
   const restoreInput = h('input', { type: 'file', accept: '.json,.txt,application/json,text/plain', 'aria-label': 'バックアップファイル', onchange: (e) => restoreFrom(e.target.files[0]) });
   const packInput = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': '問題パックファイル', onchange: (e) => importPackFile(e.target.files[0]) });
   const stopped = Object.entries(S.reports).filter(([, r]) => r.suspended);
@@ -845,20 +861,21 @@ function renderData() {
         h('button', { onclick: showBackupText }, 'テキストで表示')),
       h('h3', null, 'バックアップを復元'),
       restoreInput, h('div', { class: 'row' }, h('button', { onclick: pasteRestore }, 'テキストを貼り付けて復元')),
-      h('details', { open: !!view.showProblemFiles, ontoggle: (e) => { view.showProblemFiles = e.currentTarget.open; } },
-        h('summary', null, '問題ファイルの詳細'),
-        h('p', { class: 'small muted' }, '以前の問題パックを取り込んだり、問題のセットごとに出題を切り替えたりできます。'),
-        h('h3', null, '問題ファイルを追加（JSON）'), packInput,
-        h('p', { class: 'small muted' }, `承認済み ${sm.allApproved} 問・未確認 ${sm.drafts} 問`),
-        h('table', { class: 'mini' }, S.packs.map((p) => {
-          const by = {}; p.puzzles.forEach((q) => (by[q.status] = (by[q.status] || 0) + 1));
-          const source = p.origin === 'bundled' ? '同梱' : p.origin === 'gemini' ? 'Geminiで作成' : 'ファイルから取込';
-          return h('tr', null, h('td', null, h('b', null, p.title || p.packId), h('div', { class: 'small muted' }, source)),
-            h('td', { class: 'small' }, Object.entries(by).map(([k, n]) => `${STATUS_LABEL[k] || k}${n}`).join(' / ')),
-            h('td', null, h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !p.disabled, onchange: async (e) => {
-              p.disabled = !e.target.checked; await save('packs'); reindex(); renderData();
-            } }), '使う')));
-        })))),
+      h('details', null, h('summary', null, '以前の問題ファイルを取り込む'),
+        h('p', { class: 'small muted' }, '旧形式のJSONファイルの問題を、ひとつの問題集に追加します。'),
+        packInput)),
+    index.puzzles.some((q) => q.pausedInLibrary) ? h('details', { class: 'card' },
+      h('summary', null, '以前の設定で停止中の問題'),
+      h('ul', { class: 'plain' }, index.puzzles.filter((q) => q.pausedInLibrary).map((q) => h('li', { class: 'row' },
+        h('span', { class: 'grow' }, q.targetWords.join('、')),
+        h('button', { onclick: async () => {
+          try {
+            const packs = S.packs.map((c) => c.packId !== q.packId ? c : { ...c, disabled: false,
+              puzzles: c.puzzles.map((p) => ({ ...p, pausedInLibrary: p.id !== q.id && !!(c.disabled || p.pausedInLibrary) })) });
+            await storeProblemLibrary({ packs });
+            renderData();
+          } catch { toast('出題設定を更新できませんでした。'); }
+        } }, '出題停止を解除'))))) : null,
     stopped.length ? h('div', { class: 'card' }, h('h2', null, '報告で停止中の問題'), h('ul', { class: 'plain' }, stopped.map(([id, r]) => h('li', { class: 'row' }, h('span', { class: 'grow small' }, `${id}：${r.reason}`), h('button', { onclick: async () => { delete S.reports[id]; await save('reports'); renderData(); } }, '再開'))))) : null,
     h('div', { class: 'card' }, h('h2', null, '設定'),
       h('h3', null, '文字の大きさ'), h('div', { class: 'row' }, [[1, '標準'], [1.15, '大'], [1.3, '特大']].map(([v, l]) => h('button', { class: S.settings.fontScale === v ? 'chosen' : '', onclick: () => setSetting('fontScale', v) }, l))),
@@ -937,17 +954,24 @@ async function restoreFromText(text) {
   if (!v.ok) return modal(h('div', null, h('p', null, '復元できません。現在のデータはそのままです。'), h('ul', null, v.errors.map((e) => h('li', null, e)))), [{ label: 'OK', value: true }]);
   const c = v.counts;
   const bundled = Array.isArray(obj.bundledPacks) ? obj.bundledPacks : [];
-  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}・追加の問題セット ${c.packs}`, '同梱の問題パックはこのアプリのものを使います。', '現在のデータをこの内容で置き換えますか？'], '復元する', true);
+  const ok = await confirmBox([`書出日時：${v.exportedAt}`, `単語 ${c.words}・学習記録 ${c.progress}・試行 ${c.attempts}・保存された問題 ${c.puzzles}`, '同梱の問題はこのアプリのものを使います。', '現在のデータをこの内容で置き換えますか？'], '復元する', true);
   if (!ok) return;
   const next = {};
   for (const k of DATA_KEYS) next[k] = obj.data[k] ?? (k === 'words' || k === 'packs' || k === 'attempts' || k === 'scoreLog' ? [] : ['session', 'dramaRun', 'dramaHistory'].includes(k) ? null : {});
-  // 同梱パックは現在のもの（新しい版）を残し、バックアップ側の「使う/使わない」だけ反映
+  // 同梱問題は現在の版を残し、バックアップから出題停止状態を復元する。
   const given = new Set(next.packs.map((p) => p.packId));
-  const flags = Object.fromEntries(bundled.map((b) => [b.packId, !!b.disabled]));
-  const keepBundled = S.packs.filter((p) => p.origin === 'bundled' && !given.has(p.packId)).map((p) => (p.packId in flags ? { ...p, disabled: flags[p.packId] } : p));
+  const flags = new Map(bundled.map((b) => [b.packId, b]));
+  const keepBundled = S.packs.filter((p) => p.origin === 'bundled' && !given.has(p.packId)).map((p) => {
+    const flag = flags.get(p.packId);
+    if (!flag) return p;
+    const paused = new Set(Array.isArray(flag.pausedPuzzleIds) ? flag.pausedPuzzleIds : []);
+    return { ...p, disabled: !!flag.disabled,
+      puzzles: p.puzzles.map((q) => ({ ...q, pausedInLibrary: paused.has(q.id) })) };
+  });
   next.packs = [...keepBundled, ...next.packs];
   next.archive = { ...S.archive, ...(next.archive || {}) };
   try {
+    Object.assign(next, mergeProblemLibrary(next.packs, [], next.archive));
     await db.putMany(next, { replaceAll: true });
   } catch (e) {
     return modal(h('p', null, '書き込みに失敗しました。現在のデータはそのままです。'), [{ label: 'OK', value: true }]);
@@ -972,10 +996,12 @@ async function importPackFile(file) {
     v.warnings.length ? h('details', null, h('summary', { class: 'small' }, `注意 ${v.warnings.length}`), h('ul', { class: 'small' }, v.warnings.map((e) => h('li', null, e)))) : null);
   const ok = await modal(content, v.ok ? [{ label: 'キャンセル', value: false }, { label: '追加する', value: true, class: 'primary' }] : [{ label: '閉じる', value: false }]);
   if (!ok) return;
-  installPack(pack, 'imported');
-  await save('packs', 'archive');
-  reindex();
-  toast('問題パックを追加しました');
+  try {
+    await storeProblemLibrary(mergeProblemLibrary(S.packs, [pack], S.archive));
+  } catch {
+    return toast('問題を保存できませんでした。');
+  }
+  toast('問題集に追加しました');
   renderData();
 }
 async function wipeAll() {

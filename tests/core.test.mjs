@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, matchWord, TYPES, containsWord } from '../js/core/packs.js';
+import { validatePack, mergeProblemLibrary, buildIndex, eligiblePuzzles, wordStatuses, matchWord, TYPES, containsWord } from '../js/core/packs.js';
 import { judge, judgeRoute, solveRoute, solveSlots } from '../js/core/judge.js';
 import { applyOutcome, classify, startOfTomorrow, isDue, progKey, addDays } from '../js/core/progress.js';
 import { buildRound, arrange } from '../js/core/select.js';
@@ -474,4 +474,37 @@ test('backup: 同梱パックを省き、単語と記録を先に置く／途中
   const noPacks = JSON.parse(t); delete noPacks.data.packs; delete noPacks.counts;
   assert.equal(vb2(noPacks).ok, true);
   const d = dt2(t.slice(0, 40)); assert.equal(d.ok, false); assert.equal(d.cut, true);
+});
+
+
+test('legacy personal packs consolidate by problem ID and keep prior versions and paused state', () => {
+  const word = { id: 'w', text: 'yield', key: 'yield' };
+  const prompt = (id, version, status = 'approved') => ({ id, version, status, targetWords: ['yield'] });
+  const starter = { packId: 'bundled-drama', origin: 'bundled', senses: [], contexts: [], puzzles: [prompt('drama', 1)] };
+  const old = { packId: 'old', origin: 'imported', disabled: true, senses: [], contexts: [],
+    puzzles: [prompt('repeat', 1), prompt('stopped', 1)] };
+  const draft = { packId: 'ai', origin: 'gemini', senses: [], contexts: [], puzzles: [prompt('draft', 1, 'draft')] };
+  const extra = { packId: 'later', senses: [], contexts: [], puzzles: [prompt('repeat', 2), prompt('new', 1)] };
+  const merged = mergeProblemLibrary([starter, old, draft], [extra]);
+  const [bundled, personal] = merged.packs;
+  assert.equal(bundled, starter);
+  assert.equal(personal.origin, 'library');
+  assert.deepEqual(personal.puzzles.map((p) => [p.id, p.version]), [['repeat', 2], ['stopped', 1], ['draft', 1], ['new', 1]]);
+  assert.equal(merged.archive['repeat@1'].version, 1);
+  assert.deepEqual(eligiblePuzzles(buildIndex(merged.packs), [word]).map((p) => [p.id, p.packId]),
+    [['drama', 'bundled-drama'], ['new', personal.packId]]);
+  assert.equal(wordStatuses(buildIndex(merged.packs), [word]).w.draft, 1);
+  assert.equal(mergeProblemLibrary(merged.packs).packs, merged.packs);
+
+  const round = { ids: ['repeat'], versions: { repeat: 1 } };
+  const backup = makeBackup({ ...merged, words: [word], session: round });
+  assert.equal(validateBackup(backup).ok, true);
+  assert.equal(backup.data.packs.length, 1);
+  assert.equal(backup.data.archive['repeat@1'].version, 1);
+});
+
+test('backup carries disabled bundled problems at question level', () => {
+  const backup = makeBackup({ words: [], packs: [{ origin: 'bundled', packId: 'builtin', packVersion: 2,
+    puzzles: [{ id: 'p1', pausedInLibrary: true }, { id: 'p2' }] }] });
+  assert.deepEqual(backup.bundledPacks[0].pausedPuzzleIds, ['p1']);
 });

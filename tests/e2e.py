@@ -274,7 +274,7 @@ with sync_playwright() as pw:
     # --- 問題パック取込（不正パックは拒否） ---
     btn(page, "データ").click()
     badpack = OUT / "badpack.json"; badpack.write_text(json.dumps({"schemaVersion": 1, "packId": "x", "senses": [], "contexts": [], "puzzles": [{"id": "q", "type": "route", "version": 1, "status": "approved", "targetWords": ["yield"], "explanation": "x", "review": {"reviewer": "x"}, "board": {"rows": 2, "cols": 2, "start": [0, 0], "goal": [1, 1], "cells": []}, "cards": [], "conditions": [{"senseId": "a"}, {"senseId": "b"}]}]}))
-    page.get_by_text("問題ファイルの詳細", exact=True).click()
+    page.get_by_text("以前の問題ファイルを取り込む", exact=True).click()
     page.locator('input[aria-label="問題パックファイル"]').set_input_files(str(badpack))
     page.wait_for_selector("text=取り込めません")
     check("不正な問題パックを拒否", page.locator("text=解が存在しません").count() >= 1)
