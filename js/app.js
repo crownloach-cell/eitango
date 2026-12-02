@@ -11,7 +11,7 @@ import { makeBackup, validateBackup, diagnoseText, DATA_KEYS } from './core/back
 import * as db from './core/storage.js';
 import { renderDrama, dramaHomeCard } from './ui/drama.js';
 
-import { makeGeminiDraft } from './core/gemini.js';
+import { makeGeminiDraft, needsGeminiAnswer, suggestedGeminiAnswer } from './core/gemini.js';
 
 const GEMINI_DRAFTS_URL = 'https://eitango-gemini.crown-loach.workers.dev/drafts';
 const GEMINI_ACCESS_KEY = 'eitango.gemini.author-token';
@@ -514,23 +514,32 @@ async function generateGemini(words) {
   try {
     const consent = `Geminiに単語と登録済みのメモを送信します：${words.map((w) => w.text).join('、')}`;
     geminiToken ||= savedGeminiToken();
-    if (geminiToken) {
-      if (!(await confirmBox([consent], '下書きを作る'))) return;
-    } else {
-      const token = h('input', { type: 'password', autocomplete: 'off', 'aria-label': '作問アクセスコード' });
-      const keep = h('input', { type: 'checkbox' });
-      if (!(await modal(h('div', null, h('p', null, consent),
-        h('label', null, '作問アクセスコード', token),
-        h('label', { class: 'chk' }, keep, 'この端末にアクセスコードを保存する')), [
-        { label: 'キャンセル', value: false },
-        { label: '下書きを作る', value: true, class: 'primary' },
-      ]))) return;
+    const answerInput = words.length === 1 && needsGeminiAnswer(words[0].text)
+      ? h('input', { type: 'text', maxLength: 80, value: suggestedGeminiAnswer(words[0].text) }) : null;
+    const token = geminiToken ? null : h('input', { type: 'password', autocomplete: 'off', 'aria-label': '作問アクセスコード' });
+    const keep = h('input', { type: 'checkbox' });
+    if (!(await modal(h('div', null, h('p', null, consent),
+      answerInput ? h('label', null, '空欄に入れる単語・表現', answerInput) : null,
+      answerInput ? h('p', { class: 'small muted' }, '例文の中で覚えたい表現を入力してください。元の登録内容はそのまま残ります。') : null,
+      token ? h('label', null, '作問アクセスコード', token) : null,
+      token ? h('label', { class: 'chk' }, keep, 'この端末にアクセスコードを保存する') : null), [
+      { label: 'キャンセル', value: false },
+      { label: '下書きを作る', value: true, class: 'primary' },
+    ]))) return;
+    const answer = answerInput?.value.trim().replace(/\s+/g, ' ');
+    if (answerInput && (!answer || answer.length > 80 || /[()[\]{}.!?]/.test(answer))) {
+      throw new Error('空欄に入れる単語や表現を80文字以内で入力してください。');
+    }
+    if (token) {
       if (!token.value.trim()) throw new Error('作問アクセスコードを入力してください。');
       geminiToken = token.value.trim();
       remember = keep.checked;
     }
     const tokenUsed = geminiToken;
-    const payload = words.map((w) => ({ word: w.text, note: (w.note || '').slice(0, 500) }));
+    const payload = words.map((w) => ({
+      word: answer || w.text,
+      note: (answer && answer !== w.text ? `Original example: ${w.text}\n${w.note || ''}` : w.note || '').slice(0, 500),
+    }));
     toast('Geminiで作問中…');
     const res = await fetch(GEMINI_DRAFTS_URL, {
       redirect: 'error', credentials: 'omit',
@@ -558,7 +567,7 @@ async function generateGemini(words) {
     const errors = [];
     words.forEach((w, i) => {
       try {
-        drafts.push(makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed));
+        drafts.push(makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed, payload[i].word));
       } catch (e) {
         errors.push(e.message);
       }
@@ -620,7 +629,7 @@ function renderWords() {
   const list = S.words.filter((w) => (!q || w.text.toLowerCase().includes(q) || (w.note || '').toLowerCase().includes(q)) && (filter === 'all' || st[w.id].status === filter));
   const search = h('input', { type: 'search', placeholder: '検索（英語・メモ）', value: view.q || '', 'aria-label': '検索', oninput: (e) => { view.q = e.target.value; clearTimeout(view._t); view._t = setTimeout(() => { renderWords(); const el = document.querySelector('input[type=search]'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }, 250); } });
   const chips = [['all', 'すべて'], ['ready', '出題可能'], ['reviewing', '確認中'], ['pending', '作成待ち'], ['suspended', '停止中']];
-  const pending = list.filter((w) => !w.suspended && st[w.id].status === 'pending' && !geminiDrafts(w).length).slice(0, 5);
+  const pending = list.filter((w) => !w.suspended && !needsGeminiAnswer(w.text) && st[w.id].status === 'pending' && !geminiDrafts(w).length).slice(0, 5);
   const body = [
     pending.length ? h('button', { onclick: () => generateGemini(pending) }, `作問待ちの先頭${pending.length}語をGeminiで作問`) : null,
     h('div', { class: 'row' }, h('button', { class: 'primary', onclick: () => go('import') }, '単語を追加'), h('span', { class: 'muted small grow' }, `${S.words.length} / ${WORD_LIMIT} 語`)),
@@ -645,7 +654,7 @@ function renderWordDetail() {
   const body = [
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
       h('p', { class: 'small muted' }, `承認済み問題 ${st.approved} 問（${Object.entries(st.byType).map(([t, n]) => `${TYPE_LABEL[t]}${n}`).join('・') || 'なし'}）／ 未確認 ${st.draft} 問`),
-      st.status === 'pending' ? h('p', { class: 'notice small' }, 'この単語の問題はまだ作られていません。問題パックを追加すると出題されます。') : null,
+      st.status === 'pending' ? h('p', { class: 'notice small' }, 'この単語の問題はまだ作られていません。Geminiで下書きを作り、確認後に出題に追加できます。') : null,
       h('h3', null, 'メモ'), note,
       h('h3', null, '優先度'), pri,
       (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
