@@ -2573,7 +2573,27 @@ const { renderDrama, dramaHomeCard } = __req("js/ui/drama.js");
 
 const { makeGeminiDraft } = __req("js/core/gemini.js");
 
-let geminiConnection = null;
+const GEMINI_DRAFTS_URL = 'https://eitango-gemini.crown-loach.workers.dev/drafts';
+const GEMINI_ACCESS_KEY = 'eitango.gemini.author-token';
+let geminiToken = '';
+
+function savedGeminiToken() {
+  try {
+    return localStorage.getItem(GEMINI_ACCESS_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+function forgetGeminiToken() {
+  geminiToken = '';
+  try {
+    localStorage.removeItem(GEMINI_ACCESS_KEY);
+  } catch {
+    return false;
+  }
+  return true;
+}
 let geminiBusy = false;
 
 const DEFAULT_SETTINGS = { fontScale: 1, reduceMotion: false, level: 'basic', reduceDrag: false };
@@ -3050,36 +3070,56 @@ function geminiDrafts(word) {
 async function generateGemini(words) {
   if (geminiBusy || !words.length) return;
   geminiBusy = true;
+  let remember = false;
   try {
-    if (!geminiConnection) {
-      const endpoint = h('input', { type: 'url', placeholder: 'https://…', 'aria-label': '作問サーバーURL' });
+    const consent = `Geminiに単語と登録済みのメモを送信します：${words.map((w) => w.text).join('、')}`;
+    geminiToken ||= savedGeminiToken();
+    if (geminiToken) {
+      if (!(await confirmBox([consent], '下書きを作る'))) return;
+    } else {
       const token = h('input', { type: 'password', autocomplete: 'off', 'aria-label': '作問アクセスコード' });
-      if (!(await confirmBox([h('label', null, '作問サーバーURL', endpoint),
-        h('label', null, '作問アクセスコード', token)], '接続する'))) return;
-      const url = new URL(endpoint.value);
-      if (url.protocol !== 'https:' || url.username || url.password || url.search || url.hash || !token.value.trim()) {
-        throw new Error('HTTPSのURLとアクセスコードを入力してください。');
-      }
-      geminiConnection = { url: url.href, token: token.value.trim() };
+      const keep = h('input', { type: 'checkbox' });
+      if (!(await modal(h('div', null, h('p', null, consent),
+        h('label', null, '作問アクセスコード', token),
+        h('label', { class: 'chk' }, keep, 'この端末にアクセスコードを保存する')), [
+        { label: 'キャンセル', value: false },
+        { label: '下書きを作る', value: true, class: 'primary' },
+      ]))) return;
+      if (!token.value.trim()) throw new Error('作問アクセスコードを入力してください。');
+      geminiToken = token.value.trim();
+      remember = keep.checked;
     }
-    if (!(await confirmBox([`Geminiに単語と登録済みのメモを送信します：${words.map((w) => w.text).join('、')}`], '下書きを作る'))) return;
+    const tokenUsed = geminiToken;
     const payload = words.map((w) => ({ word: w.text, note: (w.note || '').slice(0, 500) }));
     toast('Geminiで作問中…');
-    const res = await fetch(geminiConnection.url, {
-      method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${geminiConnection.token}` },
+    const res = await fetch(GEMINI_DRAFTS_URL, {
+      redirect: 'error', credentials: 'omit',
+      method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${tokenUsed}` },
       body: JSON.stringify(payload), signal: AbortSignal.timeout(45000),
     });
-    if (res.status === 401) geminiConnection = null;
+    if (res.status === 401) {
+      forgetGeminiToken();
+      throw new Error('作問アクセスコードが無効です。もう一度入力してください。');
+    }
     if (!res.ok) throw new Error(`作問サーバーが応答しました（HTTP ${res.status}）`);
     const result = await res.json();
     if (!Array.isArray(result) || result.length !== words.length) throw new Error('作問の回答件数が一致しません。');
     const drafts = words.map((w, i) => makeGeminiDraft(w, result[i], sensesForWord(w, index), newSeed));
-    if (words.some((w) => !S.words.some((x) => x.id === w.id && x.text === w.text))) {
+    if (geminiToken !== tokenUsed || words.some((w) => !S.words.some((x) => x.id === w.id && x.text === w.text))) {
       throw new Error('作問中に対象の単語帳が変更されました。');
     }
     await storeGeminiPacks([...S.packs, ...drafts.map((p) => ({ ...p, origin: 'gemini', installedAt: Date.now() }))]);
+    if (remember && geminiToken === tokenUsed) {
+      try {
+        localStorage.setItem(GEMINI_ACCESS_KEY, tokenUsed);
+      } catch {
+        toast('下書きを保存しました。このブラウザではアクセスコードを保存できません。');
+        return;
+      }
+    }
     toast(`下書き ${drafts.length} 問を保存しました。`);
   } catch (e) {
+    if (remember) geminiToken = '';
     toast(e.message || '作問できませんでした。');
   } finally {
     geminiBusy = false;
@@ -3298,6 +3338,10 @@ function renderData() {
       h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: S.settings.reduceMotion, onchange: (e) => setSetting('reduceMotion', e.target.checked) }), '動きを減らす'),
       h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: S.settings.reduceDrag, onchange: (e) => setSetting('reduceDrag', e.target.checked) }), 'ドラッグ操作を無効にする（タップのみ）')),
     h('div', { class: 'card' }, h('h2', null, 'オフライン'), h('p', { id: 'offline-status', class: 'small' }, offlineText())),
+    h('div', { class: 'card' }, h('h2', null, 'Gemini作問'),
+      h('button', { onclick: () => {
+        toast(forgetGeminiToken() ? '作問アクセスコードの保存を解除しました。' : '保存領域を操作できませんでした。');
+      } }, '作問アクセスコードの保存を解除')),
     h('div', { class: 'card' }, h('h2', null, '全削除'), h('p', { class: 'small muted' }, 'この端末の単語・記録・パックをすべて消します。先にバックアップしてください。'), h('button', { class: 'danger', onclick: wipeAll }, 'すべて削除')),
   ];
   layout('データ管理', body);
@@ -3411,6 +3455,7 @@ async function wipeAll() {
   const ok = await modal(h('div', null, h('h2', null, 'すべて削除'), h('p', null, '元に戻せません。確認のため「削除」と入力してください。'), inp), [
     { label: 'キャンセル', value: false }, { label: '削除する', value: () => inp.value.trim() === '削除', class: 'danger' }]);
   if (!ok) return;
+  forgetGeminiToken();
   await db.clearAll();
   Object.assign(S, { words: [], packs: [], progress: {}, attempts: [], session: null, settings: { ...DEFAULT_SETTINGS }, reports: {}, archive: {}, scoreLog: [], dramaRun: null, dramaHistory: null });
   await ensureBundledPacks(); reindex(); applySettings();
