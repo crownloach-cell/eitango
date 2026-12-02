@@ -5,19 +5,39 @@ function boundedText(value, limit) {
 }
 
 export function makeGeminiDraft(word, raw, senses, seed) {
-  const options = [word.text, ...(Array.isArray(raw?.distractors) ? raw.distractors : [])];
-  if (raw?.word !== word.text || !boundedText(raw.gloss, 100) || !boundedText(raw.explanation, 600)
-    || !Array.isArray(raw.examples) || raw.examples.length !== 3
-    || options.length !== 4 || !options.every((s) => boundedText(s, 80))
-    || new Set(options.map((s) => s.trim().toLowerCase())).size !== 4
-    || !raw.examples.every((e) => boundedText(e?.blank, 300) && e.blank.split('___').length === 2 && boundedText(e.ja, 300))
-    || new Set(raw.examples.map((e) => e.blank.trim().toLowerCase())).size !== 3) {
-    throw new Error('Invalid Gemini draft: ' + word.text);
+  function invalid(reason) {
+    throw new Error(`「${word.text}」の下書き：${reason}`);
   }
+  const clean = (value) => typeof value === 'string' ? value.trim().replace(/\s+/g, ' ') : '';
+  const expected = clean(word.text);
+  const returned = clean(raw?.word);
+  const capitalized = expected.charAt(0).toUpperCase() + expected.slice(1);
+  if (returned !== expected && returned !== capitalized) invalid('Geminiの回答に別の単語が含まれています。');
+  if (!boundedText(raw.gloss, 100) || !boundedText(raw.explanation, 600)) invalid('意味または解説が不足しています。');
+
+  const examples = (Array.isArray(raw.examples) ? raw.examples : []).map((example) => ({
+    blank: clean(example?.blank).replace(/[_＿]{2,}/g, '___'),
+    ja: clean(example?.ja),
+  })).filter((example) => boundedText(example.blank, 300)
+    && example.blank.split('___').length === 2 && boundedText(example.ja, 300));
+  const uniqueExamples = [...new Map(examples.map((e) => [e.blank.toLowerCase(), e])).values()].slice(0, 3);
+  if (uniqueExamples.length !== 3) invalid('空欄と日本語訳が揃った異なる例文が3つありません。');
+
+  const options = [word.text];
+  const seen = new Set([expected.toLowerCase()]);
+  for (const value of Array.isArray(raw.distractors) ? raw.distractors : []) {
+    const option = clean(value);
+    const key = option.toLowerCase();
+    if (!boundedText(option, 80) || seen.has(key)) continue;
+    options.push(option);
+    seen.add(key);
+    if (options.length === 4) break;
+  }
+  if (options.length !== 4) invalid('重複しない誤答の選択肢が3つありません。');
   const packId = 'gemini-' + seed() + '-' + seed();
   const known = senses.find((s) => s.gloss === raw.gloss);
   const sense = known || { id: packId + '-sense', word: word.text, gloss: raw.gloss };
-  const contexts = raw.examples.map((e, i) => ({
+  const contexts = uniqueExamples.map((e, i) => ({
     id: packId + '-ctx-' + i, senseId: sense.id, en: e.blank.replace('___', () => word.text), ja: e.ja,
   }));
   const puzzle = {
@@ -25,10 +45,10 @@ export function makeGeminiDraft(word, raw, senses, seed) {
     targetWords: [word.text], senseIds: [sense.id], directSenseIds: [sense.id],
     contextIds: contexts.map((c) => c.id), options, answers: [word.text],
     explanation: raw.explanation,
-    sentences: raw.examples.map((e, i) => ({ text: e.blank, contextId: contexts[i].id })),
+    sentences: uniqueExamples.map((e, i) => ({ text: e.blank, contextId: contexts[i].id })),
   };
-  const pack = { schemaVersion: 1, packVersion: 1, packId, title: word.text, 
+  const pack = { schemaVersion: 1, packVersion: 1, packId, title: word.text,
     senses: [sense], contexts, puzzles: [puzzle] };
-  if (!validatePack(pack).ok) throw new Error('Invalid problem pack: ' + word.text);
+  if (!validatePack(pack).ok) invalid('アプリで使える形式に変換できませんでした。');
   return pack;
 }
