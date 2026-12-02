@@ -4,12 +4,21 @@ function boundedText(value, limit) {
   return typeof value === 'string' && value.trim() && value.length <= limit;
 }
 
-export function makeGeminiDraft(word, raw, senses, seed) {
+export function needsGeminiAnswer(text) {
+  return text.length > 80 || /[()[\]{}.!?]|(?:^|\s)(?:I|you|he|she|we|they|it)\s/i.test(text);
+}
+
+export function suggestedGeminiAnswer(text) {
+  if (/^I got the hang\s*\(knack\)\s*of it[.!]?$/i.test(text.trim())) return 'get the hang of';
+  return needsGeminiAnswer(text) ? '' : text;
+}
+
+export function makeGeminiDraft(word, raw, senses, seed, answer = word.text) {
   function invalid(reason) {
     throw new Error(`「${word.text}」の下書き：${reason}`);
   }
   const clean = (value) => typeof value === 'string' ? value.trim().replace(/\s+/g, ' ') : '';
-  const expected = clean(word.text);
+  const expected = clean(answer);
   const returned = clean(raw?.word);
   const capitalized = expected.charAt(0).toUpperCase() + expected.slice(1);
   if (returned !== expected && returned !== capitalized) invalid('Geminiの回答に別の単語が含まれています。');
@@ -23,7 +32,7 @@ export function makeGeminiDraft(word, raw, senses, seed) {
   const uniqueExamples = [...new Map(examples.map((e) => [e.blank.toLowerCase(), e])).values()].slice(0, 3);
   if (uniqueExamples.length !== 3) invalid('空欄と日本語訳が揃った異なる例文が3つありません。');
 
-  const options = [word.text];
+  const options = [expected];
   const seen = new Set([expected.toLowerCase()]);
   for (const value of Array.isArray(raw.distractors) ? raw.distractors : []) {
     const option = clean(value);
@@ -38,12 +47,12 @@ export function makeGeminiDraft(word, raw, senses, seed) {
   const known = senses.find((s) => s.gloss === raw.gloss);
   const sense = known || { id: packId + '-sense', word: word.text, gloss: raw.gloss };
   const contexts = uniqueExamples.map((e, i) => ({
-    id: packId + '-ctx-' + i, senseId: sense.id, en: e.blank.replace('___', () => word.text), ja: e.ja,
+    id: packId + '-ctx-' + i, senseId: sense.id, en: e.blank.replace('___', () => expected), ja: e.ja,
   }));
   const puzzle = {
     id: packId + '-puzzle', version: 1, type: 'common', status: 'draft', difficulty: 'basic',
     targetWords: [word.text], senseIds: [sense.id], directSenseIds: [sense.id],
-    contextIds: contexts.map((c) => c.id), options, answers: [word.text],
+    contextIds: contexts.map((c) => c.id), options, answers: [expected],
     explanation: raw.explanation,
     sentences: uniqueExamples.map((e, i) => ({ text: e.blank, contextId: contexts[i].id })),
   };
