@@ -3234,11 +3234,16 @@ function renderGeminiDraft(pack) {
     const current = S.packs.find((p) => p.packId === pack.packId);
     if (current !== pack || geminiBusy) return;
     geminiBusy = true;
+    const draftView = view;
     try {
       const updated = { ...pack, puzzles: [{ ...puzzle, status: approved ? 'approved' : 'rejected',
         review: { reviewer: '単語帳ユーザー' } }] };
       if (!validatePack(updated).ok) throw new Error('問題を承認できませんでした。');
       await storeGeminiPacks(S.packs.map((p) => p === pack ? updated : p));
+      if (approved) {
+        if (view === draftView) go('words');
+        toast('問題を出題に追加しました。');
+      }
     } catch (e) {
       toast(e.message);
     } finally {
