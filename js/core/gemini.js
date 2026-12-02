@@ -10,6 +10,7 @@ export function needsGeminiAnswer(text) {
 
 export function suggestedGeminiAnswer(text) {
   if (/^I got the hang\s*\(knack\)\s*of it[.!]?$/i.test(text.trim())) return 'get the hang of';
+  if (/^I swear it['’]ll turn up[.!]?$/i.test(text.trim())) return 'turn up';
   return needsGeminiAnswer(text) ? '' : text;
 }
 
