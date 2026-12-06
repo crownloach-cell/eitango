@@ -4,7 +4,7 @@ import { RULES, initState, renderBoard, nextHint, answerOf, minSwaps, solutionVi
 import { judge } from './core/judge.js';
 import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord, mergeProblemLibrary } from './core/packs.js';
 import { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } from './core/progress.js';
-import { buildRound } from './core/select.js';
+import { buildRound, recentPuzzleIds } from './core/select.js';
 import { newSeed } from './core/rng.js';
 import { parseInput, planImport, applyImport, WORD_LIMIT } from './core/importer.js';
 import { makeBackup, validateBackup, diagnoseText, DATA_KEYS } from './core/backup.js';
@@ -266,7 +266,9 @@ async function startRound(size, opts = {}) {
   }
   const seed = opts.seed ?? newSeed();
   const eligible = eligiblePuzzles(index, S.words, S.reports).filter((p) => !opts.packId || p.packId === opts.packId);
-  const round = buildRound({ eligible, size, progress: S.progress, now: Date.now(), seed, words: S.words });
+  // 最近出た問題（直近2ラウンド・24時間以内）は、在庫が足りるあいだは出さない。予習パズル（固定の8問）は対象外
+  const recent = opts.packId ? null : recentPuzzleIds({ attempts: S.attempts, lastSession: S.session, now: Date.now() });
+  const round = buildRound({ eligible, size, progress: S.progress, now: Date.now(), seed, words: S.words, recent });
   if (!round.ids.length) { toast(opts.packId ? '予習問題の単語が単語帳にありません。先に単語を追加してください' : '出題できる問題がありません'); return; }
   S.session = {
     id: 's' + Date.now().toString(36), seed, size, ids: round.ids, notices: round.notices, pos: 0, states: {}, results: {},

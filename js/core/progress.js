@@ -91,7 +91,14 @@ export function applyOutcome(progress, { entries, outcome, contextIds = [], now,
           h.effect = 'advance';
         } else {
           rec.direct.noAdvance++;
-          if (rec.due == null) rec.due = startOfTomorrow(now);
+          if (sameDay) {
+            if (rec.due == null) rec.due = startOfTomorrow(now);
+          } else {
+            // 別日・同じ例文で正解：段階は進めないが、復習は済んだので期限を今の段階の間隔ぶん先へ延ばす。
+            // （延ばさないと期限切れのまま残り、同じ問題が毎回優先して出続ける）
+            const next = addDays(now, INTERVALS[Math.max(rec.stage, 1) - 1]);
+            rec.due = Math.max(rec.due ?? 0, next);
+          }
           h.effect = sameDay ? 'same_day' : 'same_context';
         }
       } else if (outcome === 'wrong') {
