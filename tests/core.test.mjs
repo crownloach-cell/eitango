@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { validatePack, mergeProblemLibrary, buildIndex, eligiblePuzzles, wordStatuses, matchWord, TYPES, containsWord } from '../js/core/packs.js';
 import { judge, judgeRoute, solveRoute, solveSlots } from '../js/core/judge.js';
 import { applyOutcome, classify, startOfTomorrow, isDue, progKey, addDays } from '../js/core/progress.js';
-import { buildRound, arrange } from '../js/core/select.js';
+import { buildRound, arrange, recentPuzzleIds, RECENT_WINDOW_MS, bucketOf } from '../js/core/select.js';
 import { mulberry32 } from '../js/core/rng.js';
 import { parseInput, planImport, applyImport, parseCSV, WORD_LIMIT } from '../js/core/importer.js';
 import { makeBackup, validateBackup } from '../js/core/backup.js';
@@ -355,6 +355,66 @@ test('在庫不足：形式が欠けても無限ループせず短縮・理由�
   const none = buildRound({ eligible: [], size: 8, seed: 1 });
   assert.equal(none.ids.length, 0);
 });
+test('復習枠：期限切れでも、最後に段階を上げたときと同じ例文だけの問題は復習枠に入れない', () => {
+  const now = new Date(2026, 11, 6, 21, 0, 0).getTime();
+  const rec = { due: now - 1, lastAdvanceContexts: ['c1'] };
+  const progress = { [progKey('w1', 's1')]: rec };
+  const same = { wordIds: ['w1'], senseIds: ['s1'], contextIds: ['c1'] };
+  const other = { wordIds: ['w1'], senseIds: ['s1'], contextIds: ['c2'] };
+  assert.equal(bucketOf(same, progress, now), 'known');
+  assert.equal(bucketOf(other, progress, now), 'due');
+  // 誤答などで一度も段階を上げていない用法は、同じ問題でも復習枠
+  assert.equal(bucketOf(same, { [progKey('w1', 's1')]: { due: now - 1, lastAdvanceContexts: [] } }, now), 'due');
+});
+test('最近出た問題：直近2ラウンドと24時間以内の問題、直前ラウンドの未回答も含む', () => {
+  const now = new Date(2026, 11, 6, 21, 0, 0).getTime();
+  const old = now - 3 * RECENT_WINDOW_MS;
+  const attempts = [
+    { puzzleId: 'p-old', sessionId: 's1', at: old },
+    { puzzleId: 'p-2', sessionId: 's2', at: old + 1000 },
+    { puzzleId: 'p-3', sessionId: 's3', at: old + 2000 },
+    { puzzleId: 'p-today', sessionId: 's4', at: now - 3600e3 },
+  ];
+  const r = recentPuzzleIds({ attempts, lastSession: { ids: ['p-unanswered', 'p-today'], startedAt: now - 3600e3 }, now });
+  assert.ok(r.has('p-today'), '24時間以内');
+  assert.ok(r.has('p-3'), '直近2ラウンド（s4 と s3）');
+  assert.ok(!r.has('p-2') && !r.has('p-old'), '3ラウンド以上前かつ24時間より前は対象外');
+  assert.ok(r.has('p-unanswered'), '直前ラウンドで未回答の問題');
+  assert.equal(recentPuzzleIds({ now }).size, 0);
+});
+test('最近出た問題は在庫が足りれば出さず、足りなければ古いものから使って理由を表示', () => {
+  const el = eligibleReal();
+  const first = buildRound({ eligible: el, size: 8, seed: 11 });
+  for (let seed = 1; seed <= 50; seed++) {
+    const r = buildRound({ eligible: el, size: 8, seed, recent: first.ids });
+    assert.equal(r.ids.length, 8);
+    assert.ok(r.ids.every((id) => !first.ids.includes(id)), `seed ${seed}`);
+    assert.ok(!r.notices.some((n) => n.includes('最近出た')));
+  }
+  // 形式ごとの在庫をすべて「最近出た」にすると、古いものから使う
+  const recent = new Map(el.map((p, i) => [p.id, i]));
+  const r = buildRound({ eligible: el, size: 8, seed: 5, recent });
+  assert.equal(r.ids.length, 8);
+  assert.ok(r.notices.some((n) => n.includes('最近出た問題を 8 問')));
+  // 同じ単語は2問までの制限で飛ばすことはあるが、全体として古いものから選ばれる
+  for (const t of TYPES) {
+    const ranks = el.filter((p) => p.type === t).map((p) => recent.get(p.id)).sort((a, b) => a - b);
+    const picked = r.ids.filter((id) => el.find((p) => p.id === id).type === t).map((id) => recent.get(id));
+    const median = ranks[Math.floor(ranks.length / 2)];
+    assert.ok(picked.every((v) => v < median), `${t}: ${picked} / median ${median}`);
+  }
+});
+test('最近出た問題を避けて続けて遊ぶと、在庫の問題を一巡する', () => {
+  const el = eligibleReal();
+  const attempts = [];
+  const seen = new Set();
+  let now = new Date(2026, 11, 6, 9, 0, 0).getTime();
+  for (let r = 0; r < 4; r++) {
+    const round = buildRound({ eligible: el, size: 8, seed: 100 + r, now, recent: recentPuzzleIds({ attempts, now }) });
+    for (const id of round.ids) { assert.ok(!seen.has(id) || seen.size >= el.length - 8, `${id} が一巡前に再出題`); seen.add(id); attempts.push({ puzzleId: id, sessionId: 's' + r, at: now }); }
+    now += 600e3;
+  }
+});
 test('arrange の貪欲法は同形式連続を作らない', () => {
   const items = [...Array(5)].map((_, i) => ({ id: 'a' + i, type: 'common', wordIds: [] })).concat([{ id: 'b', type: 'swap', wordIds: [] }]);
   const r = arrange(items, mulberry32(1));
@@ -390,6 +450,28 @@ test('ヒントなし正解で1段階、同一ラウンド・同日・同じ例�
   p = applyOutcome(p, { entries: entry(), outcome: 'clean', contextIds: ['c2'], now: addDays(T0, 1), appliedInSession: new Set(), puzzleType: 'dialogue' }).progress;
   assert.equal(p[progKey(W, 'yield.produce')].stage, 2);
   assert.equal(p[progKey(W, 'yield.produce')].due, addDays(addDays(T0, 1), 3));
+});
+test('別日に同じ例文で正解：段階は進まないが期限は今の段階の間隔ぶん延びる（期限切れのまま残らない）', () => {
+  const k = progKey(W, 'yield.produce');
+  let p = applyOutcome({}, { entries: entry(), outcome: 'clean', contextIds: ['c1'], now: T0, appliedInSession: new Set(), puzzleType: 'dialogue' }).progress;
+  assert.equal(p[k].stage, 1);
+  // 3日後（期限切れ）に同じ例文で正解
+  const t3 = addDays(T0, 3);
+  assert.ok(isDue(p[k], t3));
+  p = applyOutcome(p, { entries: entry(), outcome: 'clean', contextIds: ['c1'], now: t3, appliedInSession: new Set(), puzzleType: 'dialogue' }).progress;
+  assert.equal(p[k].stage, 1);
+  assert.equal(p[k].due, addDays(t3, 1));
+  assert.ok(!isDue(p[k], t3 + 3600e3), '同日中は期限切れでなくなる');
+  assert.equal(p[k].history.at(-1).effect, 'same_context');
+  // 段階3で同じ例文：段階3の間隔（7日）ぶん延びる
+  p[k] = { ...p[k], stage: 3, due: t3 - 1, lastAdvanceDay: null, lastAdvanceContexts: ['c1'] };
+  p = applyOutcome(p, { entries: entry(), outcome: 'clean', contextIds: ['c1'], now: t3, appliedInSession: new Set(), puzzleType: 'dialogue' }).progress;
+  assert.equal(p[k].stage, 3);
+  assert.equal(p[k].due, addDays(t3, 7));
+  // 先の期限が既にあれば縮めない
+  p[k] = { ...p[k], stage: 1, due: addDays(t3, 20) };
+  p = applyOutcome(p, { entries: entry(), outcome: 'clean', contextIds: ['c1'], now: addDays(t3, 1), appliedInSession: new Set(), puzzleType: 'dialogue' }).progress;
+  assert.equal(p[k].due, addDays(t3, 20));
 });
 test('誤答は1段階戻して翌日、ヒント・スキップは据え置きで翌日', () => {
   let p = { [progKey(W, 'yield.produce')]: { wordId: W, senseId: 'yield.produce', stage: 3, due: 0, lastAdvanceDay: null, lastAdvanceContexts: [], direct: { clean: 0, hint: 0, wrong: 0, skip: 0, noAdvance: 0 }, aux: { success: 0, fail: 0, skip: 0 }, byType: {}, history: [] } };
