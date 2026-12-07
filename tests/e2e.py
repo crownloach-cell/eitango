@@ -183,7 +183,11 @@ with sync_playwright() as pw:
         if i < 4:
             shot(page, f"11_{i+1}_{p['type']}_explain")
         if modes[i] == "wrong_first":
-            btn(page, "操作を間違えた").click()
+            reasons = page.locator(".explain .row.small button")
+            check("誤答理由は指定の4つ", reasons.all_text_contents() == [
+                "単語を覚えていない", "知らない意味があった", "意味の覚え間違い", "単語の見間違い",
+            ])
+            btn(page, "単語の見間違い").click()
         last = i == 7
         btn(page, "結果を見る" if last else "次の問題へ").click()
         if not last:
@@ -198,7 +202,7 @@ with sync_playwright() as pw:
     prog = page.evaluate("window.__eitango.S.progress")
     stages = {k: v["stage"] for k, v in prog.items()}
     check("習得記録が単語×用法で作られる", len(prog) > 0 and all("|" in k for k in prog), str(len(prog)))
-    check("自己申告（操作ミス）を試行に保存", page.evaluate("window.__eitango.S.attempts.filter(a=>a.selfReport==='操作を間違えた').length") >= 1)
+    check("自己申告（単語の見間違い）を試行に保存", page.evaluate("window.__eitango.S.attempts.filter(a=>a.selfReport==='単語の見間違い').length") >= 1)
 
     # --- 再取込で履歴維持 ---
     btn(page, "単語帳").click(); btn(page, "取り込み").click(); page.wait_for_selector("text=リスト1（88行・メモ修正済み）"); btn(page, "リスト1（88行・メモ修正済み）").click()

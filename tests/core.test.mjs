@@ -6,6 +6,7 @@ import { validatePack, mergeProblemLibrary, buildIndex, eligiblePuzzles, wordSta
 import { judge, judgeRoute, solveRoute, solveSlots } from '../js/core/judge.js';
 import { applyOutcome, classify, startOfTomorrow, isDue, progKey, addDays } from '../js/core/progress.js';
 import { buildRound, arrange, recentPuzzleIds, RECENT_WINDOW_MS, bucketOf } from '../js/core/select.js';
+import { buildMeaningQuiz } from '../js/core/meaning-quiz.js';
 import { mulberry32 } from '../js/core/rng.js';
 import { parseInput, planImport, applyImport, parseCSV, WORD_LIMIT } from '../js/core/importer.js';
 import { makeBackup, validateBackup } from '../js/core/backup.js';
@@ -18,6 +19,34 @@ const pack3 = JSON.parse(fs.readFileSync(root + 'data/pack-batch3-v1.json', 'utf
 const pack4 = JSON.parse(fs.readFileSync(root + 'data/pack-batch4-v1.json', 'utf8'));
 const list1 = fs.readFileSync(root + 'data/user-list-1.txt', 'utf8');
 const list2 = fs.readFileSync(root + 'data/user-list-2.txt', 'utf8');
+
+test('意味クイズは登録なしで5語を出し、各4択に対象語の別の意味を含めない', () => {
+  const index = buildIndex([pack, pack2, pack3, pack4]);
+  for (let seed = 0; seed < 20; seed++) {
+    const quiz = buildMeaningQuiz(index, [], {}, seed);
+    assert.equal(quiz.length, 5);
+    assert.equal(new Set(quiz.map(({ word }) => word.toLowerCase())).size, 5);
+    for (const { word, answer, options } of quiz) {
+      assert.equal(options.length, 4);
+      assert.equal(new Set(options).size, 4);
+      const meanings = Object.values(index.senses).filter((s) => s.word.toLowerCase() === word.toLowerCase());
+      assert.deepEqual(options.filter((label) => meanings.some((s) => s.gloss.trim() === label)), [answer]);
+    }
+  }
+});
+
+test('意味クイズは出題停止と在庫不足を扱う', () => {
+  const senses = Object.fromEntries(['one', 'two', 'three', 'four'].map((word, i) =>
+    [word, { word, gloss: String(i) }]));
+  const puzzles = Object.keys(senses).map((word) =>
+    ({ id: word, status: 'approved', targetWords: [word], senseIds: [word] }));
+  const index = { senses, puzzles, caseSensitive: {} };
+  assert.equal(buildMeaningQuiz(index, [], {}, 0).length, 4);
+  assert.deepEqual(buildMeaningQuiz(index, [], { one: { suspended: true } }, 0), []);
+  assert.deepEqual(buildMeaningQuiz(index, [{ text: 'one', key: 'one', suspended: true }], {}, 0), []);
+  puzzles[0].status = 'draft';
+  assert.deepEqual(buildMeaningQuiz(index, [], {}, 0), []);
+});
 
 function importBoth() {
   let words = [];
