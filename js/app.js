@@ -5,6 +5,7 @@ import { judge } from './core/judge.js';
 import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord, mergeProblemLibrary } from './core/packs.js';
 import { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } from './core/progress.js';
 import { buildRound, recentPuzzleIds } from './core/select.js';
+import { buildMeaningQuiz, MEANING_QUIZ_SIZE } from './core/meaning-quiz.js';
 import { newSeed } from './core/rng.js';
 import { parseInput, planImport, applyImport, WORD_LIMIT } from './core/importer.js';
 import { makeBackup, validateBackup, diagnoseText, DATA_KEYS } from './core/backup.js';
@@ -224,7 +225,7 @@ function dramaCtx() {
 }
 
 function render() {
-  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, words: renderWords, drafts: renderDraftList, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
+  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, quiz: renderMeaningQuiz, words: renderWords, drafts: renderDraftList, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
   fn();
 }
 
@@ -245,6 +246,8 @@ function renderHome() {
     h('button', { class: 'big', onclick: () => startRound(4), disabled: !sm.el.length }, '短く遊ぶ（4問）'),
     sess ? h('p', { class: 'muted small' }, '新しく始めると中断中のラウンドは終了扱いになります。') : null,
     !S.words.length ? h('p', { class: 'notice' }, 'まだ単語が登録されていません。単語帳 → 取り込み から登録してください。') : (!sm.el.length ? h('p', { class: 'notice' }, '出題可能な問題がありません。単語帳で下書きを作り、確認して出題に追加してください。') : null)));
+  body.push(h('div', { class: 'card' },
+    h('button', { class: 'big', onclick: startMeaningQuiz }, `単語の意味クイズ（4択・${MEANING_QUIZ_SIZE}問）`)));
   body.push(dramaHomeCard(dramaCtx()));
   body.push(h('div', { class: 'card' }, h('h2', null, '単語の状況'),
     h('div', { class: 'stats' },
@@ -257,6 +260,54 @@ function renderHome() {
   layout('英単語シャッフルパズル', body);
 }
 const stat = (label, n) => h('div', { class: 'stat' }, h('span', { class: 'small muted' }, label), h('b', null, String(n)));
+
+function startMeaningQuiz() {
+  const questions = buildMeaningQuiz(index, S.words, S.reports, newSeed());
+  if (!questions.length) { toast('4択クイズに使える単語と意味が足りません。'); return; }
+  go('quiz', { questions, answers: [], pos: 0 });
+  app.querySelector('main h2').focus();
+}
+
+function renderMeaningQuiz() {
+  const { questions, answers, pos } = view;
+  const question = questions[pos];
+  const home = h('button', { onclick: () => go('home') }, 'ホーム');
+  if (!question) {
+    const correct = questions.filter(({ answer }, i) => answer === answers[i]).length;
+    layout('単語の意味クイズ', h('section', { class: 'card' },
+      h('h2', { tabindex: -1 }, `${questions.length}問中 ${correct}問正解`),
+      h('ul', { class: 'plain' }, questions.map(({ word, answer }, i) =>
+        h('li', null, answers[i] === answer ? '正解　' : '不正解　', h('b', { lang: 'en' }, word), ` — ${answer}`))),
+      h('button', { class: 'primary big', onclick: startMeaningQuiz }, 'もう一度遊ぶ')), { nav: false, headerRight: home });
+    return;
+  }
+
+  const { word, answer, options } = question;
+  const selected = answers[pos];
+  const answered = selected !== undefined;
+  const correct = selected === answer;
+  const next = h('button', { class: 'primary big', onclick: () => {
+    view.pos++;
+    renderMeaningQuiz();
+    app.querySelector('main h2').focus();
+  } }, pos + 1 === questions.length ? '結果を見る' : '次の問題へ');
+  layout('単語の意味クイズ', h('section', { class: 'card' },
+    h('p', { class: 'progress' }, `${pos + 1} / ${questions.length} 問`),
+    h('h2', { lang: 'en', tabindex: -1 }, word),
+    h('p', { class: 'rule' }, 'この単語の意味を選んでください。'),
+    h('div', { class: 'tray' }, options.map((option) => h('button', {
+      disabled: answered,
+      class: option === selected ? 'chosen' : '',
+      onclick: () => {
+        answers[pos] = option;
+        renderMeaningQuiz();
+        app.querySelector('.feedback').focus();
+      },
+    }, option))),
+    answered ? h('p', { class: `feedback ${correct ? 'ok' : 'ng'}`, tabindex: -1 },
+      correct ? `正解！ ${answer}` : `不正解。正解は「${answer}」です。`) : null,
+    answered ? next : null), { nav: false, headerRight: home });
+}
 
 async function startRound(size, opts = {}) {
   if (S.session && !S.session.finished) {
@@ -439,6 +490,7 @@ async function finalize(p, s, skipped) {
 }
 
 const OUTCOME_LABEL = { clean: 'ヒントなし正解', hint: 'ヒントあり正解', wrong: '誤答あり', skip: 'スキップ' };
+const WRONG_ANSWER_REASONS = ['単語を覚えていない', '知らない意味があった', '意味の覚え間違い', '単語の見間違い'];
 const EFFECT_LABEL = { advance: '復習段階UP', same_day: '同日のため段階据え置き', same_context: '同じ例文のため据え置き', demote: '段階を1つ戻し翌日に復習', tomorrow: '段階据え置き・翌日に復習', retry_in_round: '同ラウンド内のため記録のみ', aux: '補助記録（複数用法の問題）' };
 
 function explanationView(p, s) {
@@ -452,7 +504,7 @@ function explanationView(p, s) {
     wrongDiffView(p, s),
     att && att.changes.length ? h('details', null, h('summary', { class: 'small' }, '学習記録への反映'), h('ul', { class: 'small' }, att.changes.map((c) => h('li', null, `${index.senses[c.senseId]?.word} ／ ${index.senses[c.senseId]?.gloss}：${EFFECT_LABEL[c.effect] || c.effect}`)))) : null,
     s.wrongJudges ? h('div', { class: 'row small' }, '間違いの理由（任意）：',
-      ['意味を取り違えた', '操作を間違えた'].map((l) => h('button', { class: flag === l ? 'chosen' : '', onclick: () => {
+      WRONG_ANSWER_REASONS.map((l) => h('button', { class: flag === l ? 'chosen' : '', onclick: () => {
         s.misjudge = l;
         const a = [...S.attempts].reverse().find((x) => x.puzzleId === p.id && x.sessionId === S.session.id);
         if (a) a.selfReport = l;
