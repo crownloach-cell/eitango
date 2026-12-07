@@ -1398,6 +1398,58 @@ function arrange(items, rnd) {
 return { get bucketOf() { return bucketOf; }, get RECENT_SESSIONS() { return RECENT_SESSIONS; }, get RECENT_WINDOW_MS() { return RECENT_WINDOW_MS; }, get recentPuzzleIds() { return recentPuzzleIds; }, get buildRound() { return buildRound; }, get arrange() { return arrange; } };
 });
 
+__def("js/core/meaning-quiz.js", function () {
+'use strict';
+const { matchWord, PLAYABLE_STATUS } = __req("js/core/packs.js");
+const { mulberry32, shuffle } = __req("js/core/rng.js");
+
+const MEANING_QUIZ_SIZE = 5;
+
+function buildMeaningQuiz(index, words, reports, seed) {
+  const rnd = mulberry32(seed);
+  const normalize = (word) => word.normalize('NFKC').trim().toLowerCase();
+  const knownMeanings = new Map();
+  for (const { word, gloss } of Object.values(index.senses)) {
+    const key = normalize(word);
+    if (!knownMeanings.has(key)) knownMeanings.set(key, new Set());
+    knownMeanings.get(key).add(normalize(gloss));
+  }
+
+  const candidates = new Map();
+  for (const puzzle of index.puzzles) {
+    if (!PLAYABLE_STATUS.includes(puzzle.status) || reports[puzzle.id]?.suspended) continue;
+    for (const id of new Set([...(puzzle.senseIds || []), ...(puzzle.directSenseIds || [])])) {
+      const sense = index.senses[id];
+      if (!sense || sense.helper || !sense.gloss.trim() || !puzzle.targetWords.includes(sense.word)) continue;
+      if (matchWord(sense.word, words, !!index.caseSensitive[sense.word])?.suspended) continue;
+      const key = normalize(sense.word);
+      if (!candidates.has(key)) candidates.set(key, new Set());
+      candidates.get(key).add(sense);
+    }
+  }
+
+  const glosses = new Map();
+  for (const senses of candidates.values()) {
+    for (const { gloss } of senses) glosses.set(normalize(gloss), gloss.trim());
+  }
+
+  const questions = [];
+  for (const [key, senses] of shuffle([...candidates], rnd)) {
+    // 同じ単語の別の意味が誤答に混ざらないようにする。
+    const wrong = [...glosses].filter(([gloss]) => !knownMeanings.get(key).has(gloss));
+    if (wrong.length < 3) continue;
+    const { word, gloss } = shuffle([...senses], rnd)[0];
+    const answer = gloss.trim();
+    const options = shuffle([answer, ...shuffle(wrong, rnd).slice(0, 3).map(([, label]) => label)], rnd);
+    questions.push({ word, answer, options });
+    if (questions.length === MEANING_QUIZ_SIZE) break;
+  }
+  return questions;
+}
+
+return { get MEANING_QUIZ_SIZE() { return MEANING_QUIZ_SIZE; }, get buildMeaningQuiz() { return buildMeaningQuiz; } };
+});
+
 __def("js/core/importer.js", function () {
 'use strict';
 // 単語リスト取込
@@ -2705,6 +2757,7 @@ const { judge } = __req("js/core/judge.js");
 const { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord, mergeProblemLibrary } = __req("js/core/packs.js");
 const { applyOutcome, classify, progKey, isDue, STAGE_LABEL, dayStr } = __req("js/core/progress.js");
 const { buildRound, recentPuzzleIds } = __req("js/core/select.js");
+const { buildMeaningQuiz, MEANING_QUIZ_SIZE } = __req("js/core/meaning-quiz.js");
 const { newSeed } = __req("js/core/rng.js");
 const { parseInput, planImport, applyImport, WORD_LIMIT } = __req("js/core/importer.js");
 const { makeBackup, validateBackup, diagnoseText, DATA_KEYS } = __req("js/core/backup.js");
@@ -2924,7 +2977,7 @@ function dramaCtx() {
 }
 
 function render() {
-  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, words: renderWords, drafts: renderDraftList, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
+  const fn = { drama: () => renderDrama(dramaCtx()), home: renderHome, play: renderPlay, results: renderResults, quiz: renderMeaningQuiz, words: renderWords, drafts: renderDraftList, word: renderWordDetail, import: renderImport, data: renderData }[view.name] || renderHome;
   fn();
 }
 
@@ -2945,6 +2998,8 @@ function renderHome() {
     h('button', { class: 'big', onclick: () => startRound(4), disabled: !sm.el.length }, '短く遊ぶ（4問）'),
     sess ? h('p', { class: 'muted small' }, '新しく始めると中断中のラウンドは終了扱いになります。') : null,
     !S.words.length ? h('p', { class: 'notice' }, 'まだ単語が登録されていません。単語帳 → 取り込み から登録してください。') : (!sm.el.length ? h('p', { class: 'notice' }, '出題可能な問題がありません。単語帳で下書きを作り、確認して出題に追加してください。') : null)));
+  body.push(h('div', { class: 'card' },
+    h('button', { class: 'big', onclick: startMeaningQuiz }, `単語の意味クイズ（4択・${MEANING_QUIZ_SIZE}問）`)));
   body.push(dramaHomeCard(dramaCtx()));
   body.push(h('div', { class: 'card' }, h('h2', null, '単語の状況'),
     h('div', { class: 'stats' },
@@ -2957,6 +3012,54 @@ function renderHome() {
   layout('英単語シャッフルパズル', body);
 }
 const stat = (label, n) => h('div', { class: 'stat' }, h('span', { class: 'small muted' }, label), h('b', null, String(n)));
+
+function startMeaningQuiz() {
+  const questions = buildMeaningQuiz(index, S.words, S.reports, newSeed());
+  if (!questions.length) { toast('4択クイズに使える単語と意味が足りません。'); return; }
+  go('quiz', { questions, answers: [], pos: 0 });
+  app.querySelector('main h2').focus();
+}
+
+function renderMeaningQuiz() {
+  const { questions, answers, pos } = view;
+  const question = questions[pos];
+  const home = h('button', { onclick: () => go('home') }, 'ホーム');
+  if (!question) {
+    const correct = questions.filter(({ answer }, i) => answer === answers[i]).length;
+    layout('単語の意味クイズ', h('section', { class: 'card' },
+      h('h2', { tabindex: -1 }, `${questions.length}問中 ${correct}問正解`),
+      h('ul', { class: 'plain' }, questions.map(({ word, answer }, i) =>
+        h('li', null, answers[i] === answer ? '正解　' : '不正解　', h('b', { lang: 'en' }, word), ` — ${answer}`))),
+      h('button', { class: 'primary big', onclick: startMeaningQuiz }, 'もう一度遊ぶ')), { nav: false, headerRight: home });
+    return;
+  }
+
+  const { word, answer, options } = question;
+  const selected = answers[pos];
+  const answered = selected !== undefined;
+  const correct = selected === answer;
+  const next = h('button', { class: 'primary big', onclick: () => {
+    view.pos++;
+    renderMeaningQuiz();
+    app.querySelector('main h2').focus();
+  } }, pos + 1 === questions.length ? '結果を見る' : '次の問題へ');
+  layout('単語の意味クイズ', h('section', { class: 'card' },
+    h('p', { class: 'progress' }, `${pos + 1} / ${questions.length} 問`),
+    h('h2', { lang: 'en', tabindex: -1 }, word),
+    h('p', { class: 'rule' }, 'この単語の意味を選んでください。'),
+    h('div', { class: 'tray' }, options.map((option) => h('button', {
+      disabled: answered,
+      class: option === selected ? 'chosen' : '',
+      onclick: () => {
+        answers[pos] = option;
+        renderMeaningQuiz();
+        app.querySelector('.feedback').focus();
+      },
+    }, option))),
+    answered ? h('p', { class: `feedback ${correct ? 'ok' : 'ng'}`, tabindex: -1 },
+      correct ? `正解！ ${answer}` : `不正解。正解は「${answer}」です。`) : null,
+    answered ? next : null), { nav: false, headerRight: home });
+}
 
 async function startRound(size, opts = {}) {
   if (S.session && !S.session.finished) {
@@ -3139,6 +3242,7 @@ async function finalize(p, s, skipped) {
 }
 
 const OUTCOME_LABEL = { clean: 'ヒントなし正解', hint: 'ヒントあり正解', wrong: '誤答あり', skip: 'スキップ' };
+const WRONG_ANSWER_REASONS = ['単語を覚えていない', '知らない意味があった', '意味の覚え間違い', '単語の見間違い'];
 const EFFECT_LABEL = { advance: '復習段階UP', same_day: '同日のため段階据え置き', same_context: '同じ例文のため据え置き', demote: '段階を1つ戻し翌日に復習', tomorrow: '段階据え置き・翌日に復習', retry_in_round: '同ラウンド内のため記録のみ', aux: '補助記録（複数用法の問題）' };
 
 function explanationView(p, s) {
@@ -3152,7 +3256,7 @@ function explanationView(p, s) {
     wrongDiffView(p, s),
     att && att.changes.length ? h('details', null, h('summary', { class: 'small' }, '学習記録への反映'), h('ul', { class: 'small' }, att.changes.map((c) => h('li', null, `${index.senses[c.senseId]?.word} ／ ${index.senses[c.senseId]?.gloss}：${EFFECT_LABEL[c.effect] || c.effect}`)))) : null,
     s.wrongJudges ? h('div', { class: 'row small' }, '間違いの理由（任意）：',
-      ['意味を取り違えた', '操作を間違えた'].map((l) => h('button', { class: flag === l ? 'chosen' : '', onclick: () => {
+      WRONG_ANSWER_REASONS.map((l) => h('button', { class: flag === l ? 'chosen' : '', onclick: () => {
         s.misjudge = l;
         const a = [...S.attempts].reverse().find((x) => x.puzzleId === p.id && x.sessionId === S.session.id);
         if (a) a.selfReport = l;
