@@ -142,9 +142,33 @@ function checkPuzzleShape(p, errors, warnings, tag, ctxIds, report) {
     const onSol = new Set(sols.flat().map((x) => x.join(',')));
     const condSenses = new Set(p.conditions.map((c) => c.senseId));
     if (!b.cells.some((c) => !onSol.has(c.r + ',' + c.c) && condSenses.has(p.cards.find((k) => k.id === c.cardId)?.senseId))) warnings.push(`${tag}: 条件の意味を持つ紛らわしいカードがありません`);
+    // 語形だけで用法が分かる（例：条件の用法のカードだけが複数形 provisions）と、意味を考えずに選べる
+    for (const f of routeFormShortcuts(p)) warnings.push(`${tag}: 条件「${f.label}」の用法のカードだけが語形 ${f.forms.join('/')} で、意味を考えずに選べます（他の用法のカードにも同じ語形を混ぜてください）`);
     return sols.length;
   }
   return 0;
+}
+
+// 意味ルート：条件の用法のカードの語形（複数形・過去形など）が他の用法のカードと重ならないものを返す
+export function routeFormShortcuts(p) {
+  const form = (k) => {
+    const head = String(k.word || '').split(/\s+/)[0].toLowerCase();
+    const m = head && k.text.toLowerCase().match(new RegExp(`\\b(${head.slice(0, Math.max(3, head.length - 2)).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*)`));
+    return m ? m[1] : null;
+  };
+  const bySense = {};
+  for (const k of p.cards || []) { const f = form(k); if (f) (bySense[k.senseId] ||= new Set()).add(f); }
+  const out = [];
+  const seen = new Set();
+  for (const c of p.conditions || []) {
+    if (seen.has(c.senseId)) continue;
+    seen.add(c.senseId);
+    const mine = bySense[c.senseId];
+    if (!mine) continue;
+    const others = new Set(Object.entries(bySense).filter(([s]) => s !== c.senseId).flatMap(([, v]) => [...v]));
+    if (others.size && [...mine].every((f) => !others.has(f))) out.push({ senseId: c.senseId, label: c.ja || c.senseId, forms: [...mine] });
+  }
+  return out;
 }
 
 // 英文に対象語（活用形を含む）があるか。句動詞は「動詞の頭2文字＋間に最大2語＋不変化詞」で判定（brought up / bring it up）

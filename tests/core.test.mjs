@@ -619,3 +619,12 @@ test('backup carries disabled bundled problems at question level', () => {
     puzzles: [{ id: 'p1', pausedInLibrary: true }, { id: 'p2' }] }] });
   assert.deepEqual(backup.bundledPacks[0].pausedPuzzleIds, ['p1']);
 });
+
+import { routeFormShortcuts } from '../js/core/packs.js';
+test('意味ルート：条件の用法だけが別の語形だと警告対象になる', () => {
+  const p = { conditions: [{ senseId: 'p.food', ja: '食料' }],
+    cards: [{ word: 'provision', senseId: 'p.food', text: 'Provisions ran low.' }, { word: 'provision', senseId: 'p.clause', text: 'The contract has a provision.' }] };
+  assert.deepEqual(routeFormShortcuts(p).map((x) => x.forms), [['provisions']]);
+  p.cards.push({ word: 'provision', senseId: 'p.clause', text: 'The provisions of the lease are strict.' });
+  assert.equal(routeFormShortcuts(p).length, 0);
+});
