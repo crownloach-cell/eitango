@@ -33,7 +33,7 @@ with sync_playwright() as pw:
     check("ページがSWの管理下", pg.evaluate("!!navigator.serviceWorker.controller"))
     check("初回は更新バーなし", pg.locator("#upd").count() == 0)
     # 単語を登録して記録を作る
-    btn(pg, "単語帳").click(); btn(pg, "取り込み").click(); btn(pg, "リスト1（88行・メモ修正済み）").click()
+    btn(pg, "単語帳").click(); btn(pg, "単語を追加").click(); btn(pg, "リスト1（88行・メモ修正済み）").click()
     pg.get_by_role("button", name="登録する（追加 88・更新 0）").click(); pg.wait_for_selector("text=取込報告")
     btn(pg, "ホーム").click()
     # オフライン起動

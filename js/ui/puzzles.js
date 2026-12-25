@@ -1,5 +1,5 @@
 // 4形式の盤面描画と操作。状態は session に保存され、中断後も同じ盤面から再開できる。
-import { h, sentenceWithBlank } from './dom.js';
+import { h, sentenceWithBlank, speakButton } from './dom.js';
 import { mulberry32, shuffle, deriveSeed } from '../core/rng.js';
 import { judgeSlots, adjacent, cardAt, slotsOf, solveRoute } from '../core/judge.js';
 
@@ -250,20 +250,20 @@ export function solutionView(p) {
     return h('div', null,
       h('p', null, '正解：', h('b', null, p.answers.join(' / '))),
       h('table', { class: 'mini' }, p.sentences.map((st, i) => h('tr', null,
-        h('td', null, `${i + 1}`), h('td', null, st.text.replace('___', p.answers[0]), h('div', { class: 'muted small' }, st.ja)), h('td', null, h('b', null, st.meaning)))))
+        h('td', null, `${i + 1}`), h('td', null, st.text.replace('___', p.answers[0]), ' ', speakButton(st.text.replace('___', p.answers[0])), h('div', { class: 'muted small' }, st.ja)), h('td', null, h('b', null, st.meaning)))))
     );
   }
   if (p.type === 'swap') {
     return h('table', { class: 'mini' }, p.slots.map((sl, i) => h('tr', null,
       h('td', null, `${i + 1}`),
-      h('td', null, sl.text.replace('___', sl.accept[0]), h('div', { class: 'muted small' }, sl.ja), h('div', { class: 'small' }, sl.why)),
+      h('td', null, sl.text.replace('___', sl.accept[0]), ' ', speakButton(sl.text.replace('___', sl.accept[0])), h('div', { class: 'muted small' }, sl.ja), h('div', { class: 'small' }, sl.why)),
       h('td', null, h('b', null, sl.accept.join(' / '))))));
   }
   if (p.type === 'dialogue') {
     return h('div', null, p.lines.map((ln) => {
       const card = ln.blank != null ? p.cards.find((c) => c.id === p.blanks[ln.blank].accept[0]) : null;
       return h('div', { class: 'line' }, h('div', { class: 'who' }, ln.speaker),
-        h('div', { class: 'say' }, card ? h('b', null, card.text) : ln.text, card ? h('div', { class: 'muted small' }, card.ja) : null));
+        h('div', { class: 'say' }, card ? h('b', null, card.text) : ln.text, ' ', speakButton(card ? card.text : ln.text), card ? h('div', { class: 'muted small' }, card.ja) : null));
     }), h('p', { class: 'small' }, h('b', null, '判断の手がかり：'), p.clue),
       (() => {
         const unused = p.cards.filter((c) => !p.blanks.some((b) => b.accept.includes(c.id)));
@@ -276,7 +276,7 @@ export function solutionView(p) {
       h('p', { class: 'small' }, `正解ルート（${sol.length}通り。条件を満たせばどれも正解）：`),
       h('ol', null, sol[0].map((pos, i) => {
         const c = cardAt(p, pos[0], pos[1]);
-        return h('li', null, c.text, h('div', { class: 'muted small' }, `${p.conditions[i].ja} ／ ${c.ja}`));
+        return h('li', null, c.text, ' ', speakButton(c.text), h('div', { class: 'muted small' }, `${p.conditions[i].ja} ／ ${c.ja}`));
       })),
       h('details', null, h('summary', null, 'ほかのカードの意味'), h('ul', null, p.cards.map((c) => h('li', { class: 'small' }, c.text, ' — ', c.ja, `（${c.word}）`)))));
   }

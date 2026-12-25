@@ -88,3 +88,28 @@ export function fmtDate(t) {
   const d = new Date(t);
   return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }
+
+// 英語の読み上げ（端末の音声合成。オフラインでも端末に英語音声があれば動く）
+export const canSpeak = () => typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined';
+export function speak(text) {
+  if (!canSpeak() || !text) return false;
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text).replace(/___/g, ' blank '));
+    u.lang = 'en-US'; u.rate = 0.9;
+    const voices = speechSynthesis.getVoices();
+    const v = voices.find((x) => /^en[-_]US/i.test(x.lang)) || voices.find((x) => /^en/i.test(x.lang));
+    if (v) u.voice = v;
+    speechSynthesis.speak(u);
+    return true;
+  } catch (e) { return false; }
+}
+export function speakButton(text, label = '読み上げ') {
+  if (!canSpeak() || !text) return null;
+  return h('button', { class: 'speak', type: 'button', title: label, 'aria-label': `${label}：${text}`, onclick: (e) => { e.stopPropagation(); speak(text); } }, '🔊');
+}
+// 正誤の振動（「動きを減らす」がオンのときは鳴らさない）
+export function buzz(pattern) {
+  if (document.body.classList.contains('reduce')) return;
+  try { navigator.vibrate?.(pattern); } catch (e) {}
+}

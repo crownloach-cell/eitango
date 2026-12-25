@@ -117,7 +117,7 @@ with sync_playwright() as pw:
     shot(page, "01_home_empty")
 
     # --- 取込（同梱リスト1 → リスト2）---
-    btn(page, "単語帳").click(); btn(page, "取り込み").click()
+    btn(page, "単語帳").click(); btn(page, "単語を追加").click()
     page.wait_for_selector("text=リスト1（88行・メモ修正済み）"); btn(page, "リスト1（88行・メモ修正済み）").click()
     page.wait_for_selector("text=取り込みの確認")
     check("リスト1プレビュー：新規88", page.locator(".stat", has_text="新規追加").inner_text().endswith("88"))
@@ -148,7 +148,7 @@ with sync_playwright() as pw:
     check("ホーム：問題作成待ち144", "問題作成待ち\n144" in home)
     shot(page, "05_home_ready")
     # リスト3（CSV）追加
-    btn(page, "単語帳").click(); btn(page, "取り込み").click(); page.wait_for_selector("text=リスト3（TOEIC700 語彙100）")
+    btn(page, "単語帳").click(); btn(page, "単語を追加").click(); page.wait_for_selector("text=リスト3（TOEIC700 語彙100）")
     btn(page, "リスト3（TOEIC700 語彙100）").click(); page.wait_for_selector("text=取り込みの確認")
     page.get_by_role("button", name="登録する（追加 91・更新 9）").click(); page.wait_for_selector("text=取込報告")
     check("リスト3追加後286語", page.evaluate("window.__eitango.S.words.length") == 286)
@@ -205,7 +205,7 @@ with sync_playwright() as pw:
     check("自己申告（単語の見間違い）を試行に保存", page.evaluate("window.__eitango.S.attempts.filter(a=>a.selfReport==='単語の見間違い').length") >= 1)
 
     # --- 再取込で履歴維持 ---
-    btn(page, "単語帳").click(); btn(page, "取り込み").click(); page.wait_for_selector("text=リスト1（88行・メモ修正済み）"); btn(page, "リスト1（88行・メモ修正済み）").click()
+    btn(page, "単語帳").click(); btn(page, "単語を追加").click(); page.wait_for_selector("text=リスト1（88行・メモ修正済み）"); btn(page, "リスト1（88行・メモ修正済み）").click()
     page.wait_for_selector("text=取り込みの確認")
     upd = page.locator(".stat", has_text="更新（既存語）").inner_text()
     # リスト1の complimentary は既存（リスト2のメモが追記済）なので変更なし扱い
@@ -326,7 +326,7 @@ with sync_playwright() as pw:
     pg = ctx2.new_page(); pg.on("pageerror", lambda e: errors.append(str(e)))
     pg.goto(URL); pg.wait_for_selector("text=シャッフルで遊ぶ（8問）")
     for f, label in [("user-list-1.original.txt", "登録する（追加 88・更新 0）"), ("user-list-2.original.txt", "登録する（追加 107・更新 1）")]:
-        btn(pg, "単語帳").click(); btn(pg, "取り込み").click(); pg.wait_for_selector("text=ファイル（TXT / CSV, UTF-8）")
+        btn(pg, "単語帳").click(); btn(pg, "単語を追加").click(); pg.wait_for_selector("text=ファイル（TXT / CSV, UTF-8）")
         pg.locator('input[aria-label="ファイルを選択"]').set_input_files(str(ROOT / "data" / f))
         pg.wait_for_selector("text=取り込みの確認"); pg.get_by_role("button", name=label).click(); pg.wait_for_selector("text=取込報告")
     old_id = pg.evaluate("window.__eitango.S.words.find(w => w.text === \"IIt's not as though\").id")

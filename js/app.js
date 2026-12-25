@@ -1,5 +1,5 @@
 // 英単語シャッフルパズル：画面と状態管理
-import { h, modal, confirmBox, toast, readFileText, download, fmtDate } from './ui/dom.js';
+import { h, modal, confirmBox, toast, readFileText, download, fmtDate, speakButton, buzz } from './ui/dom.js';
 import { RULES, initState, renderBoard, nextHint, answerOf, minSwaps, solutionView, wrongDiffView } from './ui/puzzles.js';
 import { judge } from './core/judge.js';
 import { validatePack, buildIndex, eligiblePuzzles, wordStatuses, WORD_STATUS_LABEL, TYPE_LABEL, TYPES, STATUS_LABEL, sensesForWord, matchWord, mergeProblemLibrary } from './core/packs.js';
@@ -240,6 +240,7 @@ function renderHome() {
       h('p', null, `${sess.pos + 1}/${sess.ids.length} 問目から再開できます（得点 ${sess.score}）。`),
       h('button', { class: 'primary big', onclick: () => go('play') }, '続きから')));
   }
+  if (S.attempts.length) body.push(todayCard(sm));
   body.push(h('div', { class: 'card' },
     h('button', { class: 'primary big', onclick: () => startRound(8), disabled: !sm.el.length }, 'シャッフルで遊ぶ（8問）'),
     h('div', { style: { height: '.5rem' } }),
@@ -254,10 +255,38 @@ function renderHome() {
       stat('登録語数', sm.counts.total), stat('出題可能語数', sm.counts.ready),
       stat('問題作成待ち', sm.counts.pending), stat('問題確認中', sm.counts.reviewing),
       stat('用法数（出題可能語）', sm.senseCount), stat('復習期限の用法', sm.due)),
-    h('h3', null, '形式別の出題可能な問題'),
+    h('details', null, h('summary', { class: 'small' }, '形式別の出題可能な問題'),
     h('table', { class: 'mini' }, TYPES.map((t) => h('tr', null, h('td', null, TYPE_LABEL[t]), h('td', null, `${sm.byType[t]} 問`), h('td', null, sm.byType[t] < 2 ? h('span', { class: 'badge pending' }, '不足') : '')))),
-    sm.drafts ? h('p', { class: 'muted small' }, `未確認（出題対象外）の問題：${sm.drafts} 問`) : null));
+    sm.drafts ? h('p', { class: 'muted small' }, `未確認（出題対象外）の問題：${sm.drafts} 問`) : null)));
   layout('英単語シャッフルパズル', body);
+}
+const DAILY_GOAL = 8;
+const dayKey = (t) => { const d = new Date(t); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+// 連続日数・今日解いた数・自己ベスト（パズルの試行記録と得点記録から計算。保存データは増やさない）
+function playStats() {
+  const days = new Set(S.attempts.map((a) => dayKey(a.at)));
+  const d = new Date(); d.setHours(12, 0, 0, 0);
+  const playedToday = days.has(dayKey(d));
+  if (!playedToday) d.setDate(d.getDate() - 1);
+  let streak = 0;
+  while (days.has(dayKey(d))) { streak++; d.setDate(d.getDate() - 1); }
+  const start = new Date(); start.setHours(0, 0, 0, 0);
+  const today = S.attempts.filter((a) => a.at >= start.getTime());
+  const rounds = S.scoreLog.filter((x) => !x.practice && x.n === 8);
+  return { streak, playedToday, today: today.length, best: rounds.reduce((m, x) => Math.max(m, x.score), 0) };
+}
+function todayCard(sm) {
+  const ps = playStats();
+  const pct = Math.min(100, Math.round((ps.today / DAILY_GOAL) * 100));
+  const msg = ps.today >= DAILY_GOAL ? '今日の目標達成！'
+    : ps.playedToday ? `あと ${DAILY_GOAL - ps.today} 問で今日の目標です。` : ps.streak ? `今日1問解くと ${ps.streak + 1} 日連続になります。` : '今日の1ラウンドを始めましょう。';
+  return h('div', { class: 'card', 'aria-label': '今日の記録' },
+    h('div', { class: 'today' },
+      stat(ps.playedToday ? '連続日数' : '連続（今日まだ）', `${ps.streak} 日`),
+      stat('今日解いた問題', `${ps.today} / ${DAILY_GOAL}`),
+      stat('復習期限', `${sm.due} 用法`)),
+    h('div', { class: 'meter', role: 'progressbar', 'aria-label': '今日の目標', 'aria-valuemin': 0, 'aria-valuemax': DAILY_GOAL, 'aria-valuenow': Math.min(ps.today, DAILY_GOAL) }, h('span', { style: { width: pct + '%' } })),
+    h('p', { class: 'small muted' }, msg, sm.due ? ' 期限の来た用法は「シャッフルで遊ぶ」で多めに出ます。' : '', ps.best ? `　8問の自己ベスト ${ps.best} 点` : ''));
 }
 const stat = (label, n) => h('div', { class: 'stat' }, h('span', { class: 'small muted' }, label), h('b', null, String(n)));
 
@@ -293,7 +322,7 @@ function renderMeaningQuiz() {
   } }, pos + 1 === questions.length ? '結果を見る' : '次の問題へ');
   layout('単語の意味クイズ', h('section', { class: 'card' },
     h('p', { class: 'progress' }, `${pos + 1} / ${questions.length} 問`),
-    h('h2', { lang: 'en', tabindex: -1 }, word),
+    h('div', { class: 'row' }, h('h2', { lang: 'en', tabindex: -1, class: 'grow' }, word), speakButton(word, '発音')),
     h('p', { class: 'rule' }, 'この単語の意味を選んでください。'),
     h('div', { class: 'tray' }, options.map((option) => h('button', {
       disabled: answered,
@@ -436,6 +465,7 @@ async function doJudge(p, s, update) {
   if (p.type === 'swap' || p.type === 'dialogue') text = `${r.wrongCount}か所が合っていません。`;
   if (p.type === 'route') { text = (ROUTE_REASON[r.reason] || (() => '条件を満たしていません。'))(r.step); patch.lastWrongReason = text; }
   patch.feedback = { ok: false, text: text + ' もう一度どうぞ。' };
+  buzz([15, 60, 15]);
   update(patch);
 }
 
@@ -483,6 +513,7 @@ async function finalize(p, s, skipped) {
   sess.results[p.id] = { outcome, pts, parts, changes: res.changes };
   s.done = true; s.outcome = outcome;
   s.feedback = solved ? { ok: true, text: `正解！ +${pts}点（${parts.join('・')}）` } : null;
+  if (solved) buzz(30);
   await save('session', 'progress', 'attempts');
   view.keepScroll = false;
   renderPlay();
@@ -491,7 +522,7 @@ async function finalize(p, s, skipped) {
 
 const OUTCOME_LABEL = { clean: 'ヒントなし正解', hint: 'ヒントあり正解', wrong: '誤答あり', skip: 'スキップ' };
 const WRONG_ANSWER_REASONS = ['単語を覚えていない', '知らない意味があった', '意味の覚え間違い', '単語の見間違い'];
-const EFFECT_LABEL = { advance: '復習段階UP', same_day: '同日のため段階据え置き', same_context: '同じ例文のため据え置き', demote: '段階を1つ戻し翌日に復習', tomorrow: '段階据え置き・翌日に復習', retry_in_round: '同ラウンド内のため記録のみ', aux: '補助記録（複数用法の問題）' };
+const EFFECT_LABEL = { advance: '復習段階UP', same_day: '同日のため段階据え置き', same_context: '同じ例文のため据え置き', demote: '段階を1つ戻し翌日に復習', tomorrow: '段階据え置き・翌日に復習', retry_in_round: '同じラウンド・再挑戦のため記録のみ', aux: '補助記録（複数用法の問題）' };
 
 function explanationView(p, s) {
   const att = S.session.results[p.id];
@@ -539,7 +570,7 @@ async function finishRound() {
   const sess = S.session;
   sess.finished = true;
   sess.finishedAt = Date.now();
-  S.scoreLog.push({ sessionId: sess.id, seed: sess.seed, score: sess.score, n: sess.ids.length, at: sess.finishedAt });
+  S.scoreLog.push({ sessionId: sess.id, seed: sess.seed, score: sess.score, n: sess.ids.length, at: sess.finishedAt, ...(sess.practice ? { practice: true } : {}) });
   await save('session', 'scoreLog');
   go('results');
 }
@@ -558,25 +589,53 @@ function renderResults() {
     touched[c.key].effects.push(c);
   }
   const retry = rows.filter(({ r }) => r && r.outcome !== 'clean');
+  const solved = rows.filter(({ r }) => r && r.outcome !== 'skip').length;
+  const clean = rows.filter(({ r }) => r?.outcome === 'clean').length;
+  // 自己ベスト：今回より前の通常8問ラウンドと比べる
+  const prevBest = S.scoreLog.filter((x) => !x.practice && x.n === 8 && x.sessionId !== sess.id).reduce((m, x) => Math.max(m, x.score), 0);
+  const isBest = !sess.practice && sess.ids.length === 8 && sess.score > 0 && sess.score > prevBest;
+  const entries = Object.entries(touched);
+  const senseLine = ([k, t]) => {
+    const sense = index.senses[t.senseId];
+    const rec = S.progress[k];
+    const direct = t.effects.some((e) => e.direct);
+    return h('li', null, h('b', { lang: 'en' }, sense?.word), ' ', sense?.gloss, h('div', { class: 'small muted' },
+      direct ? `復習段階：${STAGE_LABEL[rec?.stage || 0]}　次回 ${fmtDate(rec?.due)}　${[...new Set(t.effects.filter((e) => e.direct).map((e) => EFFECT_LABEL[e.effect]))].join(' / ')}` : '補助記録（段階は変わりません）'));
+  };
+  const directOnes = entries.filter(([, t]) => t.effects.some((e) => e.direct));
+  const auxOnes = entries.filter(([, t]) => !t.effects.some((e) => e.direct));
   const body = [
-    h('div', { class: 'card' }, h('h2', null, `得点 ${sess.score}`), h('p', { class: 'muted small' }, `${rows.length} 問 ／ シード ${sess.seed}（不具合時の再現用）`),
-      h('table', { class: 'mini' }, rows.map(({ p, r }) => h('tr', null, h('td', null, TYPE_LABEL[p.type]), h('td', null, p.targetWords.join(', ')), h('td', null, r ? OUTCOME_LABEL[r.outcome] : '未回答'), h('td', null, r ? `${r.pts}点` : ''))))),
+    h('div', { class: 'card' },
+      h('h2', null, sess.practice ? '解き直しの結果' : `得点 ${sess.score}`, isBest ? h('span', { class: 'best' }, '自己ベスト更新！') : null),
+      h('p', null, h('b', null, `${rows.length} 問中 ${solved} 問正解`), `（ヒントなし一発正解 ${clean} 問）`),
+      h('p', { class: 'muted small' }, sess.practice ? '解き直しは記録だけ残り、復習段階・自己ベストには入りません。　' : prevBest && !isBest ? `自己ベスト ${prevBest} 点　` : '', `シード ${sess.seed}（不具合時の再現用）`),
+      h('table', { class: 'mini' }, rows.map(({ p, r }) => h('tr', null, h('td', null, TYPE_LABEL[p.type]), h('td', { lang: 'en' }, p.targetWords.join(', ')), h('td', null, r ? OUTCOME_LABEL[r.outcome] : '未回答'), h('td', null, r ? `${r.pts}点` : ''))))),
+    retry.length ? h('div', { class: 'card' }, h('h2', null, '再挑戦候補'),
+      h('p', { class: 'small muted' }, `ヒント・誤答・スキップのあった問題：${[...new Set(retry.flatMap(({ p }) => p.targetWords))].join(', ')}。解き直しは記録だけ残り、復習段階は動きません（答えを見た直後のため）。`),
+      h('button', { class: 'big', onclick: () => startRetry(sess, retry.map(({ p }) => p.id)) }, `この問題を解き直す（${retry.length}問）`)) : null,
     h('div', { class: 'card' }, h('h2', null, '今回触れた意味'),
-      Object.keys(touched).length ? h('ul', { class: 'plain' }, Object.entries(touched).map(([k, t]) => {
-        const sense = index.senses[t.senseId];
-        const rec = S.progress[k];
-        const direct = t.effects.some((e) => e.direct);
-        return h('li', null, h('b', null, sense?.word), ' ', sense?.gloss, h('div', { class: 'small muted' },
-          direct ? `復習段階：${STAGE_LABEL[rec?.stage || 0]}　次回 ${fmtDate(rec?.due)}` : '補助記録のみ（段階は変わりません）',
-          '　', t.effects.map((e) => EFFECT_LABEL[e.effect]).join(' / ')));
-      })) : h('p', { class: 'muted' }, '登録語の用法はありませんでした。')),
-    retry.length ? h('div', { class: 'card' }, h('h2', null, '再挑戦候補'), h('p', { class: 'small muted' }, 'ヒント・誤答・スキップのあった問題の単語です。同じラウンド内の再挑戦では復習段階は進みません。'),
-      h('p', null, [...new Set(retry.flatMap(({ p }) => p.targetWords))].join(', '))) : null,
-    h('button', { class: 'primary big', onclick: () => startRound(sess.size) }, 'もう一度遊ぶ'),
+      entries.length ? [
+        directOnes.length ? h('ul', { class: 'plain' }, directOnes.map(senseLine)) : h('p', { class: 'small muted' }, '復習段階が動く用法はありませんでした。'),
+        auxOnes.length ? h('details', null, h('summary', { class: 'small' }, `補助記録だけの用法（${auxOnes.length}）`), h('ul', { class: 'plain' }, auxOnes.map(senseLine))) : null,
+      ] : h('p', { class: 'muted' }, '登録語の用法はありませんでした。')),
+    h('button', { class: 'primary big', onclick: () => startRound(sess.practice ? 8 : sess.size) }, sess.practice ? '新しいラウンドを遊ぶ（8問）' : 'もう一度遊ぶ'),
     h('div', { style: { height: '.5rem' } }),
     h('button', { class: 'big', onclick: () => go('home') }, 'ホームへ'),
   ];
   layout('結果', body);
+}
+
+// 再挑戦候補だけの解き直し。元のラウンドで記録した用法は「同じラウンドの再挑戦」と同じ扱いにして、段階を動かさない
+async function startRetry(prev, ids) {
+  const keys = new Set(prev.applied || []);
+  for (const id of ids) for (const c of prev.results[id]?.changes || []) keys.add(c.key);
+  const versions = Object.fromEntries(ids.map((id) => [id, prev.versions?.[id] ?? sessionPuzzle(prev, id)?.version]));
+  S.session = {
+    id: 's' + Date.now().toString(36), seed: newSeed(), size: ids.length, ids, notices: [], pos: 0, states: {}, results: {},
+    score: 0, applied: [...keys], startedAt: Date.now(), finished: false, packId: null, practice: true, retryOf: prev.id, versions,
+  };
+  await save('session');
+  go('play');
 }
 
 // ---------- 単語帳 ----------
@@ -833,12 +892,12 @@ function renderWordDetail() {
   note.addEventListener('input', checkDirty);
   pri.addEventListener('change', checkDirty);
   const body = [
-    h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, w.text), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
+    h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow', lang: 'en' }, w.text), speakButton(w.text, '発音'), h('span', { class: 'badge ' + st.status }, WORD_STATUS_LABEL[st.status])),
       w.note ? h('p', null, w.note) : null,
       drafts.length ? null : authorButton),
     drafts.length ? h('section', null, h('h2', { id: 'gemini-review', tabindex: -1 }, '問題の下書き'), drafts.map((entry) => renderGeminiDraft(entry))) : null,
     h('div', { class: 'card' }, h('div', { class: 'row' }, h('h2', { class: 'grow' }, '単語の情報'), toggleEdit), edit,
-      (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
+      (w.examples || []).length ? [h('h3', null, '例文（取込時）'), h('ul', null, w.examples.map((e) => h('li', null, e, ' ', speakButton(e)))), w.exampleJa ? h('p', { class: 'small muted' }, w.exampleJa) : null] : null,
       (w.tags || []).length ? h('p', { class: 'small' }, 'タグ：', w.tags.join('、')) : null,
       h('p', { class: 'small muted' }, `取込元：${w.source?.name || w.source?.type || '—'} ${w.source?.line ? `${w.source.line}行目` : ''}`)),
     h('div', { class: 'card' }, h('h2', null, '用法別の状態'),
